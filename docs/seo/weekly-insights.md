@@ -5,7 +5,79 @@ This file is updated automatically every Sunday by the **Weekly SEO Feedback Loo
 ## One-Time Viewer Access Status
 - **Service Account:** `disclosurepro-seo-analytics@project-45afdc2c-be1b-4a48-b04.iam.gserviceaccount.com`
 - **Google Analytics 4 (`properties/548362622`):** ✅ Connected & Pulling Live Data
-- **Google Search Console (`sc-domain:disclosurepro.ai`):** ✅ Connected & Pulling Live Data (40 top pages tracked, 892 impressions, 6 organic clicks)
+- **Google Search Console (`sc-domain:disclosurepro.ai`):** ✅ Connected & Pulling Live Data (40 top pages tracked, 1,231 impressions, 12 organic clicks)
+
+---
+
+## Live Snapshot — Nov 29, 2026 (`Last 28d vs. Prior 28d`)
+
+### 1. GA4 28-Day Performance & Conversion Metrics
+| Metric | Last 28 Days | Prior 28 Days | Change |
+| :--- | :---: | :---: | :---: |
+| **Active Users** | **62** | 38 | **+63.2%** |
+| **New Users** | **61** | 38 | **+60.5%** |
+| **Sessions** | **71** (`54` blog = `76.1%`) | 43 | **+65.1%** |
+| **Engaged Sessions** | **23** (`32.4%`) | 22 (`51.2%`) | **+4.5%** |
+| **Page Views** | **68** | 57 | **+19.3%** |
+| **Event Count** | **248** | 199 | **+24.6%** |
+| **Distinct Blog URLs in Top 40** | **38** | — | Steady Breadth |
+
+#### CTA Conversion Funnel Audit (First Live App CTA Clicks Recorded!)
+| Event Name | 28-Day Clicks | Rate / Status |
+| :--- | :---: | :--- |
+| `play_store_click` | **1** | ✅ First live Google Play click recorded (via `/download/`) |
+| `early_access_click` | **1** | ✅ First live Early Access click recorded (via `/download/`) |
+| `cta_download_click` | **0** | Tracking Active |
+| `blog_cta_click` | **0** | Blog-to-app bridge still 0% across 54 blog sessions |
+| **Total App CTA Clicks** | **2** | **`siteAppCtrPct`: 2.82% (up from 0.0%) / `blogAppCtrPct`: 0.0%** |
+
+**Key GA4 Funnel Leak & Conversion Findings (15 blog pages with >=3 sessions or >=90s dwell & 0 CTA clicks):**
+- **Conversion Proof on `/download/`:** `/download/` logged `1` session, `100%` engagement, `90.1s` avg dwell, and **2 App CTA clicks (`200%` app CTR: 1 `play_store_click` + 1 `early_access_click`)**. Getting blog readers to `/download` (or direct Google Play buttons placed higher in articles) is the highest-leverage conversion bottleneck.
+- **Trailing-Slash Path Fragmentation Alert:** `/blog/orange-ca-termites` (no trailing slash) still logged `5` sessions at `0.0%` engagement (`0.0s` dwell) — enforcing strict trailing slashes on all `/blog/<slug>/` internal links.
+- **Urgent Unrefreshed Funnel Leaks (Still Serving Legacy Aug/Sep Templates):**
+  1. `/blog/berkeley-ca-termites/` (`3` sessions, `33.3%` eng, `52.5s` dwell, `0` CTA clicks — queued for this week's MWF refresh).
+  2. `/blog/johns-creek-ga-termites/` (`1` session, `100%` eng, **`1,461.3s` / 24.4m dwell**, **11 corrupted `,000` dollar typos** — queued #3 for Wednesday refresh!).
+  3. `/blog/newport-beach-ca-termites/` (`1` session, `100%` eng, **`797.6s` / 13.3m dwell**, **39 GSC imp + 1 click** — queued #4 for Wednesday refresh!).
+  4. `/blog/topeka-ks-termites/` (`1` session, 2 pageviews, **`636.5s` / 10.6m dwell**, **pos 4.89 + 1 click (11.1% CTR)** — queued #6 for Friday refresh!).
+  5. `/blog/corpus-christi-tx-termites/` (`1` session, `187.9s` dwell, **pos 9.14 + 1 click (14.29% CTR)**, **10 corrupted `,000` dollar typos** — queued #2 for Monday refresh!).
+  6. `/blog/cleveland-oh-termites/` (`2` sessions, **`0%` eng / `0s` dwell**, **pos 5.71 + 1 click (14.29% CTR)**, **10 corrupted `,000` dollar typos** causing immediate bounces — queued #1 for Monday refresh!).
+
+### 2. Google Search Console Overview (Oct 30 – Nov 26, 2026)
+- **Top 40 Ranking Pages Totals:** **1,231 impressions** (**+38.0% WoW** vs. 892 on Nov 22), **12 organic clicks** (**+100.0% WoW** vs. 6 on Nov 22; **4x** vs. Nov 15), **0.97% CTR** (+44.8% relative lift), **17 striking-distance opportunities** (up from 10).
+- **Zero Ranking 404s:** Restoring `dallas-tx-termites` on Monday Nov 23 eliminated all active 404 URLs in GSC/GA4.
+- **State Disclosure Hub Proof of Concept:** Newly published `/blog/california-tds-spq-disclosure-guide/` climbed to **Position 8.25** with **32 impressions and 1 organic click (`3.12%` CTR)** — validating our state hub strategy!
+- **All 12 Click-Generating URLs:** `/` (`1` / `32` imp / pos `3.41`), `/blog/honolulu-hi-termites/` (`1` / `54` / pos `15.89`), `/blog/newport-beach-ca-termites/` (`1` / `39` / pos `27.85`), `/blog/columbia-md-termites/` (`1` / `38` / pos `24.89`), `/blog/california-tds-spq-disclosure-guide/` (`1` / `32` / pos `8.25`), `/blog/carlsbad-ca-termites/` (`1` / `30` / pos `25.10`), `/blog/bloomington-in-termites/` (`1` / `24` / pos `18.42`), `/blog/yuma-az-termites/` (`1` / `14` / pos `7.07`), `/blog/cambridge-ma-termites/` (`1` / `13` / pos `13.46`), `/blog/topeka-ks-termites/` (`1` / `9` / pos `4.89`), `/blog/cleveland-oh-termites/` (`1` / `7` / pos `5.71`), `/blog/corpus-christi-tx-termites/` (`1` / `7` / pos `9.14`).
+- **Critical Diagnostic Audits Uncovered Today:**
+  1. **4 Active Traffic/Click Pages Still Have Corrupted `,000` Currency Typos:** `cleveland-oh-termites` (10 hits, pos 5.71 click bouncing at 0% eng!), `corpus-christi-tx-termites` (10 hits, pos 9.14 click), `johns-creek-ga-termites` (11 hits, 24.4m dwell), and `riverside-ca-termites` (10 hits, 30+ query imp). All promoted to the top of `refreshQueue`.
+  2. **2 Pre-Nov-18 Refreshes Missing Dual-Button `.mid-article-cta`:** `boston-ma-roofs` (38 imp @ pos 6.84, 0% CTR) and `albuquerque-nm-termites` (36 imp @ pos 6.58, 0% CTR) still use legacy green inline `<div>` banners; added to `refreshQueue`.
+  3. **Active Keyword Cannibalization Clusters:**
+     - `"termite inspection"`: **19 city pages competing** (`allentown-pa` 18 imp @ pos 12.67, `rochester-ny` 18, `beaumont-tx` 16 @ pos 19.5, `amarillo-tx` 9, `thousand-oaks-ca` 7, `roanoke-va` 7, etc.) — newly published `/blog/termite-inspection-wdo-wdi-report-buyer-guide/` now receiving upward links from refreshed city guides.
+     - `"termites in old new england homes"`: **21 impressions split across 4 pages** (`springfield-ma` 10 @ pos 13.3, `norwalk-ct` 4, `cranston-ri` 4, `cambridge-ma` 3 @ pos 4.67) — promoted to **Priority 0** hub!
+     - `"termites in utah"` / `"utah termites"`: **67 impressions split across 3 pages** (`salt-lake-city` 35, `sandy` 25, `sandy-hills` 7) — newly published `utah-termites-real-estate-disclosure-guide` (Nov 25) now indexing.
+- **Surging State Clusters by Impressions (Top 40 Pages + Query Gaps):** Texas (`205+` page imp + `79+` Round Rock queries), California (`150+` page imp + `100+` query imp across Lake Forest, Riverside, Redwood City, Orange, Lancaster, Tracy), Illinois (`122` imp: Chicago Roofs), New York (`90` imp: Buffalo 69 @ pos 10.75, Corona 11, Brooklyn Roofs 10 @ pos 9.0), North Carolina (`83` imp: Asheville 65, Cary 18 + Fayetteville 16), Oregon (`77+` imp: Salem 63 query imp + Bend 14 @ pos 11.5), Indiana (`60` imp: Carmel 36, Bloomington 24 + 1 click), Virginia (`57+` Roanoke query imp), Hawaii (`54` imp: Honolulu + 1 click), Massachusetts (`51` imp: Boston Roofs 38 @ pos 6.84, Cambridge 13 + 1 click), Ohio (`50` imp: Cincinnati 32, Akron 11, Cleveland 7 + 1 click), Pennsylvania (`48` imp: Allentown), South Carolina (`46+` imp: Columbia 31, Mt Pleasant 15), Maryland (`38` imp + 1 click), New Mexico (`36` imp @ pos 6.58), Alabama (`32` imp: Birmingham), Arizona (`31` imp + 1 click: Chandler 17, Yuma 14).
+
+### 3. Immediate Closed-Loop Optimizations Applied Today (Top 3 Unoptimized Striking-Distance Pages)
+1. **`/blog/allentown-pa-termites/` (#1 Unoptimized Striking Distance: 48 total imp @ pos 18.62; `"termite inspection"` 18 imp @ pos 12.67 + `"termites in pennsylvania"` 18 imp @ pos 19.83; 0% CTR):**
+   - Retitled from *"The Ultimate Guide..."* to *"Termites in Pennsylvania & Allentown: PAR Form SPD, NPMA-33 Inspections & Credits"*, removed first-person attorney impersonation, added Lehigh Valley neighborhood risk table, `$95–$61,200+` contractor cost table, dual-button `.mid-article-cta`, in-copy `/download` editorial bridge, exact-query FAQs, and upward hub links to `/blog/pennsylvania-sellers-property-disclosure-statement-guide/`, `/blog/termite-inspection-wdo-wdi-report-buyer-guide/`, `/blog/buying-house-with-termite-history-disclosure-guide/`, and `/blog/how-to-write-repair-credit-addendum-after-inspection/`.
+2. **`/blog/beaumont-tx-termites/` (#1 Highest-Impression Page Sitewide: 167 total imp; `"termite inspection"` 16 imp @ pos 19.5 + `"termites beaumont tx"` 11 imp @ pos 14.82 + 80+ Beaumont termite control/treatment imp; 0% CTR):**
+   - Retitled to *"Termites in Beaumont, TX: Formosan Risks, TDA WDI Inspections & TREC Disclosure Guide"*, removed first-person attorney impersonation, added Beaumont neighborhood risk table, `$95–$63,800+` Formosan structural cost table, dual-button `.mid-article-cta`, in-copy `/download` bridge, exact-query FAQs, and upward hub links to `/blog/texas-trec-sellers-disclosure-guide/`, `/blog/termite-inspection-wdo-wdi-report-buyer-guide/`, `/blog/buying-house-with-termite-history-disclosure-guide/`, and `/blog/how-to-write-repair-credit-addendum-after-inspection/`.
+3. **`/blog/round-rock-tx-termites/` (#1 Single Query Sitewide: `"termite inspection round rock tx"` 65 imp + Page-1 High-Intent Striking Distance: `"round rock termite damage lawyer"` 10 imp @ pos 5.70; 0% CTR):**
+   - Retitled to *"Termite Inspection Round Rock, TX: TREC Disclosures, WDI Reports & Undisclosed Damage Rights"*, added dedicated section contrasting post-close Texas DTPA / Property Code § 5.008 legal remedies vs. pre-close AI disclosure scanning, Round Rock neighborhood risk table, `$95–$53,800+` cost table, dual-button `.mid-article-cta`, `/download` bridge, exact-query FAQs, and upward hub links to `/blog/texas-trec-sellers-disclosure-guide/`, `/blog/termite-inspection-wdo-wdi-report-buyer-guide/`, `/blog/seller-disclosure-fraud-nondisclosure-remedies/`, and `/blog/how-to-write-repair-credit-addendum-after-inspection/`.
+
+### 4. Mon/Wed/Fri Pipeline Reprogramming for This Week
+1. **Editorial Queue Re-prioritization (`docs/seo/editorial-queue.csv`):**
+   - **Inserted 3 Priority 0 topics at the VERY TOP of the CSV** so Mon/Wed publish them immediately:
+     - `termites-in-old-new-england-homes-disclosure-guide` (**Consolidates 21+ cannibalizing GSC impressions across 4 New England pages**).
+     - `hawaii-hrs-508d-sellers-property-disclosure-termite-guide` (**Captures Hawaii's surging 54 imp + 1 click + 241.2s dwell** with zero state hub).
+     - `oregon-sellers-property-disclosure-statement-guide` (**Captures Oregon's surging 77+ imp across Salem & Bend** with zero state hub).
+   - **Re-ordered uncompleted rows (Priorities 16–28)** directly by live GSC/GA4 state velocity: Indiana (16: 60 imp + 1 click), Ohio (17: 50 imp + 1 click), Virginia (18: 57+ imp), Maryland (19: 38 imp + 1 click + 10.9m dwell), Arizona (20: 31 imp + 1 click), plus added newly validated state hubs for New Mexico (21: 36 imp @ pos 6.58), South Carolina (22: 46+ imp), and Alabama (26: 32 imp) alongside Georgia (23), Tennessee (24), New Jersey (25), Roof Certification (27), and Miami Termites (28).
+2. **Dynamic Sprint Reprogramming (`docs/seo/active-sprint.json`):**
+   - Kept **`newArticlesPerRun: 2`** and **`refreshesPerRun: 2`** so Mon/Wed/Fri execute **6 high-impact legacy refreshes + 6 new state/regional hubs** this week.
+   - **Rebuilt 16-slug `refreshQueue`** putting the 3 urgent broken-currency active-traffic pages (`cleveland-oh-termites`, `corpus-christi-tx-termites`, `johns-creek-ga-termites`) + top high-dwell/click funnel leaks (`newport-beach-ca-termites`, `berkeley-ca-termites`, `topeka-ks-termites`) as Mon/Wed/Fri's immediate 6 refreshes, followed by `yuma-az-termites`, pre-Nov-18 missing-dual-CTA Page-1 pages (`boston-ma-roofs`, `albuquerque-nm-termites`), and newly emerging Page-1 striking-distance targets (`jackson-ms`, `simi-valley-ca`, `murrieta-ca`, `springfield-ma`, `riverside-ca`, `ventura-ca`, `bloomington-in`).
+   - **Updated `priorityInternalLinkTargets`** with exact verified `/blog/.../` URLs currently ranking #4–15 in GSC plus core anti-cannibalization hubs.
+   - **Upgraded `styleAndCtaDirectives`** with the GA4 `/download/` conversion proof (earlier 35–45% `.mid-article-cta` placement + in-copy `/download` bridge), trailing-slash canonical link enforcement, state-hub replication formula, and pre-Nov-18 legacy green `<div>` upgrade requirement.
+3. **Prompt & Sidecar Evolution (`docs/seo/prompt-template.md` & `write-blog-posts/sidecar.json`):**
+   - Codified earlier dual-button `.mid-article-cta` placement (~35–45% depth), strict trailing-slash `/blog/<slug>/` linking, zero corrupted `,\d{3}` currency checks, pre-Nov-18 green `<div>` CTA upgrades, and strict lowest-numeric-Priority sorting in both `prompt-template.md` and `sidecar.json` while preserving valid JSON and exact `agent_permissions`.
 
 ---
 

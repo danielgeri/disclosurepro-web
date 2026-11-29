@@ -1,135 +1,118 @@
 ---
-title: "The Ultimate Guide to Spotting Termite Damage in Round Rock TX Real Estate Disclosures"
-description: "Buying a home in Round Rock, TX? Discover how Williamson County black gumbo clay and slab foundations conceal subterranean termites, decode TREC Seller's Disclosures & Texas WDI reports, and avoid expensive structural repairs."
+title: "Termite Inspection Round Rock, TX: TREC Disclosures, WDI Reports & Undisclosed Damage Rights"
+description: "Need a termite inspection or facing undisclosed termite damage in Round Rock, TX? Decode TREC OP-H disclosures, TDA WDI reports, Texas DTPA remedies & credits."
 pubDate: "Sep 11 2026"
+updatedDate: "Nov 29 2026"
 heroImage: "../../assets/red_flags_hero.jpg"
 ---
 
-Local real estate attorneys and buyer's brokers regularly counsel homebuyers through the unique legal protections and structural vulnerabilities inherent in purchasing Central Texas real estate. Round Rock has consistently ranked among the fastest-growing residential markets in the country. Drawn by top-rated Round Rock ISD schools, proximity to the Dell corporate headquarters, and vibrant community parks, buyers explore an expansive selection of neighborhoods—from established tree-canopied enclaves like Round Rock West and Brushy Creek to master-planned communities like Teravista, Forest Creek, Behrens Ranch, and Sonoma.
+Accepting a rushed **Texas Official Wood Destroying Insect (WDI) Report**—or glancing past a softened *"preventative garage treatment"* note in Paragraph 4 of the **TREC Form OP-H / TXR-1406 Seller's Disclosure Notice** during a tight 5-to-7-day Round Rock Option Period—routinely leaves Williamson County homebuyers absorbing **$10,000 to $53,800+ in slab bottom-plate, load-bearing stud, and second-story joist repairs**.
 
-Yet behind elegant Texas limestone facades, manicured St. Augustine turf, and modern open-concept floor plans lies an insidious underground menace: subterranean termites. Central Texas’s climate—marked by blistering triple-digit summer heat, prolonged droughts interrupted by intense flash flooding, and expansive Blackland Prairie clay soils—creates ideal conditions for Eastern Subterranean Termites (*Reticulitermes flavipes*) and Arid-land Subterranean Termites (*Reticulitermes tibialis*). In Round Rock's ubiquitous concrete slab-on-grade construction, expansive soils cause foundational stress cracks and plumbing rough-in separations that provide subterranean pests with hidden entryways directly into bottom plates, load-bearing stud bays, and second-story roof trusses.
+Because eastern and central Round Rock sit squarely over highly expansive **Blackland Prairie "black gumbo" clay**, seasonal droughts and flash floods shift concrete slab-on-grade foundations every year, opening hairline stress cracks and bathtub plumbing cutouts that let **Eastern Subterranean** and **Arid-Land Subterranean Termites** invade homes undetected. Whether you are ordering a **termite inspection in Round Rock, TX** before closing or researching your legal rights after discovering concealed termite damage, cross-checking seller disclosures against our [Texas TREC Seller's Disclosure Notice guide](/blog/texas-trec-sellers-disclosure-guide/) and [Termite Inspection (WDO / WDI Report) Buyer Guide](/blog/termite-inspection-wdo-wdi-report-buyer-guide/) protects your equity before litigation is ever necessary.
 
-In Round Rock's highly competitive housing market, where buyers often face quick-turnaround option periods lasting just five to seven days, thorough document diligence is frequently compromised. Overlooking ambiguous entries on the Texas Real Estate Commission (TREC) Seller’s Disclosure Notice or accepting a rushed Texas Official Wood Destroying Insect (WDI) inspection can leave an unsuspecting homeowner on the hook for structural repairs exceeding $50,000. This guide provides a comprehensive overview of localized termite biology, Round Rock's structural vulnerabilities, Texas disclosure statutes under the Texas Property Code, and the severe financial implications of undetected insect activity.
+---
 
-## The Hidden Threat: Termite Vulnerabilities Across Round Rock and Williamson County
+## Why Round Rock Slab-on-Grade Homes Are High-Risk for Termites
 
-Round Rock’s geographic location along the Balcones Escarpment, expansive clay soil dynamics, and standard construction methods create heightened risks for subterranean termite activity.
+Many Central Texas buyers assume concrete slab foundations keep termites out. In Williamson County, four localized geology and construction realities create hidden subterranean entryways:
 
-### Why Expansive Clay Soils and Slab-on-Grade Foundations Accelerate Infestations
+- **Expansive Montmorillonite Clay Shrink-Swell Cycles:** Houston Black and Austin silty clays shrink drastically during 100°F+ summers and heave aggressively after fall storms. That continuous movement creates hairline slab fractures—and subterranean termites need a gap of only **1/32 inch** (the thickness of a business card) to enter beneath tile, hardwood, or carpet without leaving exterior mud tubes.
+- **Bathtub Traps & Slab Plumbing Penetrations:** The #1 termite entry point in Round Rock slab homes is the unsealed blockout box beneath first-floor shower pans, whirlpool tubs, and toilets. Thermal expansion degrades PVC-to-slab seals over time, giving foraging colonies dark, warm access straight into interior bathroom walls and second-story plumbing chases.
+- **Foundation Soaker Hoses ("Irrigation Oasis Effect"):** Homeowners run perimeter soaker hoses and sprinklers during Texas droughts to stabilize clay slabs—inadvertently creating a year-round moisture corridor that draws subterranean colonies directly to exterior slab edges and brick weep holes.
+- **Spring Swarm Timing:** Both **Eastern Subterranean (*Reticulitermes flavipes*)** and **Arid-Land Subterranean (*Reticulitermes tibialis*)** reproductives swarm on warm mornings after spring rains between **February and May**. Discarded pale wings on windowsills, bathroom counters, or garage floors point to an established colony beneath the slab.
 
-Several localized environmental and structural factors heighten termite vulnerability across Round Rock:
+### Round Rock Neighborhood Structural Risk Breakdown
 
-- **Expansive Montmorillonite "Black Gumbo" Clay:** Much of eastern and central Round Rock sits upon the Blackland Prairie belt, characterized by Houston Black and Austin silty clay soils. These soils exhibit an exceptionally high shrink-swell capacity. During severe Texas summer droughts, the soil shrinks drastically and pulls away from concrete slab foundations, creating deep vertical soil fissures. When autumn rains arrive, the clay swells aggressively, exerting immense hydraulic pressure on the foundation.
-- **Slab Stress Cracks and Expansion Joints:** The continuous seasonal movement of expansive clay generates hairline stress cracks across residential concrete slabs. Subterranean termites require an opening of only 1/32 of an inch—roughly the thickness of a business card—to enter a home. They travel straight through slab micro-fractures, penetrating directly beneath carpet, hardwood flooring, or tile without leaving visible exterior mud tubes.
-- **Plumbing Penetrations and Bath Traps:** Slab-on-grade construction requires plumbing pipes for showers, bathtubs, and toilets to penetrate through blockouts in the concrete foundation. Because plumbing lines expand and contract with hot and cold water usage, the perimeter seal between the PVC pipe and the slab degrades over time. Bath traps beneath first-floor tubs and showers represent the number-one termite entry point in Williamson County homes.
-- **Irrigation Oasis Effect:** In response to searing summer heat, homeowners routinely run perimeter soaker hoses and automated sprinkler systems to protect slab foundations from drying out. While beneficial for foundation stabilization, this constant perimeter irrigation creates an artificial subterranean oasis that attracts foraging termite colonies directly to the home's foundation edge.
-- **Neighborhood Architectural Vulnerabilities in Round Rock:**
-  - *Brushy Creek & Round Rock West:* 1970s–1990s single-family homes featuring mature trees with extensive root systems that draw moisture from foundation edges, creating slab settlement cracks and timber-to-soil contacts at patio enclosures.
-  - *Teravista & Forest Creek:* 2000s–2010s master-planned developments featuring post-tensioned slab-on-grade foundations with extensive masonry veneer weep holes situated near exterior ground mulch.
-  - *Behrens Ranch & Sonoma:* Large two-story homes where first-floor slab intrusions allow termites to travel up interior plumbing chases into second-floor floor systems and attic roof trusses undetected.
+| Round Rock Neighborhood | Dominant Housing Stock | Primary Termite & Disclosure Vulnerability |
+| :--- | :--- | :--- |
+| **Brushy Creek & Round Rock West** | 1970s–1990s brick single-family slabs | Mature tree root systems drawing moisture from slab edges, hairline foundation cracks, bath-trap entry, and enclosed patio wood-to-soil contact. |
+| **Teravista & Forest Creek** | 2000s–2010s master-planned post-tension slabs | Automated perimeter irrigation moisture against brick veneer weep holes buried beneath heavy landscape mulch. |
+| **Behrens Ranch & Sonoma** | Large two-story suburban framing | First-floor slab penetrations allowing colonies to climb interior wet walls into second-story floor joists and attic trusses unseen. |
+| **Downtown & Chisholm Trail** | Older pierced-slab & pier-and-beam bungalows | Aging utility trenches, low-clearance crawlspaces, and prior unverified chemical barriers whose 7–10 year efficacy has expired. |
 
-### Pest Biology: Subterranean Termites in Central Texas
+---
 
-Homeowners in Round Rock contend primarily with two aggressive subterranean species:
+## Round Rock Termite Inspection Rules: TREC Form OP-H & TDA SPCS WDI Reports
 
-- **Eastern Subterranean Termites (*Reticulitermes flavipes*):** The most common wood-destroying pest in Central Texas. Colonies reside deep in the subterranean soil matrix, often containing hundreds of thousands to over a million individuals. Worker termites forage relentlessly for cellulose found in structural wood framing, oriented strand board (OSB), and drywall paper facing. Because open air quickly dries out their soft bodies, they build protective earthen mud tubes composed of soil particles, saliva, and fecal matter over exterior slab edges and interior plumbing stacks. They feed along the softer spring growth rings of wood, hollowing out structural wall framing while leaving a deceptive paper-thin shell of outer paint intact.
-- **Arid-land Subterranean Termites (*Reticulitermes tibialis*):** Adapted to dry prairie conditions, these termites burrow several feet below ground to evade arid surface heat. They are highly active during spring and fall, exploiting foundation cracks created by summer soil desiccation.
-- **Swarming Timelines in Round Rock:** Subterranean reproductive alates swarm on warm, sunny mornings following heavy spring rains between February and May. Finding discarded translucent insect wings on windowsills, bathroom countertops, or garage floors is a definitive indicator of an active subterranean colony nesting beneath the slab.
+Texas real estate buyers rely on two distinct documents during the TREC Option Period—and understanding where general inspections stop prevents five-figure blindspots:
 
-<div style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-left: 4px solid #16a34a; padding: 1.5rem; border-radius: 0 8px 8px 0; margin: 2rem 0; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);">
-  <h4 style="margin-top: 0; color: #166534; font-size: 1.1rem; font-weight: 700;">Tired of manually reading 200-page disclosures?</h4>
-  <p style="margin-bottom: 0; color: #15803d; font-size: 1rem;">Let <strong style="color: #166534;">DisclosurePro AI</strong> scan your documents for hidden termite damage, structural issues, and unpermitted work in 10 seconds. <a href="/download" style="color: #16a34a; font-weight: 700; text-decoration: underline;">Try it free today.</a></p>
-</div>
+### 1. Texas Property Code § 5.008 & TREC Form OP-H Paragraph 4
+Sellers of single-family homes must deliver a written Seller's Disclosure Notice (**TREC OP-H** or **Texas Realtors TXR-1406**) on or before the effective contract date. Paragraph 4 explicitly asks about:
+- Active termites or wood-destroying insects.
+- Termite or wood-rot damage needing repair.
+- Previous termite damage and previous termite treatments.
+- Existing or transferable termite service warranties.
 
-## Texas Real Estate Disclosure Laws: Texas Property Code § 5.008 & The Texas WDI Report
+### 2. What a Round Rock Termite Inspection (TDA WDI Report) Actually Covers
+Under **TREC Inspector Standards of Practice (22 TAC § 535.227)**, a general home inspector is **not required** to inspect for wood-destroying insects or open finished surfaces. You must order an independent **Texas Official Wood Destroying Insect (WDI) Report** from a **Texas Department of Agriculture Structural Pest Control Service (SPCS)** licensed applicator ($95–$175):
+- **Part 2:** Evidence of active infestation, previous infestation, or prior sub-slab chemical drill holes.
+- **Part 3:** Visible insect damage and structural evaluation recommendations.
+- **Part 4 (Critical Blindspot):** Obstructed or inaccessible areas—almost always listing **bathtub trap boxes, tiled shower walls, fixed cabinetry, and mulch-covered brick weep holes**. A "clean" WDI report only covers surfaces the technician could physically see.
 
-Texas real estate transactions are governed by statutory seller disclosure obligations combined with stringent consumer protection statutes.
+---
 
-### The Statutory Framework: Texas Property Code § 5.008
+<aside class="mid-article-cta" aria-label="Scan your Round Rock disclosure packet with DisclosurePro AI">
+  <h3>Reviewing a Round Rock TREC Disclosure &amp; Texas WDI PDF Before Your Option Period Ends?</h3>
+  <p>Upload your TREC OP-H disclosure, general inspection, and TDA WDI report PDFs to <strong>DisclosurePro AI</strong>—spot hidden bath-trap exclusions, cross-check contradictions with exact page citations, and build your repair credit request in 10 seconds (1st property free).</p>
+  <div class="mid-article-cta-buttons">
+    <a href="https://play.google.com/store/apps/details?id=ai.disclosurepro.app" target="_blank" rel="noopener noreferrer" class="mid-cta-btn-play" data-gtag-event="play_store_click" data-gtag-label="blog_mid_cta_google_play">Get Free App on Google Play 🚀</a>
+    <a href="/download" class="mid-cta-btn-web" data-gtag-event="blog_cta_click" data-gtag-label="blog_mid_cta_ios_web">iPhone &amp; Web Upload &rarr;</a>
+  </div>
+</aside>
 
-Under Texas Property Code § 5.008, a seller of single-unit residential real property must deliver a written notice of property condition to the prospective buyer on or before the effective date of the contract:
+---
 
-- **TREC Form OP-H / Texas Realtors TXR 1406 (Seller's Disclosure Notice):** The standardized Texas disclosure forms require sellers to answer specific questions regarding pest infestations and related damage in **Paragraph 4**:
-  - *"Active Termites (includes wood destroying insects)"*
-  - *"Termite or Wood Rot Damage Needing Repair"*
-  - *"Previous Termite Damage"*
-  - *"Previous Termite Treatment"*
-  - *"Previous structural or roof repair"*
-- **The Seller's Duty of Good Faith and Actual Knowledge:** Under Texas law, disclosures must be completed to the best of the seller's belief and knowledge. While sellers are not required to hire pest inspectors to complete the form, they are legally prohibited from concealing known past infestations, previous chemical perimeter treatments, or repairs made to termite-damaged framing.
-- **The Texas Deceptive Trade Practices-Consumer Protection Act (DTPA):** Texas Business & Commerce Code § 17.46 et seq. provides powerful remedies for buyers who are deceived by sellers or listing agents. Under the DTPA, if a seller knowingly or intentionally conceals a material defect—such as covering over active termite damage with drywall patching—the court may award treble (triple) damages plus reasonable attorney's fees.
-- **The Texas Official Wood Destroying Insect (WDI) Report:** In Texas, professional pest inspections must be completed by a licensed technician certified under the Texas Department of Agriculture Structural Pest Control Service (SPCS). The standardized Texas WDI report catalogs:
-  - Part 2: Evidence of active infestation, previous infestation, and prior chemical treatments.
-  - Part 3: Damage observed from wood-destroying insects and recommendations for structural evaluation.
-  - Part 4: Inaccessible areas of the home (such as bath traps, areas behind fixed wall paneling, and perimeter slab edges covered by soil or foliage).
+## Undisclosed Termite Damage in Round Rock: Legal Remedies vs. Pre-Close Leverage
 
-### Common Disclosure Evasions in Round Rock Real Estate
+Homebuyers who discover severe termite destruction after moving in frequently search for a **Round Rock termite damage lawyer**. Under Texas law, post-closing remedies center on three statutes we analyze in depth in our [Seller Disclosure Fraud & Nondisclosure Remedies guide](/blog/seller-disclosure-fraud-nondisclosure-remedies/):
 
-In Round Rock transactions, sellers and listing agents frequently employ evasive phrasing to satisfy disclosure questions while minimizing the appearance of structural compromise:
+1. **Texas Property Code § 5.008 & Statutory Real Estate Fraud (Tex. Bus. & Com. Code § 27.01):** Prohibits sellers from making false representations of past or existing material facts—or actively concealing known termite framing damage behind fresh drywall or paint—to induce a sale.
+2. **Texas Deceptive Trade Practices-Consumer Protection Act (DTPA — Tex. Bus. & Com. Code § 17.46 et seq.):** If a buyer proves in a Williamson County court that a seller or flipper *knowingly* or *intentionally* concealed active termite damage or lied on TREC OP-H Paragraph 4, courts may award actual economic damages, reasonable attorney's fees, and **up to treble (triple) damages** for intentional fraud.
+3. **Why Pre-Close Detection Beats Litigation:** Winning a post-close DTPA or fraud lawsuit requires proving the seller had **actual prior knowledge** (via prior pest invoices, undisclosed inspection reports, or contractor witnesses), often takes 12–24 months in legal fees, and faces arbitration clauses or "As-Is" contract defenses.
 
-- *"Preventative perimeter barrier treatment applied in 2021 by local pest control company; warranty expired."* (Fails to disclose that the treatment was initiated because active mud tubes were found ascending the master bath plumbing cutout).
-- *"Minor sheetrock repair behind laundry room baseboards following washer hose replacement."* (Conceals that subterranean termites had infested the damp bottom plates behind the washing machine).
-- *"Hairline expansion crack in garage slab sealed with epoxy."* (Masks the fact that termites used that exact slab crack to access structural wall framing).
+### Cross-PDF Contradictions That Catch Concealment Before Closing
+Instead of hoping to prove fraud after closing, scan for subtle cross-document mismatches during your 5-to-7-day Option Period:
+- **TREC OP-H says:** *"Preventative perimeter treatment around garage in 2020 during patio expansion; warranty expired."*
+  **TDA WDI Part 4 notes:** *"Master bath plumbing access concealed; exterior slab weep holes buried by mulch."*
+- **Seller checks "No" to structural damage.**
+  **General Inspection Photo (Page 41) shows:** *"Freshly patched sheetrock behind laundry baseboards and epoxy-filled expansion crack in garage slab."*
 
-## The Manual Review Problem: Concealed Red Flags in Central Texas Due Diligence Packets
+Instead of manually cross-referencing 150+ pages of TREC disclosures, WDI exclusions, and home inspection photos under a 5-day Williamson County Option Period, upload your full packet to the [DisclosurePro AI app](/download) to surface buried contradictions, cite exact PDF pages, and calculate defensible repair credits before closing.
 
-A standard Round Rock residential transaction requires reviewing a substantial collection of technical documents during a rapid contractual option period (commonly 5 to 7 days):
+---
 
-- The standard TREC One to Four Family Residential Contract (Resale).
-- The completed TREC OP-H or Texas Realtors TXR 1406 Seller's Disclosure Notice.
-- A 40-to-70-page professional home inspection report.
-- The certified Texas SPCS Official Wood Destroying Insect report.
-- Williamson County property tax records, HOA covenants, and subdivision plat maps.
+## Round Rock Termite Inspection, Treatment & Structural Repair Cost Breakdown
 
-### The Inherent Limitation of Texas General Home Inspections
+Standard Texas homeowners insurance excludes termite damage as preventable maintenance. When a WDI inspection or targeted moisture check reveals active colonies or prior unrepaired damage during your Option Period, use these Williamson County contractor ranges to draft a clean [seller repair credit addendum](/blog/how-to-write-repair-credit-addendum-after-inspection/):
 
-Prospective buyers often believe their general home inspector will identify all termite problems. However, Texas Real Estate Commission (TREC) Standards of Practice for professional inspectors (§ 535.227) explicitly exclude wood-destroying insects:
+| Inspection, Treatment, or Structural Repair Item | Typical Round Rock / Williamson County Cost Range |
+| :--- | :--- |
+| **TDA SPCS Official Wood Destroying Insect (WDI) Report** | $95 – $175 |
+| **Sub-Slab Drilling, Rodding & Termidor Liquid Soil Barrier** | $1,400 – $3,200 |
+| **Perimeter In-Ground Bait Station Installation (Year 1)** | $1,100 – $2,200 |
+| **Bath-Trap Access Cutout, Termiticide Foam & Collar Sealing** | $1,200 – $2,600 |
+| **Temporary Hydraulic Wall Shoring & Second-Story Support** | $4,200 – $6,800 |
+| **Master Bath Tile / Tub Demolition & Drywall Removal** | $3,500 – $5,200 |
+| **Structural Slab Bottom-Plate & Load-Bearing Stud Replacement** | $8,500 – $15,500 |
+| **Second-Story Floor Joist Sistering & Engineering Certification** | $7,500 – $12,200 |
+| **Bathroom Reconstruction, Tile Work & City of Round Rock Permits** | $6,500 – $9,900 |
+| **Severe Unrepaired Slab-Intrusion Structural Rebuild (Brushy Creek)** | **$28,000 – $53,800+** |
 
-> *"The inspector is not required to inspect for wood-destroying insects or organisms, determine the presence of hidden pests, or dismantle finished surfaces, subfloor assemblies, or enclosed bath traps."*
+### Brushy Creek 1996 Two-Story Case Study: How a 5-Day Option Period Miss Costs $53,800
+Consider a $465,000 four-bedroom brick home on Great Oaks Drive where TREC OP-H Paragraph 4 lists a *"2020 preventative garage barrier"* and the WDI report clears visible rooms while excluding the **master bath plumbing trap and mulch-covered weep holes**. Ten months after closing, spongy baseboards near the whirlpool tub reveal subterranean termites entered through a 1/16-inch slab crack beneath the tub drain—destroying 22 linear feet of structural bottom plates, seven load-bearing studs, and second-story bedroom joists. Total out-of-pocket cost: **$53,800** ($3,200 sub-slab treatment + $6,400 hydraulic shoring + $4,800 bathroom demolition + $14,600 bottom-plate/stud rebuild + $9,800 second-floor joist sistering + $2,600 plumbing collar sealing + $7,500 bath restoration + $2,400 engineering/permits + $2,500 miscellaneous trim/paint). Demanding original 2020 treatment records, bath-trap inspection access, and infrared moisture checks during the Option Period turns a post-closing lawsuit nightmare into pre-close credit leverage.
 
-In Round Rock homes with drywall finishes, tiled shower enclosures, or finished baseboards, a general home inspector will not open walls. If a homebuyer does not cross-reference the inaccessible areas listed on the Texas WDI report against the seller’s responses in Paragraph 4, extensive termite destruction will stay concealed until walls begin to soften.
+---
 
-## Financial Impact: A Round Rock Neighborhood Case Study
+## Frequently Asked Questions About Round Rock Termite Inspections & Disclosures
 
-To see how vague disclosure language and rapid option periods lead to severe financial consequences, examine this realistic scenario from the **Brushy Creek neighborhood in Round Rock**.
+### How much does a termite inspection cost in Round Rock, TX and what does it cover?
+An official **Texas SPCS Wood Destroying Insect (WDI) inspection** in Round Rock typically costs **$95 to $175**. A licensed technician inspects accessible interior and exterior areas for active subterranean or drywood termites, past chemical drill holes, conducive conditions (like mulch touching brick weep holes), and visible wood damage—and lists all excluded areas in Part 4 so you know where hidden risk remains.
 
-### The 1996 Two-Story Brick Home on Great Oaks Drive
+### When should I consult a Round Rock termite damage lawyer for concealed seller defects?
+If you have already closed on a Round Rock property and uncovered major termite framing damage alongside evidence that the seller **knew about and concealed it**—such as prior pest invoices from neighbors or exterminators, fresh drywall hiding hollowed studs, or omitted TREC OP-H Paragraph 4 disclosures—consult a licensed Texas real estate litigation attorney promptly to preserve claims under **Texas Property Code § 5.008**, **Tex. Bus. & Com. Code § 27.01**, and the **Texas DTPA** (which generally carries a two-year discovery statute of limitations). Document everything with dated contractor photos and structural engineering reports before beginning demolition.
 
-Jason and Amanda relocated to Round Rock for a software engineering position in the Austin tech corridor, purchasing a 1996 four-bedroom brick home on Great Oaks Drive for $465,000. In Paragraph 4 of the Texas Seller's Disclosure Notice, the seller checked "Yes" to previous treatment, adding a note: *"Perimeter barrier treatment applied around garage in 2020 as preventative measure during patio expansion; no issues since."* The attached Texas SPCS WDI report noted "no visible active infestation on accessible interior surfaces," but listed the master bathroom plumbing access and exterior weep holes covered by landscape mulch as inaccessible.
+### Can termites infest a concrete slab house in Round Rock, TX?
+Yes. While termites cannot eat concrete, Round Rock's expansive black gumbo clay continuously opens hairline expansion cracks and breaks seals around slab plumbing penetrations. Subterranean termites need only a **1/32-inch opening** beneath a bathtub trap, shower drain, or garage cold joint to reach untreated wooden bottom plates unseen.
 
-Operating under a compressed 5-day option period in a fast-paced spring market, Jason and Amanda accepted the seller's preventative maintenance explanation and closed on the purchase.
-
-Ten months later, Amanda noticed that the baseboards around the master bathroom whirlpool tub felt soft and appeared slightly wavy. When a licensed plumbing and remodeling contractor removed the tub skirt, the full extent of the damage was exposed. Subterranean termites had penetrated through a 1/16-inch settling crack in the concrete slab beneath the tub drain cutout. Because the area was continuously dark and warm, the insects had quietly consumed 22 linear feet of structural bottom plates, eaten through seven load-bearing 2x4 wall studs in the bathroom party wall, and traveled up into the second-story floor joists supporting the bedroom above.
-
-### Itemized Out-of-Pocket Repair Costs
-
-Because the transaction had finalized and the option period had expired, Jason and Amanda had to pay for all repairs directly:
-
-- **Emergency Sub-Slab Drilling, Rodding, and Termiticide Soil Barrier Injection:** $3,200
-- **Temporary Hydraulic Wall Shoring and Second-Story Structural Support:** $6,400
-- **Demolition of Master Bathroom Tile, Whirlpool Tub, and Damaged Drywall:** $4,800
-- **Replacement of 22 Linear Feet of Structural Slab Bottom Plates & 7 Load-Bearing Studs:** $14,600
-- **Second-Floor Timber Joist Sistering and Structural Reinforcement:** $9,800
-- **Plumbing Cutout Sealing with Polyurethane Termiticide Collars and Concrete Patching:** $2,600
-- **Master Bathroom Drywall, Custom Shower/Tile Installation, and Trim Restoration:** $7,500
-- **City of Round Rock Building Permits, Structural Engineering Certification, and Inspections:** $2,400
-- **Total Financial Impact:** **$53,800**
-
-What appeared to be a minor, resolved preventative treatment note resulted in an unexpected $53,800 structural rebuilding ordeal.
-
-## Frequently Asked Questions about Termites in Round Rock, TX
-
-### 1. Are termite inspections mandatory when purchasing a home in Round Rock, Texas?
-Texas state law does not mandate a termite inspection for cash transactions. However, institutional mortgage lenders—including conventional, FHA, and VA loan programs—almost universally require a clean Texas SPCS Official Wood Destroying Insect report before issuing closing funds. Given the high subterranean termite activity across Williamson County's clay soils, an independent WDI inspection is an essential protection for every buyer.
-
-### 2. Can termites infest a home built on a concrete slab in Round Rock?
-Yes. Termites cannot consume concrete, but a slab-on-grade foundation offers multiple entry pathways. Subterranean termites require an opening of only 1/32 of an inch to enter a home. They penetrate through hairline expansion cracks, stress fractures caused by shifting clay soils, and the gaps surrounding plumbing lines beneath tubs, showers, and toilets.
-
-### 3. What legal remedy exists if a Round Rock seller concealed known termite damage?
-Under the Texas Deceptive Trade Practices Act (DTPA) and Texas Property Code § 5.008, a seller who knowingly fails to disclose known termite infestations or structural damage can be held liable for actual damages, court costs, and up to three times actual damages (treble damages) for intentional fraud. To succeed in a Williamson County district court, the buyer must prove the seller had actual knowledge of the defect at the time of disclosure.
-
-### 4. What visible red flags should buyers look for during a Round Rock property walkthrough?
-Prospective buyers should look for:
-- Earthen mud shelter tubes crawling up the exterior foundation slab edge or along brick veneer weep holes.
-- Hollow-sounding baseboards or window trim when tapped with a screwdriver handle.
-- Piles of discarded insect wings on interior windowsills or garage floors during spring months.
-- Patched round drill holes spaced 12 inches apart along the perimeter of the garage slab, patio, or front walkway, which indicate prior pressurized chemical injection treatments.
+### Are termite inspections mandatory for buying a home in Round Rock?
+Texas does not mandate a WDI inspection for cash purchases, but **VA, FHA, and many conventional mortgage lenders require a clear Texas SPCS WDI Report before funding**. Even when waived by a lender, ordering an independent WDI inspection on Day 1 of your 5-to-7-day Option Period is the lowest-cost insurance against $50,000+ concealed slab framing repairs.
