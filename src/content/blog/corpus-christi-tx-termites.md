@@ -1,123 +1,129 @@
 ---
-title: "The Ultimate Guide to Spotting Termite Damage in Corpus Christi Real Estate Disclosures"
-description: "Uncover hidden termite risks in Corpus Christi real estate disclosures. Learn Texas Property Code § 5.008, Coastal Bend pest reports, and protect your home investment."
+title: "Termite Inspection Corpus Christi, TX: TREC OP-H, TDA WDI Reports & Credits"
+description: "Protect your Corpus Christi home purchase from $10,000–$55,000 Formosan termite damage. Audit TREC OP-H disclosures, TDA WDI reports & Option Period credits."
 pubDate: "Aug 21 2026"
+updatedDate: "Nov 30 2026"
 heroImage: "../../assets/red_flags_hero.jpg"
 ---
 
-As an experienced Texas real estate attorney and active broker representing buyers across Corpus Christi, Nueces County, and the Coastal Bend, I frequently see homebuyers underestimate the severe threat of wood-destroying insects. Located along the Gulf of Mexico, Corpus Christi combines tropical humidity, intense heat, frequent tropical storm activity, and sea-level moisture—creating what entomologists recognize as one of the most active termite habitats in North America.
+Missing an obstructed crawlspace note or a prior Formosan termite treatment clue during your **7-to-10-day Texas Option Period** regularly leaves Corpus Christi and Coastal Bend homebuyers paying **$10,000 to $55,000+ out of pocket** for uninsured structural framing, band-sill, and aerial carton-nest remediation. While **Texas Property Code § 5.008** mandates delivery of the **Texas Seller's Disclosure Notice (TREC Form OP-H or Texas REALTORS® TXR-1406)**, the form reflects only the seller's *actual knowledge*—not a structural warranty.
 
-In the Coastal Bend, termite infestations are not a matter of if, but when. Corpus Christi properties face threats from native subterranean species, devastating invasive Formosan subterranean termites, and airborne drywood termites. Understanding Texas statutory disclosure rules, decoding Texas Department of Agriculture pest inspection reports, and identifying evasive seller phrasing are indispensable steps in safeguarding your home purchase.
+Because Nueces County combines Gulf Coast humidity, high water tables near Corpus Christi Bay and Oso Bay, and aggressive **Formosan subterranean termites**, cross-checking the seller's disclosure packet against an official **Texas Department of Agriculture (TDA) Wood Destroying Insect (WDI) Report** and your general inspection before your Option Period expires is essential to locking in documented closing credits.
 
-## The Hidden Threat: Termites in Corpus Christi and the Coastal Bend
+---
 
-Corpus Christi's maritime climate, saline air, and persistent high humidity accelerate wood decay and foster massive populations of multiple wood-destroying insect species.
+## Why Corpus Christi & the Coastal Bend Face Extreme Termite Pressure
 
-### Why Corpus Christi's Geography and Housing Stock Exacerbate Infestations
+Coastal South Texas experiences average relative humidity above 75%, mild winters with virtually zero deep soil freezes, and seasonal tropical storm moisture—creating year-round breeding conditions for three distinct wood-destroying termite species.
 
-Corpus Christi's housing stock spans vintage coastal cottages in Del Mar and Lamar Park, post-war brick ranches in Central City, and expansive modern subdivisions in South Side and Flour Bluff. Key regional risk factors include:
-- **Subtropical Humidity and High Water Tables:** Corpus Christi experiences average annual humidity exceeding 75% and high summer temperatures in the 90s. Coastal soil moisture levels near Oso Bay and Corpus Christi Bay remain saturated year-round, providing the continuous hydration required by subterranean termite colonies.
-- **Invasive Formosan Subterranean Termites (*Coptotermes formosanus*):** Known as "super termites," Formosan termites form massive colonies containing millions of individuals. They consume structural wood at ten times the rate of native species, can penetrate asphalt roofing materials, and construct aerial carton nests inside wall cavities without needing ground contact if moisture is present from roof or plumbing leaks.
-- **Native Eastern Subterranean Termites (*Reticulitermes flavipes*) and Drywood Termites (*Incisitermes snyderi*):** Native subterranean species attack foundation mudsills and floor framing, while drywood swarmers fly into roof soffits, attic vents, and exposed wooden pergolas during warm spring and summer evenings.
-- **Pier-and-Beam Foundations in Historic Coastal Neighborhoods:** Classic homes in Del Mar and Old Bayview feature wood pier-and-beam construction with unsealed, humid crawl spaces. High ambient moisture softens wood joists, creating an open gateway for subterranean termites and fungal rot.
-- **Slab-on-Grade Foundations in South Side Subdivisions:** In newer developments, shifting expansive clay soils cause hairline slab cracks and foundation pipe penetrations that serve as hidden entry highways for foraging subterranean colonies.
+### Three Termite Species Threatening Corpus Christi Homes
 
-Because Formosan termites can establish aerial colonies while subterranean termites attack from below, Corpus Christi homes frequently suffer catastrophic framing damage from multiple vectors simultaneously.
+1. **Formosan Subterranean Termites (*Coptotermes formosanus*):** Established across Nueces County and coastal Texas, these invasive "super termites" build colonies numbering in the millions and consume structural lumber far faster than native species. Worse for homebuyers, Formosan colonies construct moisture-retaining **aerial carton nests** inside wall cavities, bath chases, or attics near leaking AC condensate lines or roof flashings—allowing them to destroy framing **without returning to soil**, defeating perimeter-only liquid soil barriers.
+2. **Eastern Subterranean Termites (*Reticulitermes flavipes*):** Native soil-dwelling colonies that enter through expansive clay slab cracks, plumbing bath traps, and pier-and-beam mudsills, constructing earthen shelter tubes across concrete grade beams.
+3. **Southeastern / West Indian Drywood Termites (*Incisitermes snyderi* & *Cryptotermes brevis*):** Airborne swarmers that fly directly into exposed attic vents, fascia boards, coastal soffits, and window headers, requiring no soil contact and leaving tiny, uniform hexagonal fecal pellets (frass) near kick-out holes.
 
-### The Biology and Mechanics of Coastal Texas Termites
+### Corpus Christi Housing Stock & Submarket Vulnerability Map
 
-Homebuyers should understand the destruction mechanics of Coastal Bend termite species:
-1. **Formosan Subterranean Termites (*Coptotermes formosanus*):** These aggressive invaders build extensive underground foraging tunnels spanning hundreds of feet. When they encounter wall cavities with moisture (such as near air conditioning condensation lines or leaking window flashings), they create "carton nests" made of soil, chewed wood, and saliva, allowing them to destroy structural framing without returning to the ground.
-2. **Eastern Subterranean Termites (*Reticulitermes flavipes*):** Nest in the soil and build earthen mud shelter tubes across concrete grade beams to access sill plates, consuming timber along the springwood grain.
-3. **Drywood Termites (*Incisitermes snyderi*):** Live directly inside attic framing, fascia boards, and window headers, ejecting piles of tiny, uniform fecal pellets through microscopic kick-out holes.
+| Corpus Christi / Coastal Bend Area | Dominant Construction Type | Primary Termite & Disclosure Risk |
+| :--- | :--- | :--- |
+| **Del Mar, Lamar Park & Old Bayview** | 1940s–1960s pier-and-beam coastal cottages & mid-century homes | High-humidity, low-clearance crawlspaces with soft wood joists, buried pier wood, and historic AC condensate or plumbing leaks feeding Formosan carton nests. |
+| **South Side, Flour Bluff & Calallen** | 1980s–2020s slab-on-grade subdivisions | Expansive Gulf Coast clay soils causing hairline foundation cracks, unsealed plumbing slab penetrations, and stucco/brick weep-hole bridging. |
+| **Padre Island & Mustang Island** | Elevated piling homes & coastal townhomes | Wind-driven rain intrusion around hurricane shutters/flashing feeding drywood colonies and aerial Formosan nests inside enclosed structural chases. |
+| **Central City & Bay Area** | Post-war brick ranches & renovated flips | Fresh cosmetic drywall, spray-foamed attics, and painted exterior trim concealing previous WDI tunnels or spot-treated framing damage. |
 
-Because Formosan and subterranean termites consume wood framing from the inside while leaving exterior paint and drywall intact, a structural load-bearing stud or floor joist can be completely hollowed out before any visible damage appears in the living space.
+---
 
-<div style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-left: 4px solid #16a34a; padding: 1.5rem; border-radius: 0 8px 8px 0; margin: 2rem 0; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);">
-  <h4 style="margin-top: 0; color: #166534; font-size: 1.1rem; font-weight: 700;">Tired of manually reading 200-page disclosures?</h4>
-  <p style="margin-bottom: 0; color: #15803d; font-size: 1rem;">Let <strong style="color: #166534;">DisclosurePro AI</strong> scan your documents for hidden termite damage, structural issues, and unpermitted work in 10 seconds. <a href="/download" style="color: #16a34a; font-weight: 700; text-decoration: underline;">Try it free today.</a></p>
-</div>
+## Texas Real Estate Disclosure Laws: Tex. Prop. Code § 5.008 & TDA WDI Rules
 
-## Texas Real Estate Disclosure Laws: What Corpus Christi Buyers Must Know
+Residential home sales in Corpus Christi are governed by **Texas Property Code § 5.008**, the **Texas Real Estate Commission (TREC) One to Four Family Residential Contract (Resale)**, and **Texas Department of Agriculture Structural Pest Control Service (SPCS)** inspection regulations. For a statewide breakdown of every TREC disclosure section and statutory exemption, review our [Texas TREC Seller's Disclosure Notice guide](/blog/texas-trec-sellers-disclosure-guide/).
 
-Residential transactions in Texas are regulated by the Texas Real Estate Commission (TREC) and governed by the statutory disclosure requirements of **Texas Property Code § 5.008**.
+### Critical Forms Every Corpus Christi Buyer Must Audit
 
-### Key Texas Disclosure Documents
+- **Texas Seller's Disclosure Notice (TREC Form OP-H or TXR-1406):** Section 4 explicitly asks whether the seller is aware of:
+  - Active termites or other wood-destroying insects;
+  - Termite or WDI damage needing repair;
+  - Previous termite or WDI damage;
+  - Previous termite treatment (including dates and warranties).
+- **Official Texas TDA SPCS Wood Destroying Insect (WDI) Report (NPMA-33 / TDA Form):** Prepared exclusively by a TDA-licensed pest inspector. Scrutinize **Section 6 (Obstructions and Inaccessible Areas)**, **Section 8 (Evidence of WDI)**, and **Section 10 (Conducive Conditions)**—such as wood-to-ground contact, faulty grade, or excessive crawlspace moisture. Learn how lender clearance rules and inaccessible-area clauses work nationwide in our [WDO and WDI termite inspection buyer guide](/blog/termite-inspection-wdo-wdi-report-buyer-guide/).
+- **TREC Paragraph 5 (Termination Option) & Paragraph 7 (Property Condition):** Paying your non-refundable Option Fee under **Paragraph 5** gives you the unrestricted right to terminate the contract for any reason—or negotiate a written **TREC Amendment** for repairs or closing credits—before 5:00 PM on the final day of your Option Period.
 
-When buying a home in Corpus Christi, buyers must review several standard statutory forms:
-- **Texas Seller's Disclosure Notice (TREC Form OP-H or Texas REALTORS® Form TAR-1406):** Mandated by Tex. Prop. Code § 5.008. Section 4 specifically asks whether the seller is aware of:
-  - Active termites or other wood-destroying insects.
-  - Termite or wood-destroying insect damage needing repair.
-  - Previous termite or wood-destroying insect damage.
-  - Previous termite treatment or an active termite service warranty.
-- **Texas Department of Agriculture Structural Pest Control Service (SPCS) Wood Destroying Insect (WDI) Report:** Prepared by a licensed Texas pest control applicator. The report details:
-  - Evidence of active or previous termite/wood-destroying insect activity.
-  - Specific areas of visible structural wood damage.
-  - Inaccessible areas (such as enclosed pier-and-beam crawl spaces or spray-foamed attics).
-- **TREC One to Four Family Residential Contract (Resale):** Contains Section 7 (Property Condition) providing for a negotiated Option Period (Paragraph 7B) during which the buyer retains the unrestricted right to terminate the contract after conducting comprehensive inspections.
+### What "As-Is" Does—and Does Not—Protect in Texas
 
-### What Texas Sellers Reveal vs. Conceal
+Checking Paragraph 7D(1) ("Buyer accepts the Property As Is") waives implied seller repair obligations, **not** your legal remedies for fraudulent misrepresentation or **Texas Deceptive Trade Practices Act (DTPA)** claims when a seller knowingly conceals active Formosan damage. However, proving a seller had *actual prior knowledge* in post-closing litigation is expensive and uncertain—see our guide to [seller disclosure fraud and nondisclosure remedies](/blog/seller-disclosure-fraud-nondisclosure-remedies/).
 
-While Texas law imposes liability for fraudulent misrepresentation and Deceptive Trade Practices Act (DTPA) violations when sellers knowingly conceal material defects, sellers often use ambiguous phrasing to downplay past infestations:
-- *"Perimeter preventative barrier applied in 2022; transferable service bond active"* (masking that the barrier was applied after an inspector found Formosan termites infesting the bathroom framing).
-- *"Repaired minor exterior siding rot near AC condensate drain"* (omitting that subterranean termites entered through the wet wood and hollowed out the corner wall studs).
-- *"Seller has never lived in the property; sold AS-IS"* (an AS-IS clause protects sellers against implied warranties, but does not shield them from liability for intentional non-disclosure of known latent defects).
+---
 
-## The Manual Review Problem: Red Flags in Massive Documentation
+<aside class="mid-article-cta" aria-label="Scan your Texas TREC OP-H and WDI inspection packet with DisclosurePro AI">
+  <h3>Reviewing a Texas TREC OP-H &amp; WDI Report Before Your Option Period Ends?</h3>
+  <p>Upload your 150+ page Texas Seller's Disclosure Notice, general inspection report, TDA WDI report, and WPI-8 windstorm packet to <strong>DisclosurePro AI</strong>—spot buried contradictions, verify exact PDF page numbers, and calculate your repair credit request in 10 seconds (1st property free).</p>
+  <div class="mid-article-cta-buttons">
+    <a href="https://play.google.com/store/apps/details?id=ai.disclosurepro.app" target="_blank" rel="noopener noreferrer" class="mid-cta-btn-play" data-gtag-event="play_store_click" data-gtag-label="blog_mid_cta_google_play">Get Free App on Google Play 🚀</a>
+    <a href="/download" class="mid-cta-btn-web" data-gtag-event="blog_cta_click" data-gtag-label="blog_mid_cta_ios_web">iPhone &amp; Web Upload &rarr;</a>
+  </div>
+</aside>
 
-In a typical Corpus Christi residential transaction, the total due diligence packet frequently exceeds 200 pages. These files compile:
-- The Texas Seller's Disclosure Notice and Lead-Based Paint Addendum
-- Multi-page TDA SPCS Wood Destroying Insect (WDI) reports with diagrammatic attachments
-- General home inspection reports, windstorm certifications (WPI-8 forms), and flood zone elevation certificates
-- Nueces County Appraisal District records and municipal building permit filings
-- Foundation elevation surveys and plumbing hydrostatic pressure test reports
+---
 
-### The Peril of Overlooking Technical Inspection Footnotes
+## Cross-PDF Contradictions Hidden Inside 200-Page Corpus Christi Packets
 
-Critical warnings regarding termite damage are often buried in inspection appendices:
-- A pest technician might note on Page 2 of the WDI report: *"Pier-and-beam crawl space flooded; low clearance prevented inspection of subfloor framing."* If a buyer does not require a return inspection once water is cleared, they could purchase a home with collapsed floor joists.
-- A home inspector might note *"soft wood probed on band sill behind AC line,"* which is a classic entry point for Formosan termites.
+During a typical 7-day Corpus Christi Option Period, buyers must digest 200+ pages combining the TREC OP-H / TXR-1406 disclosure, general home inspection, TDA WDI diagram, foundation elevation survey, hydrostatic plumbing test, **TDI WPI-8 windstorm certificates**, and flood elevation certificates.
 
-Manually cross-referencing hundreds of dense pages during a tight 7-day Option Period creates significant risk for homebuyers.
+High-dollar Formosan and subterranean traps routinely emerge only when separate PDFs are cross-referenced:
 
-## Financial Impact: A Corpus Christi Neighborhood Case Study
+- **TREC OP-H Section 4 checks "Yes" to prior treatment** (*"perimeter liquid barrier applied in 2023; active annual warranty"*) and **"No" to unrepaired damage**, **while the TDA WDI Section 6 disclaims:** *"Pier-and-beam crawlspace standing water and low clearance prevented inspection of rear kitchen subfloor framing."*
+- **General Home Inspection Report (Page 38) notes:** *"Soft wood probed along rear band sill near AC condensate line; fresh caulk and paint along exterior window casing."*
+- **Active Termite Warranty Fine Print** reveals a **"retreat-only" bond** (which covers re-spraying soil, **not** structural carpentry replacement) and explicitly excludes aerial Formosan carton nests or drywood termites!
 
-To understand how overlooked termite damage leads to severe financial hardship, consider this realistic scenario from Corpus Christi's historic **Del Mar** neighborhood.
+Instead of manually hunting for mismatches across 200+ pages with hours left in your Texas Option Period, upload your complete due-diligence packet to the [DisclosurePro AI app](/download) to surface cross-PDF contradictions, jump directly to exact PDF page numbers, and price realistic Coastal Bend repair credits in seconds.
 
-### The Del Mar Pier-and-Beam Disaster
+---
 
-Carlos and Amanda purchased a 1952 pier-and-beam cottage in Del Mar near Ocean Drive for ,000. The seller completed the Texas Seller's Disclosure Notice, checking "Yes" to prior termite treatment and writing: *"Perimeter liquid barrier applied around foundation in 2023; annual inspection warranty active."* The seller provided a clean WDI report from six months prior.
+## Corpus Christi Termite Treatment & Structural Repair Cost Breakdown
 
-Relying on the active warranty and the clean WDI report, Carlos and Amanda did not order a specialized crawl space fiber-optic inspection and waived their Option Period without negotiating repair contingencies.
+Texas homeowners insurance policies exclude termite and wood-rot damage as preventable maintenance. Use these **Nueces County / Coastal Bend contractor ranges** when drafting your **TREC Amendment** for seller closing credits—see step-by-step tactics and lender cap rules in our [repair credit addendum guide](/blog/how-to-write-repair-credit-addendum-after-inspection/):
 
-Eight months after closing, during a tropical storm, water pooled near the rear kitchen wall, and the kitchen floor began noticeably sloping. When a structural contractor crawled under the home, they uncovered catastrophic Formosan subterranean termite destruction. Formosan termites had constructed an aerial carton nest between the exterior siding and interior drywall, completely consuming 26 linear feet of the load-bearing band sill, destroying eight floor joists, and hollowing three main load-bearing wall studs. The 2023 liquid barrier had failed to address the existing carton nest inside the wall framing.
+| Inspection, Eradication, or Structural Repair Item | Typical Corpus Christi / Coastal Bend Cost |
+| :--- | :--- |
+| **TDA-Licensed WDI Termite Inspection (NPMA-33)** | $85 – $175 |
+| **Thermal Imaging / Moisture & Fiber-Optic Crawlspace Evaluation** | $250 – $550 |
+| **Full Perimeter Liquid Soil Barrier & Sub-Slab Trenching (Termidor)** | $1,800 – $3,800 |
+| **Formosan Wall-Cavity Foaming + In-Ground Bait System (Sentricon / Trelona)** | $2,200 – $4,500 |
+| **Whole-Structure Tent Fumigation (Severe Drywood Infestations)** | $2,800 – $6,500 |
+| **Structural Engineer Design & City of Corpus Christi Building Permits** | $1,800 – $3,600 |
+| **Hydraulic Pier-and-Beam Shoring & Temporary Crawlspace Jacking** | $2,400 – $5,500 |
+| **Pressure-Treated Band Sill, Mudsill & Floor Joist Replacement** | $6,500 – $16,500 |
+| **Load-Bearing Exterior Wall Studs, Sheathing & Coastal Siding Rebuild** | $7,000 – $18,000 |
+| **Severe Formosan Carton-Nest Structural & Interior Restoration** | **$22,000 – $55,000+** |
 
-### Itemized Out-of-Pocket Repair Costs
+### Del Mar Pier-and-Beam Case Study: Why a "Retreat-Only" Bond Cost $35,200
 
-Because the purchase contract was executed as-is and the seller claimed lack of personal knowledge regarding hidden framing damage behind the drywall, Carlos and Amanda had to pay for structural remediation out of pocket:
+Consider a realistic **Del Mar** scenario near Ocean Drive: buyers went under contract on a 1952 pier-and-beam cottage for **$385,000**. The seller checked "Yes" to prior treatment on TREC OP-H, attaching a 2023 perimeter liquid barrier receipt and a six-month-old WDI report that noted obstructed low-clearance crawlspace sections. Assuming the active warranty protected them, the buyers waived their Option Period without ordering a moisture/thermal crawlspace re-inspection.
 
-- **Specialized Formosan Termiticide Soil Injection & Wall Cavity Foaming:** ,200
-- **Structural Engineering Design & City of Corpus Christi Permitting:** ,800
-- **Hydraulic Crawl Space Jacking & Temporary Shoring:** ,400
-- **Replacement of Pressure-Treated Band Sills & Mudsills:** ,600
-- **Sistering 8 Structural Floor Joists & Subfloor Reconstruction:** ,900
-- **Rebuilding Exterior Wall Framing Studs, Sheathing, & Siding:** ,800
-- **Kitchen Cabinet Removal, Tile Floor Replacement, & Drywall Restoration:** ,500
+Eight months later, heavy coastal rain pooled along the rear foundation and the kitchen floor sagged. Opening the rear wall exposed an active **Formosan aerial carton nest** between the exterior siding and drywall that had hollowed out 26 linear feet of band sill, eight floor joists, and three load-bearing studs. Because the 2023 liquid soil barrier never touched the aerial nest—and the seller's bond was retreat-only—the buyers absorbed **$35,200** in uninsured repairs:
 
-**Total Out-of-Pocket Cost: ,200**
+- **Formosan Wall-Cavity Foaming & Perimeter Bait System:** $3,200
+- **Structural Engineering & City of Corpus Christi Permits:** $2,800
+- **Hydraulic Crawlspace Jacking & Temporary Shoring:** $3,400
+- **Band Sill & Mudsill Structural Replacement:** $6,600
+- **Sistering 8 Floor Joists & Subfloor Reconstruction:** $6,900
+- **Exterior Load-Bearing Wall Studs, Sheathing & Siding:** $6,800
+- **Kitchen Cabinetry Reset, Tile Flooring & Drywall Restoration:** $5,500
+- **Total Uninsured Out-of-Pocket Cost:** **$35,200** *(3,200 + 2,800 + 3,400 + 6,600 + 6,900 + 6,800 + 5,500 = $35,200)*
 
-Had Carlos and Amanda scrutinized the prior treatment disclosure and ordered invasive moisture and thermal-imaging inspections during their Option Period, they could have required the seller to remediate the defect or negotiated a ,000 price concession.
+Requesting a **3-day Option Period extension** and ordering invasive probing when the WDI flagged an inaccessible wet crawlspace would have exposed the damage pre-closing and supported a **$30,000+ closing credit** or penalty-free termination.
 
-## Frequently Asked Questions about Termites in Corpus Christi
+---
 
-**1. Are Formosan termites common in Corpus Christi, Texas?**
-Yes. Formosan subterranean termites are established throughout Nueces County and the Coastal Bend. Known for forming super-colonies and building aerial carton nests inside wall cavities, they cause structural damage significantly faster than native subterranean species.
+## Frequently Asked Questions About Termites & Disclosures in Corpus Christi, TX
 
-**2. Does a Texas Seller's Disclosure Notice protect buyers against termite damage?**
-The Seller's Disclosure Notice only requires the seller to disclose defects of which they have *actual knowledge*. It is not a warranty. If a seller is genuinely unaware of hidden termite damage inside walls or crawl spaces, the buyer bears the full financial risk unless uncovered during the Option Period.
+### How much does a termite inspection cost in Corpus Christi, TX?
+A licensed **Texas Department of Agriculture (TDA) WDI inspection** in Corpus Christi typically costs **$85 to $175** (or $65–$125 when bundled with a general home inspection). Make sure your inspector checks both pier-and-beam crawlspaces and attic framing for drywood pellets and Formosan mud tubes, and always review Section 6 (Inaccessible Areas) before your Option Period closes.
 
-**3. What should I look for on a Texas WDI report?**
-Examine Section 8 (Evidence of Wood Destroying Insects) and Section 9 (Inaccessible Areas). Pay special attention to any disclaimers regarding uninspected crawl spaces, insulated attics, or high soil lines, as these areas frequently harbor active infestations.
+### Are Formosan termites common in Corpus Christi and Nueces County?
+Yes. Invasive **Formosan subterranean termites (*Coptotermes formosanus*)** are well established across Corpus Christi, Del Mar, Flour Bluff, and the Coastal Bend. Because they form million-member colonies and build moisture-holding aerial carton nests inside walls and attics, they can bypass standard soil-only chemical barriers and cause severe framing damage far faster than native subterranean species.
 
-**4. How often should Corpus Christi homeowners have their property inspected for termites?**
-Due to the extreme termite pressure in coastal South Texas, homeowners should schedule an annual professional WDI inspection and maintain an active preventative termite treatment contract with an accredited pest control operator.
+### Does a Texas Seller's Disclosure Notice guarantee a house is termite-free?
+No. Under **Texas Property Code § 5.008**, TREC Form OP-H and TXR-1406 only require sellers to disclose defects within their *actual knowledge*. An investor, estate, or homeowner who genuinely never saw hidden wall-cavity damage is not guaranteeing the home is pest-free—making an independent TDA WDI inspection during your Paragraph 5 Option Period indispensable.
+
+### When should I consult a Texas termite damage lawyer after closing?
+Consult a Texas real estate litigation attorney if you discover major undisclosed Formosan or subterranean damage post-closing **and** uncover hard evidence of seller actual knowledge or active concealment—such as a local pest company's prior unshared treatment quote, hidden mud tubes behind newly installed drywall, or prior fallen-through escrow WDI reports contradicting the seller's TREC OP-H answers.

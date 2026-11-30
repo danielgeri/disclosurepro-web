@@ -1,118 +1,127 @@
 ---
-title: "The Ultimate Guide to Spotting Termite Damage in Cleveland Real Estate Disclosures"
-description: "Learn how to spot hidden termite damage in Cleveland real estate disclosures. Master Ohio disclosure laws, century-home risks, and protect your Cuyahoga County home."
+title: "Termite Inspection Cleveland, OH: ORC 5302.30 Disclosures, WDI Reports & Credits"
+description: "Avoid $8,000–$45,000 termite surprises in Cleveland, OH. Audit ORC 5302.30 disclosures, NPMA-33 WDI reports, century-home risks & negotiate repair credits."
 pubDate: "Aug 20 2026"
+updatedDate: "Nov 30 2026"
 heroImage: "../../assets/red_flags_hero.jpg"
 ---
 
-Real estate attorneys and local buyer's brokers regularly see homebuyers who underestimate the risk of termite damage in Northeast Ohio. Cleveland is renowned for its rich architectural heritage, featuring thousands of magnificent century homes. However, older timber construction combined with Lake Erie's humid climate creates ideal conditions for wood-destroying subterranean termites.
+Waiving a licensed **NPMA-33 Wood-Destroying Insect (WDI) inspection**—or missing a single "obstructed rim joist" footnote buried inside your Cleveland inspection packet—routinely saddles Cuyahoga County buyers with **$8,000 to $45,000+ in uninsured structural framing and sill-plate repairs** after closing. Under **Ohio Revised Code (ORC) § 5302.30**, sellers must deliver the mandatory **Ohio Residential Property Disclosure Form (RPDF)**, yet Ohio's strict *caveat emptor* ("buyer beware") doctrine leaves you paying out of pocket for any defect a diligent inspection would have caught before your inspection contingency expires.
 
-Discovering extensive structural termite damage after closing can turn your dream home into an overwhelming financial burden. In this comprehensive guide, we examine the mechanics of termite infestations in Northeast Ohio, dissect Ohio statutory disclosure laws and the doctrine of caveat emptor, reveal evasive language commonly found in disclosure forms, and outline essential due diligence steps for Cleveland homebuyers.
+Whether you are under contract on an 1895 balloon-framed Colonial in Ohio City, a Tudor in Shaker Heights, or a double in Lakewood, reviewing the **Ohio Residential Property Disclosure Form**, your **ODA-licensed NPMA-33 WDI report**, and your general home inspection side by side before your contingency deadline closes is the fastest way to uncover concealed subterranean termite damage and negotiate documented closing credits.
 
-## The Hidden Threat: Termites in Cleveland and Cuyahoga County
+---
 
-Northeast Ohio has significant subterranean termite activity. The combination of lake-effect precipitation, mature urban tree canopies, and aging residential construction creates an environment where wood-destroying pests can flourish.
+## Why Cleveland Century Homes Face High Subterranean Termite Risk
 
-### Why Cleveland's Climate and Century Homes Face Elevated Termite Risks
+Northeast Ohio sits firmly inside the active range of the **Eastern Subterranean Termite (*Reticulitermes flavipes*)**. Lake Erie's heavy lake-effect snowmelt, humid summers, mature urban root systems, and century-old construction create ideal year-round feeding habitats beneath Cuyahoga County homes.
 
-Several specific factors contribute to termite vulnerability across Cleveland:
-- **Historic and Century-Old Housing Stock:** Neighborhoods like Tremont, Ohio City, Detroit-Shoreway, Shaker Heights, and Lakewood boast iconic homes built between 1880 and 1930. These properties feature heavy old-growth framing, balloon construction with continuous wall cavities from basement to attic, and dimensional timber sill plates resting directly on porous sandstone or masonry block foundations.
-- **Lake Erie Moisture and Seasonal Weather:** Cleveland experiences high humidity in the summer and heavy lake-effect precipitation in the winter. In older homes with uninsulated basements, sandstone foundation walls frequently absorb groundwater, creating elevated moisture levels that attract subterranean termites.
-- **Basement Conversions and Wood-to-Ground Contact:** Many vintage Cleveland homes feature historic coal chutes, old wooden basement stair stringers resting directly on damp concrete slabs, and finished basement paneling installed without vapor barriers.
+### Cleveland Neighborhood & Housing Stock Risk Factors
 
-Subterranean termites require continuous moisture to survive. By nesting near damp sandstone foundation footings or adjacent to heated basement utility rooms, colonies remain active and feed on floor joists throughout the cold winter months.
+| Cleveland / Cuyahoga Submarket | Dominant Housing Stock | Primary Termite & Disclosure Vulnerability |
+| :--- | :--- | :--- |
+| **Ohio City, Tremont & Detroit-Shoreway** | 1880s–1925 balloon-framed Colonials & Victorians | Porous Berea sandstone foundations wicking groundwater into dimensional timber sill plates; continuous wall cavities letting colonies climb directly to second-story joists. |
+| **Lakewood & Cleveland Heights** | 1910s–1930s doubles, foursquares & colonials | Historic wooden coal chutes, damp brick/block basements, finished paneling concealing rim joists, and wood porch columns touching grade. |
+| **Shaker Heights & University Heights** | Historic Tudors, Georgians & brick colonials | Multi-layer additions over low-clearance crawlspaces, sunken slate/masonry front porches with buried wood form boards, and irrigated foundation beds. |
+| **West Park, Parma & Inner-Ring Suburbs** | 1940s–1970s brick bungalows & split-levels | Slab-on-grade garage aprons abutting framed walls, basement stair stringers resting directly on damp concrete, and hairline block mortar cracks. |
 
-### The Biology and Mechanics of Ohio Subterranean Termites
+### How Eastern Subterranean Termites Destroy Cleveland Framing
 
-The dominant wood-destroying insect in Northeast Ohio is the **Eastern Subterranean Termite (*Reticulitermes flavipes*)**.
+- **Year-Round Activity Below the Frost Line:** Freezing Cleveland winters do not kill subterranean termites. Colonies nest deep below frost depth and follow the warmth of heated basement boilers and furnaces, feeding continuously on damp foundation sills from November through April.
+- **Hidden Interior Excavation:** *Reticulitermes flavipes* eat soft springwood along the grain while leaving exterior wood shells and painted drywall intact. Load-bearing rim joists and balloon-framed studs can lose structural integrity years before floors noticeably sag.
+- **Mud Shelter Tubes:** Workers construct pencil-width earthen mud tubes over sandstone, brick, or concrete block walls to bridge the gap between soil and structural timber—often hidden behind finished basement drywall, storage shelving, or fiberglass batt insulation.
 
-Key characteristics of their behavior include:
-- **Underground Colonies:** Subterranean termites nest in the soil and construct sheltered mud tubes over stone and mortar foundations to access timber sill plates and floor joists.
-- **Internal Wood Consumption:** Termites feed on cellulose along the grain of the wood, hollowing out structural members while leaving the outer wood and surface paint intact.
-- **Balloon Framing Vulnerabilities:** In classic Cleveland balloon-framed homes, wall studs run continuously from the foundation sill to the roofline without horizontal fire-stops. Once subterranean termites reach the sill plate, they have uninterrupted vertical pathways to travel into second-story floors and roof rafters.
+---
 
-Because termites excavate structural wood from within, substantial load-bearing decay often remains invisible until floors begin to sag or structural inspections uncover hollowed timber.
+## Ohio Real Estate Disclosure Law: ORC § 5302.30 & *Caveat Emptor*
 
-<div style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-left: 4px solid #16a34a; padding: 1.5rem; border-radius: 0 8px 8px 0; margin: 2rem 0; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);">
-  <h4 style="margin-top: 0; color: #166534; font-size: 1.1rem; font-weight: 700;">Tired of manually reading 200-page disclosures?</h4>
-  <p style="margin-bottom: 0; color: #15803d; font-size: 1rem;">Let <strong style="color: #166534;">DisclosurePro AI</strong> scan your documents for hidden termite damage, structural issues, and unpermitted work in 10 seconds. <a href="/download" style="color: #16a34a; font-weight: 700; text-decoration: underline;">Try it free today.</a></p>
-</div>
+Residential transfers in Cleveland are governed by **Ohio Revised Code § 5302.30** alongside Ohio Supreme Court *caveat emptor* precedent (*Layman v. Binns*). Understanding the interplay between statutory disclosure duties and buyer inspection responsibility is essential before removing contingencies.
 
-## Ohio Real Estate Disclosure Laws: What Buyers Must Understand
+### Key Documents in a Cleveland Termite Audit
 
-Residential property sales in Ohio are governed by **Ohio Revised Code § 5302.30**, which mandates that sellers complete and deliver an official Residential Property Disclosure Form. However, Ohio is also a state that recognizes the traditional doctrine of *caveat emptor* ("let the buyer beware"), making thorough document review critical.
+1. **Ohio Residential Property Disclosure Form (RPDF):** Mandated by the Ohio Department of Commerce under **ORC § 5302.30**. Buyers must scrutinize:
+   - **Section F (Wood Destroying Insects / Termites):** Asks whether the owner knows of any current infestation, previous infestation, past chemical treatment, or structural damage caused by termites or other wood-destroying insects.
+   - **Section D (Basement / Crawl Space) & Section E (Structural Components):** Requires disclosing water seepage, dampness, foundation cracking, and floor/wall settling—the moisture conditions that sustain subterranean colonies.
+   - **Statutory 3-Business-Day Rescission Right:** If a non-exempt seller fails to deliver the completed RPDF *before* you sign the purchase offer, ORC § 5302.30(K) generally grants you **3 business days** after receipt to rescind the contract in writing and recover your earnest money.
+2. **ODA-Licensed NPMA-33 WDI Inspection Report:** General home inspectors in Ohio do not issue formal termite certifications. Hire an inspector licensed in Category 12 (Wood-Destroying Insect Diagnostic Inspection) by the **Ohio Department of Agriculture (ODA)** to produce an official **NPMA-33 report**. For a full breakdown of NPMA-33 sections and VA/FHA lender mandates, see our [WDO and WDI termite inspection buyer guide](/blog/termite-inspection-wdo-wdi-report-buyer-guide/).
+3. **Municipal Point of Sale (POS) Reports:** Inner-ring suburbs like Shaker Heights, Cleveland Heights, and Garfield Heights require municipal POS inspections, but **POS inspectors check municipal housing codes—not concealed termite galleries**. Never treat a clean POS certificate as a substitute for a licensed WDI inspection.
 
-### Key Ohio Disclosure Documents
+### How *Caveat Emptor* Protects Ohio Sellers—and Where Liability Attaches
 
-When buying a home in Cleveland, you will review:
-- **Ohio Residential Property Disclosure Form (ORPDF):** A multi-page statutory form where the seller must disclose known material defects, with specific sections dedicated to *"Wood Destroying Insects/Pests"* (including active infestations, prior treatments, and un-repaired damage) and *"Structural Components"* (including foundations, basements, and framing).
-- **Ohio Department of Agriculture (ODA) Wood Destroying Insect (WDI) Inspection Report (Form NPMA-33):** Completed by a state-licensed commercial pest control applicator. The report identifies active infestations, previous treatments (such as perimeter drill marks), visible structural damage, and inaccessible areas.
-- **Municipal Point of Sale (POS) Inspection Reports:** Required by several Cuyahoga County municipalities (e.g., Shaker Heights, Lakewood, Cleveland Heights). While POS inspections focus primarily on exterior code compliance, they occasionally identify major structural or exterior wood rot violations.
+Under Ohio *caveat emptor*, buyers cannot recover post-closing damages for defects that were open, obvious, or discoverable through reasonable inspection. Sellers only face legal liability when they commit **actual fraud or intentional concealment** of known latent defects—such as drywalling over active mud tubes or denying a documented prior infestation. Also note that **estate sales, foreclosures, and court-ordered transfers are statutorily exempt** from delivering the ORC § 5302.30 form, shifting 100% of due-diligence risk onto the buyer. Review when nondisclosure crosses into actionable fraud in our [seller disclosure fraud and nondisclosure remedies guide](/blog/seller-disclosure-fraud-nondisclosure-remedies/).
 
-### Caveat Emptor and What Ohio Sellers Conceal
+---
 
-In Ohio, the doctrine of *caveat emptor* bars a buyer from recovering for open and observable defects unless the seller engaged in active fraud or intentional misrepresentation. Sellers are only legally bound to disclose defects within their *actual knowledge*:
-- *"Prior routine pest treatment in 2021; no active insects observed by owner"* (omitting that the 2021 exterminator noted structural compromise in the rim joists).
-- *"Repainted basement foundation walls and added cosmetic paneling"* (concealing active subterranean mud tubes on the sandstone sill).
-- *"Seller has never occupied the property (Estate/Bank Sale)"* (exempting the seller from completing the disclosure form under R.C. § 5302.30, transferring all discovery risk to the buyer).
+<aside class="mid-article-cta" aria-label="Scan your Ohio disclosure packet with DisclosurePro AI">
+  <h3>Reviewing an Ohio ORC 5302.30 Disclosure &amp; Inspection Packet Right Now?</h3>
+  <p>Upload your 150+ page Ohio Residential Property Disclosure Form, general home inspection, and NPMA-33 WDI report to <strong>DisclosurePro AI</strong>—spot hidden contradictions, verify exact PDF page numbers, and calculate your repair credit request in 10 seconds (1st property free).</p>
+  <div class="mid-article-cta-buttons">
+    <a href="https://play.google.com/store/apps/details?id=ai.disclosurepro.app" target="_blank" rel="noopener noreferrer" class="mid-cta-btn-play" data-gtag-event="play_store_click" data-gtag-label="blog_mid_cta_google_play">Get Free App on Google Play 🚀</a>
+    <a href="/download" class="mid-cta-btn-web" data-gtag-event="blog_cta_click" data-gtag-label="blog_mid_cta_ios_web">iPhone &amp; Web Upload &rarr;</a>
+  </div>
+</aside>
 
-If a seller disclaims knowledge, proving fraudulent non-disclosure requires establishing that the seller had prior actual knowledge of the hidden defect.
+---
 
-## The Manual Review Problem: Overlooking Crucial Red Flags
+## Cross-PDF Contradictions Cleveland Buyers Miss Before Contingencies Expire
 
-In a typical Cleveland home purchase, disclosure packets often exceed 200 pages, combining:
-- The Ohio Residential Property Disclosure Form
-- Multi-page general home inspection reports with photo logs
-- NPMA-33 WDI pest inspection reports
-- Municipal POS compliance documents
-- Title binders, property surveys, and historical permit records
+Most Northeast Ohio purchase contracts give buyers **7 to 14 calendar days** to complete inspections and deliver a written Request to Remedy. During that tight window, buyers receive 150 to 250+ pages across the Ohio RPDF, general inspection photo logs, NPMA-33 WDI reports, POS lists, and title records.
 
-### How Red Flags Get Missed in the Fine Print
+Expensive termite losses almost always hide in contradictions *between* separate PDFs:
 
-Important clues about termite damage are often buried in technical inspection notes:
-- An inspector might write: *"Basement perimeter rim joists covered by wood paneling and fiberglass insulation; condition cannot be visually verified."* If a buyer overlooks this note, they may purchase a property where load-bearing sills are severely compromised.
-- An NPMA-33 report may note *"drill holes on front sandstone porch slab,"* which directly indicates past subterranean termite treatment that was never mentioned on the seller's disclosure.
+- **Ohio RPDF Section F checks "No" to termite damage** (or notes *"preventative pest treatment in 2022; no active issues"*), **while the NPMA-33 Section III notes** *"old perimeter drill plugs visible in front concrete porch apron and basement slab edge"*—proof of past subterranean treatment without matching structural repair receipts.
+- **NPMA-33 Section IV (Obstructed Areas) disclaims:** *"Basement rim joists concealed by fiberglass batt insulation and wood paneling along east and south sandstone walls; no visual access."*
+- **General Home Inspection Report (Page 52) flags:** *"Elevated moisture (26%) on sandstone foundation mortar below kitchen bump-out; minor soft wood probed at basement stair stringer."*
 
-Manually cross-referencing these dense documents during a short inspection period can easily lead to missed warnings.
+When a seller discloses prior treatment or "old inactive damage," always demand the original exterminator's graph, invoice, and warranty terms—see our checklist on [buying a house with a history of termites](/blog/buying-house-with-termite-history-disclosure-guide/). Instead of manually cross-referencing 200 pages of fine print under a ticking Northeast Ohio inspection deadline, upload your full packet to the [DisclosurePro AI app](/download) to flag cross-PDF contradictions, jump directly to exact PDF page citations, and estimate local repair credits in seconds.
 
-## Financial Impact: A Cleveland Neighborhood Case Study
+---
 
-To illustrate how hidden termite defects manifest in practice, consider this realistic scenario from **Ohio City**.
+## Cleveland Termite Treatment & Structural Repair Cost Breakdown
 
-### The Ohio City Century Home Disaster
+Standard Ohio homeowners insurance policies explicitly exclude insect, pest, and rot damage. Use these **Cuyahoga County / Northeast Ohio contractor benchmarks** when pricing a **Request to Remedy** or seller closing credit—and review sample clause wording in our [repair credit addendum negotiation guide](/blog/how-to-write-repair-credit-addendum-after-inspection/):
 
-Evan and Claire purchased a renovated 1908 two-story Colonial in Ohio City for ,000. The seller completed the Ohio Residential Property Disclosure Form, marking "No" to active wood-destroying insects and noting: *"Preventative pest control treatment applied in 2022 by reputable provider; warranty documents available."*
+| Inspection, Treatment, or Structural Repair Scope | Typical Cleveland / NE Ohio Cost Range |
+| :--- | :--- |
+| **ODA-Licensed NPMA-33 WDI Termite Inspection** | $85 – $175 |
+| **Full Perimeter Liquid Soil Termiticide Barrier & Sub-Slab Drilling (Termidor)** | $1,600 – $3,400 |
+| **In-Ground Termite Bait System Installation (Sentricon / Trelona)** | $1,500 – $2,900 |
+| **Sandstone Foundation Repointing, Vapor Barrier & Drainage Corrections** | $2,200 – $6,500 |
+| **Structural Engineer Evaluation & City of Cleveland Building Permits** | $1,800 – $3,600 |
+| **Temporary Hydraulic Shoring & Basement Beam Jacking** | $2,400 – $5,200 |
+| **Sill Plate Replacement & Sistering Compromised Floor Joists** | $5,500 – $14,500 |
+| **Balloon-Framed Wall Stud, Header & Sheathing Reconstruction** | $6,500 – $16,000 |
+| **Finished Basement Drywall, Historic Millwork & Subfloor Restoration** | $4,000 – $11,000 |
+| **Severe Century-Home Structural & Perimeter Remediation (Combined)** | **$18,000 – $45,000+** |
 
-During their inspection window, the NPMA-33 WDI report noted *"no active termites observed in accessible areas of basement."* Reassured by the clean report and the seller's statement, Evan and Claire removed their contingencies and closed on the purchase.
+### Ohio City Century-Home Case Study: How a Missed 2022 Invoice Cost $30,500
 
-Ten months later, during a kitchen remodel, the contractor removed the original beadboard wainscoting and subfloor near the rear exterior wall. Behind the walls, subterranean termites had traveled up from the sandstone foundation sill, hollowing out five structural wall studs, the main sill beam, and three second-story floor joists. The 2022 treatment had actually been ordered after the previous owner discovered termite mud tubes, but the damaged structural members were never repaired.
+Consider a realistic **Ohio City** transaction illustrating how missed cross-PDF clues compound financially: buyers purchased a renovated 1908 two-story Colonial for **$345,000**. On the Ohio RPDF, the seller marked "No" to active termites and wrote *"Preventative pest service applied in 2022."* The NPMA-33 WDI report found no active termites in *accessible* basement zones but disclaimed paneled rim joists.
 
-### Itemized Out-of-Pocket Repair Costs
+Ten months after closing, opening the kitchen wall exposed hollowed balloon-framed studs, a crumbled sandstone sill plate, and three damaged second-story floor joists—damage left unrepaired after the seller's 2022 chemical spot treatment. Their verified out-of-pocket remediation totaled **$30,500**:
 
-Because the seller claimed they believed the 2022 treatment had resolved the issue and the contract was executed as-is, Evan and Claire had to pay for structural remediation out of pocket:
+- **Full-Perimeter Liquid Termiticide Trenching & Sub-Slab Foaming:** $2,600
+- **Structural Engineering Drawings & City of Cleveland Permits:** $2,800
+- **Hydraulic Shoring & Temporary Basement Support Jacking:** $3,200
+- **Sandstone Sill Plate Replacement & Floor Joist Sistering:** $8,400
+- **Balloon-Framed Wall Studs, Headers & Subfloor Framing:** $6,600
+- **Historic Wood Trim Milling, Drywall & Kitchen Flooring Restoration:** $6,900
+- **Total Uninsured Remediation Cost:** **$30,500** *(2,600 + 2,800 + 3,200 + 8,400 + 6,600 + 6,900 = $30,500)*
 
-- **Perimeter Soil Termiticide Barrier Injection & Sub-Slab Foaming:** ,600
-- **Structural Engineering Plans & City of Cleveland Building Permitting:** ,800
-- **Hydraulic Shoring & Temporary Basement Support Jacking:** ,200
-- **Replacement of Sandstone Sill Plates & Sistering Floor Joists:** ,400
-- **Rebuilding Second-Story Balloon Framing Wall Studs & Headers:** ,600
-- **Historic Wood Trim Milling, Drywall Restoration, & Painting:** ,400
-- **Kitchen Subfloor Reconstruction & Tile Installation:** ,500
+Demanding the original 2022 treatment diagram and requesting invasive inspection access during the contingency period would have given the buyers concrete contractor bids to negotiate a **$25,000–$30,000 closing credit** or walk away with their earnest money intact.
 
-**Total Out-of-Pocket Cost: ,500**
+---
 
-Had Evan and Claire obtained and reviewed the original 2022 pest treatment invoice during their inspection contingency period, they could have identified the previous structural damage and negotiated a ,000 price adjustment before closing.
+## Frequently Asked Questions About Termites & Disclosures in Cleveland, OH
 
-## Frequently Asked Questions about Termites in Cleveland
+### How much does a termite inspection cost in Cleveland, OH, and what does it cover?
+An **ODA-licensed NPMA-33 WDI inspection** in Cleveland typically costs **$85 to $175** as a standalone service (or slightly less bundled with a general home inspection). It covers a visual check of accessible interior and exterior structural wood, foundation walls, basements, and crawlspaces for live insects, mud tubes, exit holes, prior drill marks, and visible damage—but it does *not* include opening finished drywall or moving stored items.
 
-**1. Are termites common in Cleveland, Ohio?**
-Yes. Eastern Subterranean Termites are common throughout Cuyahoga County, particularly in older urban and inner-ring suburban neighborhoods where century-old timber framing and damp sandstone foundations provide an abundance of food and moisture.
+### Does a Cuyahoga County Point of Sale (POS) inspection check for termites?
+No. Municipal Point of Sale inspections in Lakewood, Shaker Heights, Cleveland Heights, and neighboring suburbs evaluate municipal housing code compliance (sidewalks, exterior paint, electrical/plumbing violations, smoke detectors). They do not check for concealed subterranean termite infestations or structural framing decay.
 
-**2. Does a Municipal Point of Sale (POS) inspection check for termites?**
-No. Municipal POS inspections in Cuyahoga County focus on building code compliance, safety issues, and exterior maintenance. They do not perform invasive pest evaluations or inspect for subterranean termite activity.
+### Does Ohio's *caveat emptor* rule mean a seller can hide termite damage?
+No. While *caveat emptor* bars claims for open or easily discoverable defects, Ohio law strictly prohibits **fraudulent misrepresentation and active concealment** of known latent defects. If a seller knowingly covers active mud tubes with fresh paneling or lies on Section F of the ORC § 5302.30 form, buyers should consult an Ohio real estate litigation attorney—though proving actual knowledge post-closing is far costlier than catching contradictions pre-closing.
 
-**3. Does homeowner's insurance in Ohio cover termite damage?**
-No. Standard Ohio homeowner's insurance policies explicitly exclude damage caused by insects, pests, or rot, categorizing it as preventable maintenance.
-
-**4. What does "caveat emptor" mean for a Cleveland homebuyer?**
-"Caveat emptor" means "let the buyer beware." In Ohio, the seller is not obligated to repair defects that a reasonable inspection would uncover. Unless you can prove the seller actively concealed a known latent defect, the buyer is responsible for all post-closing repairs.
+### Can termites damage a Cleveland house's structure in one year?
+A single mature *Reticulitermes flavipes* colony of 200,000+ workers can cause measurable localized sill or joist damage within 12 months—especially in damp, heated Cleveland basements where feeding continues all winter. Most severe structural failures in Cuyahoga County century homes represent **3 to 7+ years** of undetected feeding behind sandstone sills or finished paneling.
