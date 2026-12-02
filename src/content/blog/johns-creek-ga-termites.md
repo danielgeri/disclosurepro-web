@@ -1,152 +1,129 @@
 ---
-title: "The Ultimate Guide to Spotting Termite Damage in Johns Creek Real Estate Disclosures"
-description: "Purchasing luxury real estate in Johns Creek, Georgia? Discover how North Fulton clay soils, Chattahoochee River humidity, and pine straw foster termites, decode Georgia disclosure laws, and safeguard your home."
+title: "Termites in Johns Creek, GA: GAR F301, WIIR Reports & Repair Credits"
+description: "Buying in Johns Creek, GA? Audit GAR Form F301 termite disclosures, Georgia WIIR reports, Retreatment vs. Repair bond traps, and negotiate $10K-$45K credits."
 pubDate: "Oct 03 2026"
+updatedDate: "Dec 02 2026"
 heroImage: "../../assets/red_flags_hero.jpg"
 ---
 
-As an experienced Georgia real estate attorney and active North Fulton County managing broker representing residential buyers across suburban Atlanta, I routinely guide clients through high-value acquisitions in Johns Creek. Consistently ranked among the safest and most affluent municipalities in Georgia, Johns Creek is renowned for its exceptional public schools, championship golf communities, and tranquil wooded streetscapes bordering the Chattahoochee River. From executive brick residences in sought-after swim-and-tennis communities like Medlock Bridge, Sugar Mill, and Seven Oaks to gated golf estates in St Ives Country Club and The Country Club of the South, Johns Creek represents the pinnacle of Atlanta suburban luxury.
+Missing a buried termite note on a **Johns Creek, Georgia** seller disclosure packet can turn an executive brick home purchase into **$10,000 to $48,000+ in unbudgeted structural framing repairs**—none of which homeowner's insurance will cover. Under the standard **Georgia Association of REALTORS® (GAR) Purchase and Sale Agreement**, buyers typically have just **7 to 10 days during the Due Diligence Period** to cross-check **GAR Seller's Property Disclosure Statement (Form F301)** against an independent **Official Georgia Wood Infestation Inspection Report (WIIR)** and any transferable termite bond contracts.
 
-However, behind Johns Creek’s imposing brick facades, manicured golf fairway vistas, and lush southern landscaping lies a pervasive structural threat: subterranean termites. Georgia sits squarely in the heart of the southern "termite belt," an area characterized by severe wood-destroying organism pressure. North Fulton County’s distinct environment—marked by more than 50 inches of annual rainfall, high summer humidity, dense Georgia red clay soils that trap moisture against foundation walls, and mature hardwood tree canopies—creates a thriving underground habitat for Eastern subterranean termites (*Reticulitermes flavipes*) and aggressive Formosan subterranean termites (*Coptotermes formosanus*). Termites exploit microscopic mortar fissures behind brick veneer, daylight basement cold joints, unshielded deck ledger boards, and pine straw mulch beds to silently hollow out band joists, subflooring, and structural wall framing.
+Across North Fulton communities like **Medlock Bridge, Seven Oaks, Sugar Mill, St Ives Country Club, and The Country Club of the South**, sellers routinely check "Yes" to an active termite bond while burying structural history behind reassuring one-liners like *"continuous transferable termite bond since 2018"* or *"rear deck ledger reinforced prior to listing."* Relying on a **Retreatment-Only bond** without verifying concealed brick-veneer cavities and finished daylight-basement band joists leaves Johns Creek buyers absorbing five-figure timber reconstruction bills after closing.
 
-While Georgia historically adheres to the doctrine of *caveat emptor* ("buyer beware"), legal precedents and standardized contract forms require sellers to complete the Georgia Association of REALTORS® (GAR) Seller's Property Disclosure Statement. Yet in Johns Creek’s affluent real estate market, prior structural infestations are often disguised behind vague seller entries such as "property maintained under transferable termite bond since 2019" or "routine deck ledger maintenance performed prior to listing." Overlooking these subtle clues or relying solely on a basic "retreatment-only" termite bond without an independent Georgia Wood Infestation Inspection Report (WIIR) can leave an unsuspecting homebuyer facing rotted band joists, sagging hardwood floors, and out-of-pocket structural reconstruction costs exceeding ,000.
+---
 
-## North Fulton Structural Hazards: Subterranean Termites in Johns Creek
+## Why Johns Creek Homes Face High Subterranean & Formosan Termite Pressure
 
-Safeguarding your investment when acquiring an executive residence in Johns Creek requires understanding how Piedmont red clay geology, Chattahoochee River hydrology, and classic southern brick construction interact with destructive subterranean insects.
+North Fulton County combines more than 50 inches of annual rainfall, dense moisture-retaining Piedmont red clay, Chattahoochee River humidity, and classic brick-over-frame architecture—creating ideal conditions for concealed wood-destroying insects.
 
-### Biology and Mechanics of Subterranean Termites in North Fulton
+### Two Destructive Termite Species Active in North Fulton
+- **Eastern Subterranean Termites (*Reticulitermes flavipes*):** Georgia's primary structural pest nests deep in wet clay soils and builds pencil-thin mud shelter tubes across poured concrete walls, masonry piers, and expansion joints to reach untreated band joists and subflooring. Native colonies typically swarm on warm, humid afternoons from **February through May**.
+- **Formosan Subterranean Termites (*Coptotermes formosanus*):** Increasingly documented across metro Atlanta, mature Formosan colonies contain millions of workers that consume framing lumber dramatically faster than native species. When moisture accumulates from flashing or plumbing leaks, Formosan termites can construct secondary **above-ground carton nests** inside wall cavities without maintaining soil contact. Evening swarms cluster near exterior lights from **late May through July**.
 
-In Johns Creek, residential timber framing contends primarily with two destructive subterranean species:
+### Five Local Construction Traps Inspectors Flag in Johns Creek
+1. **Four-Sided Brick Veneer & Concealed Air Cavities:** Brick veneer sits in front of an air gap separating the masonry from structural OSB sheathing and framing. Subterranean termites enter through low brick weep holes or hairline mortar cracks and climb behind the brick completely out of visual sightlines until they reach first- and second-floor band joists.
+2. **Finished Daylight Walkout Basements:** North Fulton's rolling terrain favors full walkout terrace levels. Finished drywall ceilings and fiberglass batt insulation routinely conceal the exact poured-concrete-to-wood sill plate transition where moisture and subterranean mud tubes originate.
+3. **Dense Piedmont Red Clay Drainage:** Unlike sandy soils, North Fulton red clay holds water against basement walls for days after heavy storms, sustaining subterranean foraging corridors along foundation cold joints.
+4. **Thick Longleaf Pine Straw Beds:** Heavy pine straw landscaping piled against exterior brick water tables insulates soil moisture and creates an uninterrupted cellulose bridge over foundation inspection zones.
+5. **Unflashed Multi-Level Deck Ledgers:** Many 1990s–2000s Johns Creek homes have expansive pressure-treated rear decks bolted through brick veneer or siding without continuous metal Z-flashing—channeling rainwater and termites directly into the main house band joist.
 
-- **Eastern Subterranean Termites (*Reticulitermes flavipes*):** The most widespread termite species in Georgia, Eastern subterranean colonies nest several feet deep in the moist clay soil. Colonies can contain hundreds of thousands of individual insects that forage continuously. Because subterranean termites possess soft bodies that desiccate rapidly in dry air, worker termites construct narrow earthen mud shelter tubes composed of clay, saliva, and digested cellulose across masonry footings, concrete foundation walls, and steel support columns to reach structural wood framing.
-- **Formosan Subterranean Termites (*Coptotermes formosanus*):** Increasingly detected across metro Atlanta, invasive Formosan termites are exceptionally aggressive "super termites." A mature Formosan colony can reach several million individuals, consuming framing timber at several times the rate of native species. Furthermore, if chronic moisture exists from roof or plumbing leaks, Formosan termites can establish secondary above-ground "carton nests" inside wall cavities, severing their need to return to the soil for moisture.
-- **Concealed Wood Destruction Inside Structural Framing:** Subterranean termites feed strictly along the softer springwood grain inside timber members, leaving outer wood surfaces and paint finishes completely undisturbed. Consequently, critical structural components—such as heavy band joists, sill plates, and subfloor plywood—can be completely hollowed out without displaying outward warnings to a casual observer.
+---
 
-### Johns Creek Architectural and Environmental Accelerators
+## Georgia Termite Disclosure Laws: *Wilhite v. Mays*, GAR F301 & WIIR Rules
 
-Several specific architectural styles and landscape practices prevalent in Johns Creek dramatically elevate termite vulnerability:
+Georgia operates under a *caveat emptor* ("buyer beware") baseline, but binding Georgia Supreme Court precedent and standardized GAR forms impose strict rules buyers can leverage during escrow.
 
-- **Heavy Brick Veneer Construction and Weep Holes:** Most luxury homes in Johns Creek feature three-sided or four-sided brick veneer. Brick veneer is not structural; an air space exists between the brick and the interior wood-framed shear wall. Subterranean termites enter through exterior foundation brick weep holes or micro-fissures in the mortar, traveling up the cavity behind the brick completely concealed from visual inspection until they reach the second-floor band joist or roof rafters.
-- **Daylight Walkout Basements and Pour Joints:** The rolling topography of North Fulton means most homes are built with full daylight walkout basements. The transition line where the poured concrete foundation wall steps down and wood framing begins creates numerous cold joints and grade transitions where wood framing sits dangerously close to exterior soil.
-- **Dense Georgia Red Clay Hydrology:** Johns Creek soils consist largely of dense Piedmont red clay. Unlike sandy soils that drain rapidly, clay soils expand and retain moisture for weeks following heavy rainstorms. Saturated clay resting against basement foundation walls creates an endless moisture reservoir that attracts foraging subterranean termite colonies.
-- **Extensive Pine Straw Bedding and Wood Mulch:** In Johns Creek’s master-planned subdivisions, homeowners and landscapers routinely apply thick layers of longleaf pine straw mulch directly against exterior foundation walls and brick water tables. Pine straw insulates the soil, prevents evaporation, and provides an abundant food and moisture bridge for termites, allowing them to bypass concrete foundation visual inspection zones.
-- **Unflashed Exterior Deck Ledger Attachments:** Executive homes in communities like Medlock Bridge and Sugar Mill feature expansive multi-level pressure-treated wooden decks. In many homes, deck ledger boards were bolted directly through exterior brick or siding without proper metal Z-flashing, allowing rainwater and subterranean termites direct access to the interior house band joist.
+### 1. Passive Concealment Fraud Under *Wilhite v. Mays*
+In ***Wilhite v. Mays*, 239 Ga. 31, 235 S.E.2d 532 (1977)**, the Georgia Supreme Court established that sellers bear an affirmative duty to disclose **known latent (hidden) defects** that materially affect property value or safety and cannot be discovered by a buyer exercising ordinary diligence. Painting over mud tubes, drywalling over hollowed band joists, or hiding a known active infestation constitutes actionable passive fraud—rendering an **"As-Is"** clause unenforceable. For broader post-closing legal standards and evidence trails, see our guide on [what to do when a seller lies on a disclosure statement](/blog/seller-disclosure-fraud-nondisclosure-remedies/).
 
-### Seasonal Swarming Cycles and Physical Red Flags
+### 2. GAR Seller's Property Disclosure Statement (Form F301)
+Virtually every Johns Creek residential transaction uses **GAR Form F301**. Audit the pest and structural sections line by line:
+- Whether the property currently has or ever had termites, powderpost beetles, or wood-decaying fungi.
+- Whether prior infestation caused structural damage—and whether licensed repairs were completed.
+- Whether the home carries an active, transferable **termite bond**, the pest provider's name, and whether the policy is **Retreatment-Only** or **Retreatment-and-Repair**.
 
-Homebuyers touring properties in Johns Creek should watch closely for physical signs of termite infestation:
+### 3. The Georgia Termite Bond Trap: Retreatment-Only vs. Repair
+One of the costliest mistakes North Fulton buyers make is assuming any "active transferable termite bond" pays for structural wood repairs:
+- **Retreatment-Only Bond:** Obligates the pest company *only* to reapply liquid termiticide or replenish bait stations if live termites reappear. It pays **$0 toward structural framing repairs**.
+- **Retreatment-and-Repair Bond:** Covers both re-treatment and qualifying structural timber damage caused by new termite activity during the contract term—but typically excludes **pre-existing damage**, stucco/EIFS cladding, foam-board insulation over foundations, and lapses in annual renewal inspections.
 
-- **Springtime Swarming Season:** In North Fulton, native subterranean termites swarm on warm, humid afternoons between February and May following early spring downpours. Formosan termites produce evening swarms around exterior porch and landscape lights from late May through July.
-- **Piles of Discarded Wings:** Large clusters of translucent, equal-length insect wings shed by reproductive swarmers collecting on interior window sills, along basement walkout thresholds, or near garage entry doors.
-- **Mud Shelter Tubes on Foundation Walls:** Dark red or brown earthen tubes scaling poured concrete basement walls, clinging to crawlspace piers, or ascending chimney masonry.
-- **Spongy Hardwood Floors and Rippled Baseboards:** Hardwood floors in foyers or dining rooms that flex or feel soft underfoot, or painted baseboard trim that dents or crumbles under light thumb pressure.
+### 4. Official Georgia Wood Infestation Inspection Report (WIIR)
+Regulated by the **Georgia Department of Agriculture**, the official **Georgia WIIR Form** documents visible evidence of active or previous subterranean termites, drywood termites, powderpost beetles, wood-boring beetles, and wood-decaying fungi—plus a critical **inaccessible areas** list and **conducive conditions** (earth-to-wood contact, standing crawlspace moisture, wood debris). Review our national [WDO & WDI termite inspection report buyer guide](/blog/termite-inspection-wdo-wdi-report-buyer-guide/) to understand every exclusion box on a standard wood-infestation report.
 
-<div style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-left: 4px solid #16a34a; padding: 1.5rem; border-radius: 0 8px 8px 0; margin: 2rem 0; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);">
-  <h4 style="margin-top: 0; color: #166534; font-size: 1.1rem; font-weight: 700;">Tired of manually reading 200-page disclosures?</h4>
-  <p style="margin-bottom: 0; color: #15803d; font-size: 1rem;">Let <strong style="color: #166534;">DisclosurePro AI</strong> scan your documents for hidden termite damage, structural issues, and unpermitted work in 10 seconds. <a href="/download" style="color: #16a34a; font-weight: 700; text-decoration: underline;">Try it free today.</a></p>
-</div>
+<aside class="mid-article-cta" aria-label="Scan your disclosure packet with DisclosurePro AI">
+  <h3>Reviewing a Johns Creek GAR Form F301, WIIR, or Termite Bond PDF?</h3>
+  <p>Upload your 100+ page seller disclosures, Georgia WIIR, termite bond contract, and home inspection PDFs to <strong>DisclosurePro AI</strong>—spot Retreatment-Only traps, verify exact PDF page numbers, and calculate repair credits in 10 seconds (1st property free).</p>
+  <div class="mid-article-cta-buttons">
+    <a href="https://play.google.com/store/apps/details?id=ai.disclosurepro.app" target="_blank" rel="noopener noreferrer" class="mid-cta-btn-play" data-gtag-event="play_store_click" data-gtag-label="blog_mid_cta_google_play">Get Free App on Google Play 🚀</a>
+    <a href="/download" class="mid-cta-btn-web" data-gtag-event="blog_cta_click" data-gtag-label="blog_mid_cta_ios_web">iPhone &amp; Web Upload &rarr;</a>
+  </div>
+</aside>
 
-## Georgia Real Estate Disclosure Laws: Legal Obligations in Fulton County
+---
 
-Purchasing residential real estate in Johns Creek involves navigating Georgia’s unique blend of common law doctrine and standardized association disclosure forms.
+## Cross-PDF Contradictions Buyers Miss During the 7–10 Day Due Diligence Clock
 
-### Common Law Duty Under Wilhite v. Mays vs. Caveat Emptor
+A Johns Creek escrow packet routinely spans 150 to 220 pages once you combine GAR Form F301, a 70-page general home inspection report, a Georgia WIIR, Fulton County permit history, HOA resale documents, and multi-year pest bond renewal invoices. Critical warnings hide across separate PDFs:
 
-Historically, Georgia has operated as a strict *caveat emptor* ("let the buyer beware") state. However, in the landmark decision ***Wilhite v. Mays*, 239 Ga. 31, 235 S.E.2d 532 (1977)**, the Georgia Supreme Court established a critical exception:
-- **Affirmative Duty to Disclose Latent Defects:** A seller who knows of a latent (hidden) defect in the property that materially affects its value or safety, which could not be discovered by the buyer through the exercise of ordinary care and due diligence, has an affirmative legal duty to disclose that defect.
-- **Active Concealment Constitutes Fraud:** If a seller actively conceals known termite damage—such as repairing damaged drywall or painting over mud tubes without disclosing the underlying structural destruction—the seller commits actionable passive fraud, rendering "as-is" contract clauses unenforceable.
+- **Form F301 vs. Bond Fine Print:** Form F301 checks *"Yes – transferable termite bond,"* while page 4 of the attached pest contract states *"Retreatment Warranty Only — No Structural Damage Liability."*
+- **Seller Maintenance Notes vs. General Inspection Exclusions:** The seller notes *"exterior deck ledger reinforced and caulked in 2023,"* while page 38 of the general home inspection states *"terrace-level drywall ceiling obscures band joist and deck ledger framing; inaccessible for visual evaluation."*
+- **Past Treatment Without Clearance Documentation:** Always verify past service invoices and chemical diagrams before accepting a clean visual check—our guide on [buying a house with a history of termites](/blog/buying-house-with-termite-history-disclosure-guide/) details every document to demand before releasing contingencies.
 
-### The GAR Seller's Property Disclosure Statement (Form F301)
+Instead of manually cross-referencing 200 pages of GAR F301 checkboxes, WIIR exclusions, and termite bond fine print while your North Fulton Due Diligence clock runs down, upload your complete packet to the [DisclosurePro AI app](/download) to flag contradictions, jump straight to exact PDF page citations, and quantify local repair credits in seconds.
 
-In virtually all Johns Creek residential transactions, parties utilize the Georgia Association of REALTORS® (GAR) contract documents. The GAR Seller's Property Disclosure Statement (Form F301) contains specific mandates:
-- **Section 7 (Structural and Pest Conditions):** Specifically questions the seller:
-  - "Is there now or has there been any insect infestation, including termites, powder post beetles, or other wood-destroying organisms?"
-  - "Is there any damage to the property caused by such infestation?"
-  - "Has the property been treated for termites or other wood-destroying organisms?"
-  - "Is the property covered under an active, transferable termite warranty or bond?"
-- **Mandatory Attachment of Warranty Documents:** If a seller indicates the presence of a termite bond, they are obligated to specify the pest control company name, whether the bond is "Retreatment Only" or "Retreatment and Repair," and attach a copy of the official contract.
+---
 
-### Understanding Georgia Termite Bonds: Retreatment vs. Repair
+## Johns Creek Termite Treatment & Structural Repair Cost Benchmarks
 
-A major trap for homebuyers in Georgia is failing to understand the legal distinction between termite bond types:
-- **Retreatment-Only Bond:** The pest control company guarantees only to re-apply chemicals or rebait stations if live termites are detected. The exterminator is *not* legally responsible for repairing or replacing structural framing damaged by termites.
-- **Retreatment-and-Repair Bond:** The exterminator agrees to cover both chemical re-application and the structural repair costs of wood damaged by active termites during the contract period. However, repair bonds often contain strict damage caps, require annual renewal fees, and exclude historical pre-existing damage.
+Use these realistic North Fulton / Metro Atlanta contractor benchmarks when drafting a **GAR Amendment to Address Concerns (Form F704)** or requesting a closing credit (see our step-by-step playbook on [how to write a repair credit addendum after inspection](/blog/how-to-write-repair-credit-addendum-after-inspection/)):
 
-### Official Georgia Wood Infestation Inspection Report (WIIR)
+| Inspection, Treatment, or Structural Repair Scope | Typical Johns Creek / North Fulton Cost Range |
+| :--- | :--- |
+| **Official Georgia WIIR Inspection Fee** | $95 – $200 |
+| **Sentricon / Bait Station Installation & Annual Monitoring** | $1,400 – $2,600 |
+| **Perimeter Liquid Termiticide Trenching (Termidor SC / HE)** | $1,800 – $3,800 |
+| **Unflashed Deck Ledger Removal, Band Joist Repair & Flashing** | $5,500 – $12,500 |
+| **Crawlspace / Terrace Ceiling Demo, Shoring & Joist Sistering** | $12,000 – $26,000 |
+| **Hardwood Subfloor Replacement, Leveling & Refinishing** | $5,000 – $11,500 |
+| **Major Multi-Bay Structural Framing & Formosan Remediation** | **$28,000 – $60,000+** |
 
-Professional pest inspections in Georgia are documented on the official **Georgia Wood Infestation Inspection Report (WIIR Form)** regulated by the Georgia Department of Agriculture. The report details:
-- Previous or active infestations of subterranean termites, drywood termites, wood-boring beetles, and wood-decaying fungus.
-- Inaccessible areas where structural framing could not be visually evaluated.
-- Conditions conducive to future infestation, such as earth-to-wood contact or excessive foundation moisture.
+---
 
-## The Manual Review Problem: Overlooked Red Flags in North Fulton Escrows
+## Financial Impact Case Study: 1993 Medlock Bridge Brick Home
 
-In a typical Johns Creek transaction, buyers must digest an extensive bundle of legal and technical documents during a standard 7-to-10-day Due Diligence Period under the GAR Purchase and Sale Agreement:
+Consider how a single overlooked termite bond clause escalates in Johns Creek:
 
-- The completed GAR Seller's Property Disclosure Statement (F301)
-- A 50-to-80-page private general home inspection report
-- An official Georgia Wood Infestation Inspection Report (WIIR)
-- Fulton County tax assessment records, municipal building permit searches, and HOA resale packages
-- Pest control treatment contracts, annual termite bond renewal receipts, and crawlspace moisture reports
-- Structural contractor invoices, deck inspection reports, and stucco moisture testing records
+Buyers under contract on a 3,600-square-foot 1993 brick home in **Medlock Bridge** for **$875,000** reviewed GAR Form F301, where the seller checked "Yes" to prior treatment and "Yes" to an active termite bond, adding: *"Continuous transferable termite bond with regional pest provider; annual inspections current; no known damage."*
 
-### Deciphering Deceptive Seller Phrases
+During an 8-day Due Diligence Period, the general home inspector noted on page 34: *"Terrace level features finished drywall ceilings; band joists and deck ledger framing not visually accessible; no visible mud tubes at exterior brick perimeter."* Reassured by the termite bond, the buyers waived further invasive testing and closed.
 
-Sellers, estate representatives, and listing agents often employ misleading phrases on disclosure addenda that obscure serious timber damage:
+Seven months later, dining room hardwoods sloped toward the rear deck and French doors jammed. Opening the terrace ceiling and removing exterior brick ledger courses revealed **34 linear feet of hollowed 2x10 band joist** and **14 compromised floor joist ends** fed by an unflashed deck ledger. When the buyers filed a claim, the pest provider confirmed the bond was **Retreatment-Only** ($0 wood coverage), and homeowner's insurance denied the claim under the standard insect exclusion.
 
-- **"Home covered under active transferable termite bond since 2018":** In Georgia, listing agents frequently tout a "termite bond" as ironclad protection. In reality, the bond is often a cheap "retreatment-only" policy that provides zero financial coverage for structural timber repairs.
-- **"Exterior deck ledger reinforced and caulked in 2022":** Homeowners often attempt to secure a sagging deck by adding carriage bolts or caulking over rotting ledger boards, concealing termite galleries that have spread from the deck into the house band joist.
-- **"Inspector unable to view band joist due to finished basement drywall ceiling and fiberglass batt insulation":** General home inspectors explicitly exempt concealed framing from their scope, meaning the structural sill plates and band joists were never inspected.
+### Itemized Out-of-Pocket Reconstruction Costs
+- **Emergency Structural Shoring & Hydraulic Jacking of Main Floor Joists:** $5,400
+- **Demolition of Finished Terrace Ceiling & Exterior Deck Connection:** $4,200
+- **Replacement of 34 Linear Feet of Band Joists & Sistering 14 Floor Joists:** $14,800
+- **Code-Compliant Flashed Exterior Deck Ledger Reconstruction:** $6,900
+- **High-Pressure Perimeter Soil Trenching & Termidor SC Injection:** $3,400
+- **In-Ground Sentricon Colony Elimination Baiting System:** $1,800
+- **Hardwood Subfloor Replacement, Leveling & Dining Room Refinishing:** $7,200
+- **City of Johns Creek Permits & Structural Engineering Certifications:** $2,500
+- **Total Uninsured Out-of-Pocket Cost:** **$46,200**
 
-## Financial Impact: A Johns Creek Neighborhood Case Study
+Catching the Retreatment-Only bond language and inaccessible deck ledger disclaimer during the 8-day GAR Due Diligence Period would have justified invasive inspection access and a closing credit before closing locked in the loss.
 
-To understand how subtle disclosure omissions transform into major financial burdens, examine this realistic scenario from Johns Creek’s sought-after **Medlock Bridge** community.
+---
 
-### The 1993 Executive Brick Home in Medlock Bridge
+## Frequently Asked Questions About Termites in Johns Creek, GA
 
-In November 2023, Gregory and Karen purchased a 3,600-square-foot traditional brick home built in 1993 in Medlock Bridge for ,000. The property featured a three-car garage, a two-story foyer with hardwood floors, an expansive rear deck overlooking mature woods, and a fully finished daylight terrace level.
+### How much does a Georgia WIIR termite inspection cost in Johns Creek, and what does it cover?
+An Official Georgia Wood Infestation Inspection Report (WIIR) in Johns Creek typically costs **$95 to $200** as a standalone inspection (or is bundled with a general home inspection). A licensed Georgia structural pest operator checks visible, accessible areas for active or past subterranean termites, drywood termites, wood-boring beetles, and wood-decaying fungi, while flagging moisture or earth-to-wood conducive conditions. It does **not** include invasive demolition behind finished basement drywall or brick veneer.
 
-On the GAR Seller's Property Disclosure Statement (Form F301), under Section 7, the seller checked "Yes" to prior termite treatment and "Yes" to an active termite bond, adding a brief note: *"Property kept under continuous transferable termite bond with reputable regional pest provider; routine annual inspections completed; no structural damage noted."*
+### What is the difference between a Retreatment-Only bond and a Repair bond in Georgia?
+A **Retreatment-Only bond** requires the pest company only to re-apply chemical barriers or bait stations if live termites return—it pays **$0 for structural carpentry repairs**. A **Retreatment-and-Repair bond** covers qualifying wood repairs from new termite damage up to policy limits, provided annual inspections remain current and no contract exclusions (such as pre-existing damage or moisture leaks) apply.
 
-During their 8-day Due Diligence Period, Gregory and Karen retained a general home inspector. The inspector checked the roof, three HVAC systems, and the finished terrace level, noting on page 34 of his report: *"Terrace level features fully finished drywall ceilings; structural band joists and floor joist headers not visually accessible; exterior perimeter clear of active mud shelter tubes at visible brick foundations."* Reassured by the seller’s statement that the home had a continuous "termite bond," Gregory and Karen declined to pay for an invasive specialized WIIR inspection and finalized the closing.
+### Can termites damage a Johns Creek house structure in one year?
+Yes—if an established subterranean or invasive Formosan colony is already feeding inside a damp brick cavity or unflashed deck ledger before you move in. While a brand-new native colony takes 3 to 5 years to reach mature size, an existing mature colony (especially Formosan termites) can severely hollow load-bearing band joists, sill plates, and subflooring within **6 to 12 months**.
 
-### The Hidden Catastrophe and Itemized Repair Expenses
-
-Seven months later, in June 2024, Karen noticed that the hardwood flooring in the main-level dining room was sloping slightly toward the exterior wall, and the French doors leading to the rear deck began sticking in their frame. When Gregory walked onto the deck, he noticed a concerning bounce along the house connection.
-
-Gregory called a structural engineering firm and a licensed pest control operator. When the contractor opened a section of the finished terrace ceiling and removed several exterior brick ledger courses, they uncovered extensive structural destruction:
-
-1. **Catastrophic Band Joist and Subfloor Destruction:** Subterranean termites had entered through an unflashed deck ledger board connection and traveled along the brick cavity. Over several years, they had completely hollowed out 34 linear feet of the main 2x10 exterior band joist and destroyed the structural subflooring beneath the dining room and foyer.
-2. **Hollowed Floor Joist Bearing Ends:** Termites had eaten into the bearing ends of 14 floor joists supporting the main floor, leaving them hanging with less than 20% of their structural capacity intact.
-3. **The Termite Bond Loophole:** When Gregory contacted the pest control provider to submit a repair claim under the "transferable bond," the company informed him that the policy was strictly a "Retreatment Only" bond. The company offered to re-spray the foundation for free, but denied any financial responsibility for structural timber repairs.
-4. **Insurance Rejection:** Gregory filed a claim with his homeowner’s insurance carrier, which was summarily denied under the standard insect and vermin exclusion.
-
-Gregory and Karen were forced to pay for complete emergency structural reconstruction out of pocket:
-
-- **Emergency Structural Shoring and Hydraulic Jacking of Main Floor Joists:** ,400
-- **Demolition of Finished Terrace Level Drywall Ceilings and Exterior Deck Connection:** ,200
-- **Replacement of 34 Linear Feet of Structural Band Joists and Sistering of 14 Floor Joists:** ,800
-- **Reconstruction and Code-Compliant Flashed Attachment of Exterior Deck Ledger:** ,900
-- **High-Pressure Soil Trenching and Termiticide Injection (Termidor SC) Around Brick Perimeter:** ,400
-- **Installation of In-Ground Sentricon Termite Colony Elimination Baiting System:** ,800
-- **Hardwood Subfloor Replacement, Floor Leveling, and Refinishing in Dining Room:** ,200
-- **City of Johns Creek Building Permits, Structural Engineering Review, and Inspections:** ,500
-
-**Total Out-of-Pocket Restoration Cost: ,200**
-
-Had Gregory and Karen used an automated disclosure review tool, the software would have flagged the phrase "transferable termite bond" and warned them to verify whether it was a "Repair" or "Retreatment-Only" policy, while prompting them to inspect the deck ledger attachment prior to closing.
-
-## Frequently Asked Questions about Termites in Johns Creek, GA
-
-### 1. Are termites common in Johns Creek and North Fulton County?
-Yes. Georgia sits squarely within the heaviest subterranean termite hazard zone in the country. Abundant annual rainfall, high summer humidity, dense clay soils, and mature tree canopies in Johns Creek create optimal conditions for both native Eastern subterranean and invasive Formosan termites.
-
-### 2. What is the difference between a Retreatment-Only bond and a Repair bond in Georgia?
-A "Retreatment-Only" bond obligates the pest control company to re-apply termiticide if live termites are detected, but provides zero coverage for damaged wood. A "Retreatment-and-Repair" bond obligates the company to pay for structural repairs caused by new termite activity, subject to specific contract terms and annual renewal requirements.
-
-### 3. What legal obligations do Georgia sellers have regarding termite disclosures?
-Under the landmark Georgia Supreme Court ruling in *Wilhite v. Mays*, a seller has an affirmative duty to disclose known latent defects that materially impact property value and could not be discovered through ordinary buyer diligence. Knowingly concealing termite damage or active infestations constitutes actionable fraud.
-
-### 4. What is a Georgia WIIR, and is it required to purchase a home in Johns Creek?
-An official Georgia Wood Infestation Inspection Report (WIIR) documents visual evidence of active or past infestations of termites, beetles, and wood-decaying fungi. While Georgia law does not mandate a WIIR for every transaction, most mortgage lenders require one before issuing a loan, and buyers should always insist on a clean WIIR before closing.
+### When should a Johns Creek buyer consult a Georgia real estate attorney about concealed termite damage?
+If you discover major structural termite damage after closing alongside physical evidence of **active concealment**—such as freshly painted mud tubes, newly drywalled patches over hollowed joists, or pest inspection reports the seller received before closing but withheld from GAR Form F301—consult a Georgia real estate litigation attorney promptly to evaluate a passive-concealment fraud claim under *Wilhite v. Mays*.
