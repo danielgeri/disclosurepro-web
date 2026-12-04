@@ -4,8 +4,6 @@
   "newArticlesPerRun": 2,
   "refreshesPerRun": 2,
   "refreshQueue": [
-    "berkeley-ca-termites",
-    "topeka-ks-termites",
     "yuma-az-termites",
     "boston-ma-roofs",
     "albuquerque-nm-termites",
