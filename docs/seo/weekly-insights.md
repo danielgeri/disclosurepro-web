@@ -5,7 +5,84 @@ This file is updated automatically every Sunday by the **Weekly SEO Feedback Loo
 ## One-Time Viewer Access Status
 - **Service Account:** `disclosurepro-seo-analytics@project-45afdc2c-be1b-4a48-b04.iam.gserviceaccount.com`
 - **Google Analytics 4 (`properties/548362622`):** ✅ Connected & Pulling Live Data
-- **Google Search Console (`sc-domain:disclosurepro.ai`):** ✅ Connected & Pulling Live Data (40 top pages tracked, 1,231 impressions, 12 organic clicks)
+- **Google Search Console (`sc-domain:disclosurepro.ai`):** ✅ Connected & Pulling Live Data (40 top pages tracked, 1,638 impressions, 18 organic clicks)
+
+---
+
+## Live Snapshot — Dec 06, 2026 (`Last 28d vs. Prior 28d`)
+
+### 1. GA4 28-Day Performance & Conversion Metrics
+| Metric | Last 28 Days | Prior 28 Days | Change |
+| :--- | :---: | :---: | :---: |
+| **Active Users** | **57** | 63 | -9.5% |
+| **New Users** | **57** | 62 | -8.1% |
+| **Sessions** | **64** (`53` blog = `82.8%`) | 70 | -8.6% |
+| **Engaged Sessions** | **26** (`40.6%` eng rate) | 28 (`40.0%`) | **+8.2 pts WoW eng rate** (vs. `32.4%` Nov 29) |
+| **Page Views** | **68** | 82 | -17.1% |
+| **Event Count** | **245** | 286 | -14.3% |
+| **Distinct Blog URLs in Top 40** | **38** | — | Steady Breadth |
+
+#### CTA Conversion Funnel Audit (App CTR North Star)
+| Event Name | 28-Day Clicks | Rate / Status |
+| :--- | :---: | :--- |
+| `play_store_click` | **1** | Active (via `/download/`) |
+| `early_access_click` | **1** | Active (via `/download/`) |
+| `cta_download_click` | **0** | Tracking Active |
+| `blog_cta_click` | **0** | Blog-to-app bridge still `0.0%` across `53` blog sessions |
+| **Total App CTA Clicks** | **2** | **`siteAppCtrPct`: 3.12% (up from 2.82% Nov 29) / `blogAppCtrPct`: 0.0%** |
+
+**Key GA4 Funnel Leak & Conversion Findings (15 blog pages with >=3 sessions or >=90s dwell & 0 CTA clicks):**
+- **Engagement Quality Recovery (+8.2 pts WoW):** Sitewide GA4 engagement rate rebounded from **32.4%** (Nov 29) to **40.6%** (Dec 6) as our Nov 23–Dec 4 legacy rewrites (`cleveland-oh`, `corpus-christi-tx`, `johns-creek-ga`, `newport-beach-ca`, `berkeley-ca`, `topeka-ks`) replaced broken-currency stubs. Trailing-slash path fragmentation on `/blog/orange-ca-termites` also dropped out of the rolling 28d top 40.
+- **`/download/` Organic + Conversion Validation:** `/download/` entered GSC's Top 40 (**10 imp, 1 organic click / 10.0% CTR, pos 6.6**) while holding a **200% App CTR** (`1 play_store_click` + `1 early_access_click`, `90.1s` dwell) in GA4. Getting engaged 3–11 minute blog readers to click `/download` or Google Play inside article prose remains our #1 growth bottleneck.
+- **Top Unrefreshed Funnel Leaks Prioritized Today & This Week:**
+  1. `/blog/yuma-az-termites/` (`3` sessions, `166.9s` avg dwell, **#1 clicker in GSC: 2 clicks / 9.09% CTR**, still serving Sep 22 attorney-impersonation template — **optimized today!**).
+  2. `/blog/washington-dc-termites/` (`3` sessions, `17.5s` avg dwell, **Page-1 GSC: 29 imp, 1 click @ pos 7.41**, still serving a thin 48-line Aug 3 stub — **optimized today!**).
+  3. `/blog/billings-mt-termites/` (`1` session, `100%` eng, **`657.1s` / 11.0m dwell**, **27 GSC imp + 1 click**, legacy Sep 14 template — queued for MWF refresh).
+  4. `/blog/deer-valley-az-termites/` (`1` session, `100%` eng, **`509.8s` / 8.5m dwell**, legacy Aug 31 template — queued for MWF refresh).
+  5. `/blog/ventura-ca-termites/` (`2` sessions, `351.2s` avg dwell, legacy Sep 20 template — queued for MWF refresh).
+  6. `/blog/kansas-city-mo-termites/` (`2` sessions, `45.6s` dwell, **Page-1 GSC: 10 imp + 1 click (10% CTR) @ pos 7.1**, thin 48-line Aug 3 stub — queued #2 for Monday refresh!).
+  7. `/blog/bloomington-in-termites/` (`1` session, `169.1s` dwell, **47 GSC imp + 1 click @ pos 17.38**, legacy Oct 3 template — queued for MWF refresh).
+
+### 2. Google Search Console Overview (Nov 6 – Dec 3, 2026)
+- **Top 40 Ranking Pages Totals:** **1,638 impressions** (**+33.1% WoW** vs. 1,231 on Nov 29; **+83.6%** in 2 weeks), **18 organic clicks** (**+50.0% WoW** vs. 12 on Nov 29; **3x** vs. Nov 22; **6x** vs. Nov 15), **1.10% CTR** (+13.4% WoW relative lift), **19 striking-distance opportunities** (up from 17).
+- **Strategy Validation — Refreshes & State Hubs Converting:**
+  - `/blog/california-tds-spq-disclosure-guide/` surged **+81.3% WoW** to **58 impressions + 1 click** (pos `11.64`).
+  - Recently refreshed `/blog/albuquerque-nm-termites/` (53 imp @ pos `6.43`) and `/blog/mcallen-tx-termites/` (24 imp @ pos `10.92`) both flipped from `0%` CTR to earning live organic clicks this week!
+- **All 17 Click-Generating URLs (18 total clicks):** `/blog/yuma-az-termites/` (**2** / `22` imp / `9.09%` CTR / pos `11.91`), `/blog/honolulu-hi-termites/` (`1` / `71` / pos `15.04`), `/blog/california-tds-spq-disclosure-guide/` (`1` / `58` / pos `11.64`), `/blog/albuquerque-nm-termites/` (`1` / `53` / pos `6.43`), `/blog/columbia-md-termites/` (`1` / `48` / pos `22.08`), `/blog/bloomington-in-termites/` (`1` / `47` / pos `17.38`), `/` (`1` / `40` / pos `3.23`), `/blog/newport-beach-ca-termites/` (`1` / `39` / pos `27.85`), `/blog/san-jose-ca-termites/` (`1` / `36` / pos `6.22` — **404!**), `/blog/carlsbad-ca-termites/` (`1` / `30` / pos `25.10`), `/blog/washington-dc-termites/` (`1` / `29` / pos `7.41`), `/blog/billings-mt-termites/` (`1` / `27` / pos `30.89`), `/blog/mcallen-tx-termites/` (`1` / `24` / pos `10.92`), `/blog/cambridge-ma-termites/` (`1` / `13` / pos `13.46`), `/blog/kansas-city-mo-termites/` (`1` / `10` / pos `7.10`), `/blog/topeka-ks-termites/` (`1` / `10` / pos `5.20`), `/download/` (`1` / `10` / pos `6.60`).
+- **Critical Diagnostic Audits Uncovered Today:**
+  1. **URGENT Live Page-1 404 Detected:** `https://www.disclosurepro.ai/blog/san-jose-ca-termites/` is actively ranking at **Position 6.22 with 36 impressions and 1 organic click (`2.78%` CTR)** right now while missing from `src/content/blog/`! Promoted to **Priority 0 #1** for Monday 9 AM restoration.
+  2. **MWF Queue-Selection Bug Diagnosed & Fixed:** `oregon-sellers-property-disclosure-statement-guide` (`Priority 0`, capturing **100+ Oregon impressions** across Salem & Bend) was skipped by both Wednesday and Friday runs because it was sandwiched between completed (`x`) rows at the top of `editorial-queue.csv`. Reorganized the entire CSV so **ALL uncompleted rows sit strictly in ascending numeric `Priority` order at the very top**, with completed (`x`) archive rows cleanly moved to the bottom.
+  3. **3 More Active Pages Have Corrupted `,000` Currency Typos:** `hemet-ca-termites` (11 hits, active GA4 session), `riverside-ca-termites` (10 hits + attorney impersonation, 30+ query imp), and `santa-ana-ca-termites` (10 hits, 16 query imp) — all queued in `refreshQueue`.
+  4. **Final Pre-Nov-18 Legacy Green `<div>` CTAs:** Upgraded `boston-ma-roofs` today; promoted `albuquerque-nm-termites` (53 imp @ pos `6.43`, 1 click, 2 GA4 sessions) to **#1 in `refreshQueue`** for Monday 9 AM.
+  5. **Surging State Clusters & New Query Gaps:** California (`244+` page imp + `240+` query imp across 16 cities + San Jose 404), Texas (`264+` page imp + `111+` Round Rock query imp), Illinois (`134` imp Chicago Roofs), North Carolina (`103+` page imp + `23` Fayetteville query imp), New York (`101+` page imp + `48` NYC/Rochester query imp), Indiana (`101` page imp + 1 click), Oregon (`100+` imp: Salem `85` query imp + Bend `15`), Hawaii (`71` imp + 1 click), Ohio (`63` imp), Massachusetts (`63` imp + 1 click), Virginia (`65+` Roanoke query imp), Pennsylvania (`56` imp), Utah (`56` query imp), New Mexico (`53` imp + 1 click), Maryland (`48` imp + 1 click), Alabama (`47` imp), Arizona (`45` imp + 2 clicks), **Kentucky (NEW surge: `45` query imp Louisville/Lexington + GA4)**, **Louisiana (NEW surge: `36` imp Baton Rouge @ pos `18.83` + Metairie GA4)**, **Washington D.C. (NEW Page-1 surge: `29` imp, 1 click @ pos `7.41` + 3 GA4 sessions)**, Montana (`27` imp + 1 click + 11.0m dwell), Florida (`24` Boca Raton + `70+` Tampa/Deltona/Miami Beach query imp), Nebraska (`14` imp `"roof damage"` @ pos `10.29`).
+
+### 3. Immediate Closed-Loop Optimizations Applied Today (Top 3 Striking-Distance & Funnel-Leak Pages)
+1. **`/blog/boston-ma-roofs/` (#1 Unoptimized Page-1 Striking Distance: 50 total imp @ pos 7.02; `"how do i know if my roof is leaking? (city: boston, state: massachusetts)"` 26 imp @ pos 8.04; 0% CTR + Legacy Green `<div>` CTA):**
+   - Retitled from *"Boston Roof Inspections & Disclosures..."* to *"How to Tell If a Boston Roof Is Leaking: Caveat Emptor, ISD Permits & Credits"* to match the exact pos 8.04 search query.
+   - Added a dedicated early H2 (`How Do You Know If a Boston Roof Is Leaking?`) and matching FAQ answering the exact query, replaced the pre-Nov-18 green `<div>` with the standardized dual-button `.mid-article-cta` at ~35% depth, added two contextual `/download` prose bridges, and linked up to `/blog/massachusetts-caveat-emptor-title-5-lead-disclosure-guide/`, `/blog/roof-certification-remaining-useful-life-negotiation/`, `/blog/termites-in-old-new-england-homes-disclosure-guide/`, `/blog/unpermitted-adu-garage-conversion-disclosure-risks/`, and `/blog/how-to-write-repair-credit-addendum-after-inspection/`.
+2. **`/blog/yuma-az-termites/` (#1 GA4 Funnel Leak: 3 sessions, 166.9s dwell, 0 CTA clicks + #1 Click-Generating Page Sitewide in GSC: 2 clicks / 22 imp / 9.09% CTR / pos 11.91):**
+   - Retitled from *"The Ultimate Guide..."* to *"Termites in Yuma, AZ: Arizona SPDS Disclosures, PMD WDIIR Reports & Repair Credits"*, stripped first-person attorney/broker impersonation and travel-brochure intro, and opened immediately with `$12,000–$35,000+` Sonoran Desert slab stakes, *Hill v. Jones*, and the 10-day AAR BINSR clock.
+   - Added Yuma neighborhood risk table, `$95–$35,000+` itemized contractor cost table, early dual-button `.mid-article-cta`, two contextual `/download` editorial bridges, exact-query FAQs, and 5 trailing-slash internal links (`/blog/termite-inspection-wdo-wdi-report-buyer-guide/`, `/blog/buying-house-with-termite-history-disclosure-guide/`, `/blog/how-to-write-repair-credit-addendum-after-inspection/`, `/blog/seller-disclosure-fraud-nondisclosure-remedies/`, `/blog/chandler-az-termites/`).
+3. **`/blog/washington-dc-termites/` (#3 GA4 Funnel Leak: 3 sessions, 17.5s dwell, 0 CTA clicks + Page-1 GSC Clicker: 29 imp, 1 click / 3.45% CTR @ pos 7.41):**
+   - Rebuilt the thin 48-line Aug 3 generic stub into an authoritative due-diligence guide retitled *"Termites in Washington, D.C.: D.C. Code Disclosures, WDI Reports & Credits"*.
+   - Added D.C. Code §§ 42-1301–42-1311 statutory Seller's Disclosure Statement & 3-day termination rules, GCAAR WDI addendum nuances, historic Capitol Hill/Georgetown/Dupont Circle/Petworth party-wall joist risk table, `$125–$58,000+` itemized contractor cost table, early dual-button `.mid-article-cta`, two contextual `/download` bridges, exact-query FAQs, and 5 trailing-slash internal links (`/blog/termite-inspection-wdo-wdi-report-buyer-guide/`, `/blog/buying-house-with-termite-history-disclosure-guide/`, `/blog/seller-disclosure-fraud-nondisclosure-remedies/`, `/blog/how-to-write-repair-credit-addendum-after-inspection/`, `/blog/columbia-md-termites/`).
+
+### 4. Mon/Wed/Fri Pipeline Reprogramming for This Week
+1. **Editorial Queue Re-prioritization & Structural Fix (`docs/seo/editorial-queue.csv`):**
+   - **Moved ALL uncompleted rows strictly to the TOP of the CSV** in ascending numeric `Priority` order (with all 27 completed `x` rows archived cleanly at the bottom) so MWF runs never skip a Priority 0 topic again.
+   - **Queued 4 Priority 0 topics at rows 1–4** for immediate Mon/Wed publishing:
+     - `san-jose-ca-termites` (**URGENT Page-1 404 recovery** — ranking #6.22 with 36 imp & 1 click right now).
+     - `oregon-sellers-property-disclosure-statement-guide` (**Captures Oregon's surging 100+ imp** across Salem & Bend; previously skipped twice).
+     - `louisiana-residential-property-disclosure-formosan-termite-guide` (**Captures Louisiana's new 36+ imp surge** in Baton Rouge @ pos 18.83 + Metairie GA4).
+     - `kentucky-sellers-disclosure-property-condition-krs-324-guide` (**Captures Kentucky's new 45+ query imp surge** in Louisville/Lexington + GA4).
+   - **Re-ordered remaining uncompleted priorities (`1–42`)** strictly by live state GSC/GA4 momentum (VA, MD, AZ, NM, AL, SC, TN, GA, MO, NJ, MN, WI, CO, WA, MI first).
+2. **Dynamic Sprint Reprogramming (`docs/seo/active-sprint.json`):**
+   - Kept **`newArticlesPerRun: 2`** and **`refreshesPerRun: 2`** so Mon/Wed/Fri deliver **6 high-impact legacy refreshes + 6 Priority-0/top-state hubs** this week.
+   - **Rebuilt 18-slug `refreshQueue`** putting Monday's top 2 urgent refreshes (`albuquerque-nm-termites` — last legacy green `<div>` CTA on a Page-1 clicker; `kansas-city-mo-termites` — Page-1 clicker & 2-session GA4 thin Aug 3 stub), Wednesday's Page-1 striking-distance targets (`murrieta-ca-termites` pos 9.27, `omaha-ne-roofs` pos 10.29), and Friday's targets (`jackson-ms-termites` pos 9.38, `thousand-oaks-ca-termites` pos 12.23) first, followed by `springfield-ma`, `simi-valley-ca`, `bloomington-in`, `billings-mt`, broken-currency California pages (`hemet-ca`, `riverside-ca`, `santa-ana-ca`), `irvine-ca`, `chandler-az`, `ventura-ca`, `deer-valley-az`, and `chicago-il-roofs` (134 imp!).
+   - **Refreshed `priorityInternalLinkTargets`** with exact verified `/blog/.../` URLs currently ranking #4–15 in GSC plus newly published hubs (excluding `san-jose-ca-termites` until Monday restores it).
+   - **Upgraded `styleAndCtaDirectives`** with dual in-copy `/download` prose bridges, question-query mirroring in `<title>` + early H2, top-of-CSV uncompleted queue rules, and upward linking to newly live state hubs.
+3. **Prompt & Sidecar Evolution (`docs/seo/prompt-template.md` & `write-blog-posts/sidecar.json`):**
+   - Codified the top-of-CSV uncompleted-row rule (never skip Priority 0!), question-query title/H2 mirroring, 1–2 contextual in-copy `/download` prose bridges alongside the early dual-button `.mid-article-cta`, and expanded upward state-hub linking while strictly preserving valid JSON and exact `agent_permissions`.
 
 ---
 
