@@ -4,8 +4,6 @@
   "newArticlesPerRun": 2,
   "refreshesPerRun": 2,
   "refreshQueue": [
-    "albuquerque-nm-termites",
-    "kansas-city-mo-termites",
     "murrieta-ca-termites",
     "omaha-ne-roofs",
     "jackson-ms-termites",
