@@ -1,114 +1,130 @@
 ---
-title: "The Ultimate Guide to Spotting Termite Damage in Murrieta CA Real Estate Disclosures"
-description: "Buying a home in Murrieta, CA? Discover how Inland Empire heat, expansive clay soils, and slab foundations fuel subterranean and drywood termites, decode California TDS & WDO reports, and protect your investment."
+title: "Termites in Murrieta, CA: Section 1 WDO, TDS/SPQ Disclosures & Repair Credits"
+description: "Buying a home in Murrieta, CA? Spot subterranean & drywood termites, decode California TDS/SPQ & Section 1 WDO reports, and negotiate $5k–$53k repair credits."
 pubDate: "Sep 14 2026"
+updatedDate: "Dec 09 2026"
 heroImage: "../../assets/red_flags_hero.jpg"
 ---
 
-As an experienced California real estate attorney and active broker representing residential buyers across Southwest Riverside County, I have watched Murrieta evolve into one of the most desirable family communities in Southern California. Nestled between the rolling hills of the Santa Rosa Plateau and the Temecula Valley wine country, Murrieta offers top-rated public schools, safe master-planned neighborhoods, and expansive parks. From the custom golf-course estates of Bear Creek and Greer Ranch to the popular family subdivisions of Copper Canyon, Alta Murrieta, and the gated 55+ communities of The Colony, Murrieta’s housing inventory consists primarily of handsome stucco-and-tile residences constructed from the late 1980s through the 2000s.
+Overlooking a single *"inaccessible attic"* disclaimer on a **California Structural Pest Control Board (SPCB) Branch 3 WDO Report**—or skimming past a softened *"spot treatment completed"* note on the statutory **Transfer Disclosure Statement (TDS)** and **Seller Property Questionnaire (SPQ)** before your 17-day C.A.R. Residential Purchase Agreement (RPA) inspection contingency expires—regularly hits Murrieta homebuyers with **$5,500 to $53,500+ in uninsured tent fumigation, roof truss sistering, and slab-penetration framing repairs**.
 
-However, beneath modern granite countertops, high ceilings, and Spanish tile roofs lies an aggressive, two-front structural threat: wood-destroying termites. Murrieta’s Inland Empire valley climate features blistering summer temperatures exceeding 100 degrees Fahrenheit, mild winters, and dry Santa Ana wind events. This climate, coupled with expansive adobe clay soils and slab-on-grade foundation framing, creates an ideal environment for two destructive species: Western Subterranean Termites (*Reticulitermes hesperus*) entering through foundation slab fissures and plumbing penetrations, and Western Drywood Termites (*Incisitermes minor*) infesting attic rafters, fascia boards, and exterior patio pergolas.
+Because Murrieta sits in Southwest Riverside County's hot Inland Empire valley floor—where triple-digit summers, autumn Santa Ana winds, and expansive adobe clay soils constantly stress 1980s–2000s stucco-and-tile slab homes—buyers from **Alta Murrieta and Copper Canyon** to **Bear Creek, Greer Ranch, and Historic Downtown Murrieta** face active dual pressure from both **Western Subterranean Termites** and airborne **Western Drywood Termites**. Cross-checking your local WDO report against the seller's [California TDS and SPQ disclosure packet](/blog/california-tds-spq-disclosure-guide/) before waiving contingencies is the most reliable way to protect your earnest money and secure a seller repair credit.
 
-In Murrieta’s active housing market, buyers frequently face competitive bidding and pressure to shorten or waive their contingency timelines. Glancing over vague seller disclosures on the California Real Estate Transfer Disclosure Statement (TDS) or misinterpreting a Structural Pest Control Board (SPCB) Wood Destroying Organism (WDO) report can lead to unexpected, devastating structural repairs exceeding $50,000. This comprehensive guide examines localized termite mechanics in Murrieta, California statutory disclosure protections under Civil Code § 1102, and the vital due diligence required before releasing contingencies.
+---
 
-## The Hidden Threat: Dual Termite Infestations Across Murrieta, CA
+## How to Spot Termite Damage in Murrieta, CA Homes
 
-Murrieta’s semi-arid inland valley climate, regional soil dynamics, and standard California tract-home construction methods create severe structural vulnerabilities to wood-destroying insects.
+Both subterranean and drywood colonies hollow structural lumber from the inside out while leaving exterior stucco, drywall, and painted trim visually intact. When touring a Murrieta property or auditing inspection photos, check for six unmistakable warning signs:
 
-### How Inland Heat, Expansive Adobe Clay, and Slab Construction Drive Infestations
+1. **Hexagonal Frass Piles (Western Drywood Termites — *Incisitermes minor*):** Tiny mounds of uniform, six-sided, sand- or pepper-colored fecal pellets pushed out of pinhole kick-out openings along window sills, attic trusses, patio pergolas, or garage rafters. Drywood termites need **zero soil contact** and fly directly into unscreened attic vents and tile-roof eaves during August–October heatwaves and Santa Ana wind events.
+2. **Earthen Mud Shelter Tubes (Western Subterranean Termites — *Reticulitermes hesperus*):** Pencil-width dirt tunnels scaling concrete stem walls, garage perimeter ledges, or slab expansion joints. Subterranean colonies live underground in damp irrigated soils and swarm on warm spring mornings (February–April) after winter rain.
+3. **Slab-on-Grade Plumbing Entry Points:** In Alta Murrieta and Copper Canyon slab homes, expansive adobe clay soils shrink during summer heat and swell after winter rains, opening hairline cracks as narrow as **1/32nd of an inch (0.8 mm)**—plus gaps around bathtub trap boxes and toilet flanges—allowing subterranean termites straight into interior bathroom framing with zero exterior mud tubes.
+4. **Buried Stucco Weep Screeds:** California building code requires exterior metal stucco weep screeds to sit at least 4 inches above soil and 2 inches above paved hardscape. Raised planter beds, decorative mulch, and drip irrigation lines commonly bury the weep screed across Murrieta subdivisions, handing termites concealed entry behind exterior stucco directly into structural bottom plates.
+5. **Hollow Fascia, Blistered Baseboards & Discarded Wings:** Tapping south-facing roof fascia boards or bathroom baseboards produces a papery hollow sound, while piles of equal-length translucent wings along window tracks confirm an active reproductive swarm inside the structure.
+6. **Fresh Drill Plugs & Stucco Patching:** Circular 1/2-inch concrete drill plugs along patio aprons or freshly patched stucco at garage corners often signal prior localized spot treatments rather than whole-structure eradication.
 
-Several localized factors accelerate termite damage across Murrieta properties:
+### Murrieta Neighborhood Termite & Disclosure Risk Profile
 
-- **Expansive Clay Soils and Slab Cracking:** The valley floor of Southwest Riverside County consists largely of expansive adobe clay soils. During summer heatwaves, these soils shrink and pull away from concrete foundations; during winter rainstorms, they swell with immense hydrostatic pressure. This cyclical movement causes settlement cracks in concrete slabs and perimeter stem walls. Subterranean termites require an opening of only 1/32nd of an inch (0.8 mm) to gain entrance into wall cavities and structural sill plates.
-- **Slab-on-Grade Plumbing Penetrations:** Nearly all modern single-family homes in Alta Murrieta and Copper Canyon are built on concrete slabs-on-grade. When plumbing drainpipes (such as bathtub traps, shower drains, and toilet flanges) are set into the concrete, small gaps exist between the PVC/ABS pipes and the poured slab. Subterranean termites exploit these hidden subterranean pathways, migrating straight from damp soil beneath the slab into bathroom wall framing without leaving external mud tubes.
-- **Buried Stucco Weep Screeds and Landscaping:** Standard Southern California stucco construction incorporates a metal weep screed along the exterior foundation perimeter, designed to sit at least four inches above soil and two inches above paved surfaces. In master-planned communities across Murrieta, homeowners frequently install decorative planter beds, raised turf, and heavy bark mulch that bury the weep screed. This allows subterranean termites direct, concealed entry behind the exterior stucco directly into wood framing.
-- **Vulnerabilities Across Murrieta Neighborhoods:**
-  - *Copper Canyon & Alta Murrieta:* Late 1980s and 1990s two-story homes where decorative exterior wood trim, patio pergolas, and south-facing roof eaves are prime targets for aggressive drywood termite swarms.
-  - *Bear Creek & Greer Ranch:* Custom hillside estates with extensive perimeter wood fencing, tiered retaining walls, and elaborate landscape irrigation systems that maintain chronic subterranean moisture near building perimeters.
-  - *Historic Downtown Murrieta:* Older wood-frame cottages and ranch properties with raised post-and-beam foundations where damp crawlspaces allow subterranean colonies to feed directly on structural mudsills.
+| Murrieta Neighborhood | Dominant Housing & Foundation Profile | Primary Termite & Disclosure Vulnerability |
+| :--- | :--- | :--- |
+| **Alta Murrieta & Copper Canyon** | Late 1980s–1990s two-story stucco & tile-roof slab homes | Airborne drywood swarms nesting in hot tile-roof attics, south-facing eaves, and backyard patio covers; subterranean entry via bathroom tub-trap slab penetrations. |
+| **Bear Creek & Greer Ranch** | Custom hillside estates & golf-course residences | Extensive drip-irrigated landscaping, tiered retaining walls, and perimeter wood fencing creating chronic soil moisture and buried stucco weep screeds. |
+| **The Colony & Murrieta Hot Springs** | 1980s–2000s single-story slab & planned communities | Aging shower pans causing concealed sub-slab moisture pockets, HOA shared exterior wood trim exposure, and deferred fascia dry rot. |
+| **Historic Downtown Murrieta** | Pre-1975 wood-frame cottages & ranch properties | Raised post-and-beam crawlspaces with damp soil, direct porch wood-to-earth contact, and hollowed untreated Douglas fir mudsills. |
 
-### Pest Biology: Subterranean vs. Drywood Termites in Southwest Riverside County
+---
 
-Homebuyers in Murrieta contend with two distinct, destructive species:
+## California Disclosure Laws: Civil Code § 1102 & SPCB Section 1 vs. Section 2
 
-- **Western Subterranean Termites (*Reticulitermes hesperus*):** These ground-dwelling insects live in large colonies in the soil containing hundreds of thousands of workers. They require continuous moisture and construct airtight earthen mud shelter tubes to travel over concrete barriers. They feed voraciously on softer springwood cellulose, leaving structural studs, bottom plates, and joists completely hollowed while preserving the outer painted surface.
-- **Western Drywood Termites (*Incisitermes minor*):** Unlike subterranean termites, drywood termites require no ground contact or soil moisture. Winged reproductive pairs fly directly into attic gable vents, unsealed tile roof eaves, and patio covers during late-summer heatwaves. They live inside the structural lumber, carving large galleries across growth rings and pushing out tiny hexagonal fecal pellets (frass) through microscopic kick-out holes.
-- **Swarming Patterns in the Temecula Valley:** Subterranean termites swarm during early spring (February through April) on warm, sunny mornings following winter rains. Drywood termites swarm on sweltering late-summer and early autumn afternoons (August through October), particularly when Santa Ana winds are present. Finding discarded translucent wings along window ledges or heaps of sand-like frass on garage floors is conclusive evidence of an active colony.
+Under **California Civil Code § 1102 et seq.**, sellers of one-to-four-unit residential properties in Murrieta must disclose all known material defects—even in an **"As-Is"** sale:
 
-<div style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-left: 4px solid #16a34a; padding: 1.5rem; border-radius: 0 8px 8px 0; margin: 2rem 0; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);">
-  <h4 style="margin-top: 0; color: #166534; font-size: 1.1rem; font-weight: 700;">Tired of manually reading 200-page disclosures?</h4>
-  <p style="margin-bottom: 0; color: #15803d; font-size: 1rem;">Let <strong style="color: #166534;">DisclosurePro AI</strong> scan your documents for hidden termite damage, structural issues, and unpermitted work in 10 seconds. <a href="/download" style="color: #16a34a; font-weight: 700; text-decoration: underline;">Try it free today.</a></p>
-</div>
+- **Real Estate Transfer Disclosure Statement (TDS):** Mandated under Civil Code § 1102.6, Section II-C requires disclosure of known structural defects, foundation cracks, wood rot, settling, or pest damage.
+- **C.A.R. Seller Property Questionnaire (SPQ):** Section V explicitly asks about *any* past or present wood-destroying pest infestations, prior WDO reports, chemical treatments, tent fumigations, or structural timber repairs—and requires written explanations for every *"Yes"* answer.
+- **SPCB Branch 3 WDO Inspection Report (Cal. Bus. & Prof. Code § 8516):** Official California termite reports classify findings into three legal buckets detailed in our [Section 1 vs. Section 2 California termite report guide](/blog/section-1-vs-section-2-termite-report-california/):
+  - **Section 1 Items:** Active subterranean or drywood termite infestations, active fungal dry rot, or active beetle damage. VA, FHA, and many conventional lenders mandate written Section 1 clearance before funding escrow, and buyers routinely negotiate seller-paid clearance or equivalent closing credits.
+  - **Section 2 Items:** Conducive conditions likely to trigger future infestations—such as buried stucco weep screeds, leaking shower pans, earth-to-wood deck posts, or faulty roof flashing.
+  - **Further Inspection / Inaccessible Areas:** The highest-risk clause in Murrieta pest reports. When a Branch 3 report excludes *"attic framing over master suite,"* *"finished garage drywall,"* or *"tile-roof eaves,"* a "clear" Section 1 certification **does not prove those concealed beams are termite-free**.
 
-## California Real Estate Disclosure Laws: Civil Code § 1102 & SPCB Reports
+---
 
-Purchasing real estate in Murrieta requires an exact understanding of California’s strict disclosure statutes and pest inspection regulations.
+<aside class="mid-article-cta" aria-label="Scan your Murrieta TDS, SPQ, and WDO packet with DisclosurePro AI">
+  <h3>Reviewing a Murrieta TDS, SPQ, or Section 1 WDO Report Right Now?</h3>
+  <p>Upload your 150+ page California seller disclosures, general home inspection, and SPCB Branch 3 termite PDFs to <strong>DisclosurePro AI</strong>—spot hidden drywood contradictions, jump to exact PDF pages, and calculate your repair credit request in 10 seconds (1st property free).</p>
+  <div class="mid-article-cta-buttons">
+    <a href="https://play.google.com/store/apps/details?id=ai.disclosurepro.app" target="_blank" rel="noopener noreferrer" class="mid-cta-btn-play" data-gtag-event="play_store_click" data-gtag-label="blog_mid_cta_google_play">Get Free App on Google Play 🚀</a>
+    <a href="/download" class="mid-cta-btn-web" data-gtag-event="blog_cta_click" data-gtag-label="blog_mid_cta_ios_web">iPhone &amp; Web Upload &rarr;</a>
+  </div>
+</aside>
 
-### The Statutory Framework: Cal. Civ. Code § 1102 et seq.
+---
 
-Under California Civil Code § 1102 et seq., sellers of residential properties with one to four units must provide buyers with detailed statutory disclosure documents:
+## Cross-PDF Contradictions Buried in Murrieta Escrow Packets
 
-- **Real Estate Transfer Disclosure Statement (TDS):** Mandated by Civil Code § 1102.6, the TDS obligates sellers to disclose all known material defects, unpermitted room additions, settling, soil slippage, or structural damage.
-- **Seller Property Questionnaire (SPQ):** Published by the California Association of Realtors (CAR), the SPQ expands on the TDS. Section V specifically mandates disclosure of:
-  - *"Any pest, animal or insect infestations, or wood-destroying organism damage?"*
-  - *"Any past or present chemical treatments or repairs for termites or other pests?"*
-- **Structural Pest Control Board (SPCB) WDO Inspection Reports:** Regulated under California Business and Professions Code § 8500 et seq., inspections by licensed Branch 3 pest control companies must categorize findings into:
-  - **Section 1 Items:** Active infestations of wood-destroying organisms or active fungal wood rot requiring immediate chemical treatment or timber replacement. Standard California residential purchase contracts traditionally place financial responsibility for clearing Section 1 items on the seller, subject to negotiation.
-  - **Section 2 Items:** Conditions deemed conducive to future infestations (such as earth-to-wood contact, buried stucco weep screeds, or faulty shower pan caulking). While sellers are rarely required to repair Section 2 items by default, leaving them uncorrected almost inevitably results in an active Section 1 infestation within a few years.
+The **DisclosurePro Real Estate Research Team** consistently sees Murrieta buyers blindsided not by an obvious red flag on page one, but by subtle contradictions split across 200+ pages of C.A.R. disclosures, Riverside County NHD reports, HOA reserve studies, general inspections, and pest certifications:
 
-### Deceptive Language in Murrieta Disclosures
+- **SPQ Section V discloses:** *"Localized spot treatment completed on rear patio pergola in 2022; no active pests."*
+  **SPCB Branch 3 WDO Report (Page 9) & General Inspection (Page 44) reveal:** Attic access above the primary bedroom was *"obstructed by HVAC ducts and blown-in insulation,"* while the exterior inspector noted *"soft fascia wood and fresh caulk along south tile overhang"*—classic indicators that airborne drywood termites already migrated from the patio cover into the main roof trusses.
+- **TDS Section II-C checks "No" to moisture or structural damage.**
+  **General Home Inspection (Page 51) reveals:** Elevated moisture readings along the primary shower curb and *"stucco patch applied along lower garage stem wall"*—frequently masking concealed subterranean termite trails rising through slab plumbing cutouts.
 
-Sellers often draft minimal disclosures to avoid scaring away potential buyers:
+Instead of manually cross-referencing a 15-page SPQ against an 80-page home inspection and a Branch 3 WDO diagram while your 17-day C.A.R. inspection clock winds down, upload your entire closing packet to the [DisclosurePro AI app](/download) to surface cross-PDF contradictions and jump straight to exact PDF page numbers in seconds.
 
-- *"Perimeter barrier treatment applied around concrete foundation in 2021; ongoing service contract."* (Conceals that subterranean termites had already entered through a sub-slab plumbing penetration beneath the master bath).
-- *"Localized spot treatment completed on rear patio cover."* (Downplays the fact that drywood termites had spread into the main home's attic roof trusses).
-- *"Stucco patch applied along base of garage wall for cosmetic maintenance."* (Disguises past subterranean termite damage along the bottom wall plate).
+For national lender rules and how to evaluate past treatment records, review our [WDO and WDI termite inspection buyer guide](/blog/termite-inspection-wdo-wdi-report-buyer-guide/) and [buying a house with termite history disclosure guide](/blog/buying-house-with-termite-history-disclosure-guide/).
 
-## The Manual Review Problem: Concealed Red Flags in Murrieta Closing Dossiers
+---
 
-A standard residential purchase in Murrieta generates hundreds of pages of documentation: the CAR Residential Purchase Agreement (RPA), Riverside County Local Area Disclosures, Natural Hazard Disclosure (NHD) statements, HOA covenants and financial reserves, general home inspection reports, and pest inspection certifications.
+## Murrieta Termite Inspection, Fumigation & Structural Cost Breakdown
 
-In California, general home inspectors operate under professional standards that specifically exclude invasive structural analysis and pest diagnosis unless they hold a separate Branch 3 license. When an inspector's 75-page report notes that "attic space access in master bedroom was partially restricted by HVAC ductwork and blown-in fiberglass insulation; center roof framing viewed from scuttle opening," hurried buyers often assume the roof structure is intact. If the seller’s pest report also notes the same area as "inaccessible," massive drywood termite colonies can remain hidden until interior ceilings begin to crack.
+Standard California homeowners insurance excludes termite infestations and gradual wood decay. Use these realistic Southwest Riverside County contractor ranges when evaluating bids or preparing a **C.A.R. Request for Repair (Form RR)**:
 
-## Financial Impact: A Murrieta Neighborhood Case Study
+| Inspection, Treatment, or Repair Item | Typical Murrieta, CA Cost Range |
+| :--- | :--- |
+| **SPCB Branch 3 WDO Termite Inspection Report** | $95 – $200 |
+| **Localized Drywood Spot Treatment (Orange Oil / Bora-Care)** | $850 – $2,200 |
+| **Whole-Structure Vikane Gas Tent Fumigation (2,200–3,200 sq ft)** | $3,200 – $5,800 |
+| **Subterranean Perimeter Trenching & Sub-Slab Termiticide Injection** | $2,200 – $4,500 |
+| **Stucco Weep-Screed Grade Correction & Exterior Fascia Replacement** | $2,800 – $7,500 |
+| **Load-Bearing Wall Stud, Bottom Plate & Shower Framing Rebuild** | $9,500 – $22,000 |
+| **Attic Roof Truss Sistering, Gusseting & Structural Shoring** | $8,000 – $19,500 |
+| **Combined Dual-Species Structural & Bathroom Reconstruction** | **$25,000 – $60,000+** |
 
-To understand how subtle disclosure language can mask severe structural liabilities, review this scenario from **Alta Murrieta**.
+---
 
-### The 1992 Two-Story on Whitewood Road
+## Credit Negotiation Strategy: Alta Murrieta 1992 Two-Story Case Study
 
-Daniel and Kimberly purchased a four-bedroom, two-story home on Whitewood Road in Alta Murrieta for $675,000. In Section V of the CAR Seller Property Questionnaire, the seller checked "Yes" to past pest treatments, providing a brief handwritten note: *"Preventative perimeter spot treatment completed around patio pergola in 2022 by local company; no active bugs."* An attached pest report from the seller’s pest control operator showed zero active Section 1 findings, while listing the attic space above the master suite and the wall behind the master shower as "inaccessible due to personal items and finished drywall."
+Under a standard **C.A.R. Residential Purchase Agreement**, buyers typically hold a **17-day investigation contingency** (often compressed to 10–12 days in competitive Temecula Valley offers). Whenever a seller's Branch 3 report flags "inaccessible" framing or recommends cheap localized spot treatment for drywood termites, **order your own independent Branch 3 WDO inspection and negotiate a seller-paid whole-structure clearance plus a closing credit** for framing and stucco repairs rather than letting the seller hire the lowest-cost handyman.
 
-Eager to beat competing offers and reassured by the mention of "preventative treatment," Daniel and Kimberly signed their contingency removal waivers and finalized the purchase.
+### What Unverified "Preventative Treatment" Costs: Alta Murrieta Case Study
 
-Seven months later, Daniel noticed tiny piles of sand-like pellets accumulating on the master bedroom window sill and a strange hollow sound when tapping the baseboard behind the master shower. When an independent structural contractor cut inspection openings, the full scale of devastation was uncovered. Western Drywood Termites had infested 16 attic roof trusses and the exterior fascia overhang along the south roofline. Simultaneously, Western Subterranean Termites had traveled up through a gap around the master shower drain trap, completely consuming the bottom plate, eight vertical wall studs, and the structural header supporting the second-story floor joists.
+Consider a realistic **Alta Murrieta** scenario: buyers purchased a **$675,000** 1992 four-bedroom two-story home on Whitewood Road where SPQ Section V noted *"Preventative perimeter spot treatment completed around patio pergola in 2022; no active bugs."* The seller's pest report showed zero Section 1 items while listing the primary-suite attic and master-shower wall cavity as *"inaccessible."* Reassured, the buyers waived further inspection. Seven months later, frass mounds on the primary window sill and hollow baseboards exposed **Western Drywood Termites in 16 attic roof trusses** plus **Western Subterranean Termites** entering through the master shower drain trap:
 
-### Itemized Out-of-Pocket Remediation Costs
+| Out-of-Pocket Remediation Line Item | Verified Cost |
+| :--- | :--- |
+| Whole-structure Vikane gas tent fumigation | $4,600 |
+| Sub-slab pressurized termiticide injection & perimeter trenching | $3,400 |
+| Demolition of master shower, tile enclosure & damaged framing | $5,200 |
+| Temporary hydraulic shoring & second-story floor jacking | $7,800 |
+| Replacement of 8 load-bearing wall studs & header beams | $9,400 |
+| Sistering & structural gusset reinforcement of 16 attic roof trusses | $8,600 |
+| Replacement of damaged exterior fascia boards & roof eaves | $4,500 |
+| Reconstruction of master bathroom framing, waterproofing & tile | $7,200 |
+| City of Murrieta building permits & structural engineering review | $2,800 |
+| **Total Financial Impact** | **$53,500** |
 
-Because Daniel and Kimberly had accepted the vague disclosure and waived further professional pest inspections, they were forced to pay for the complete restoration out of pocket:
+Had the buyers demanded an invasive opening or independent Branch 3 inspection during escrow, they could have required seller-paid fumigation and soil treatment before closing and negotiated a documented repair credit for framing rebuilds. Uploading your inspection PDFs and contractor bids to [DisclosurePro AI](/download) compiles an exact, page-cited breakdown for your C.A.R. Form RR—pair it with proven language from our [repair credit addendum negotiation guide](/blog/how-to-write-repair-credit-addendum-after-inspection/).
 
-- **Whole-Structure Vikane Gas Tent Fumigation:** $4,600
-- **Pressurized Concrete Slab Sub-Surface Chemical Injection & Perimeter Trenching:** $3,400
-- **Demolition of Master Shower, Custom Tile Enclosure, & Damaged Framing:** $5,200
-- **Temporary Structural Hydraulic Shoring & Second-Story Floor Jacking:** $7,800
-- **Replacement of 8 Compromised Load-Bearing Wall Studs & Header Beams:** $9,400
-- **Sistering & Structural Gusset Reinforcement of 16 Attic Roof Trusses:** $8,600
-- **Replacement of Devoured Exterior Fascia Boards and Roof Eaves:** $4,500
-- **Reconstruction of Master Bathroom Framing, Water Barrier, & Tile Shower:** $7,200
-- **City of Murrieta Building Permits & Certified Structural Engineering Review:** $2,800
-- **Total Financial Impact:** **$53,500**
+---
 
-A $53,500 structural catastrophe resulted from a single vague disclosure comment that failed to reveal an ongoing infestation.
+## Frequently Asked Questions About Termites in Murrieta, CA
 
-## Frequently Asked Questions about Termites in Murrieta, CA
+### How much does a termite (WDO) inspection cost in Murrieta, CA?
+A licensed **SPCB Branch 3 Wood-Destroying Organism (WDO)** inspection in Murrieta typically costs **$95 to $200** for a standard single-family home. While cash sales do not require a pest report under California law, VA loans strictly mandate a clean Section 1 clearance, and FHA or conventional lenders frequently enforce Section 1 clearance whenever active termites or dry rot appear in the contract or appraisal.
 
-### 1. Is a termite clearance mandatory to close escrow in Murrieta, CA?
-California state law does not mandate a pest inspection for cash sales. However, mortgage lenders (including conventional, FHA, and VA loans) almost universally require a clean Section 1 SPCB clearance certificate prior to funding loan documents. In Murrieta, where both subterranean and drywood termites are widespread, negotiating a seller-paid pest inspection contingency is crucial.
+### Can subterranean termites enter a Murrieta home through a concrete slab foundation?
+Yes. Subterranean termites cannot eat concrete, but Southwest Riverside County's expansive adobe clay soils cause seasonal shrinkage and swelling that crack concrete slabs. Termites need a gap of only **1/32nd of an inch**—or unsealed openings around bathtub traps, shower drains, and buried stucco weep screeds—to reach interior wood framing without leaving visible exterior mud tubes.
 
-### 2. Can subterranean termites enter a home through a concrete slab foundation?
-Yes. Subterranean termites cannot eat concrete, but they can enter through cracks as narrow as 1/32nd of an inch (0.8 mm). In Murrieta, expansive clay soils frequently crack concrete slabs, and gaps around plumbing penetrations (such as shower drains and toilet flanges) provide direct access into wall cavities.
+### What is the difference between Section 1 and Section 2 on a California termite report?
+**Section 1 items** represent active infestations of subterranean or drywood termites, wood-boring beetles, or active fungal dry rot requiring immediate eradication or timber replacement. **Section 2 items** identify conducive conditions likely to cause future damage, such as buried stucco weep screeds, earth-to-wood deck posts, or leaking plumbing. Sellers customarily pay for Section 1 clearance when negotiated in the RPA, while Section 2 corrections are often addressed through closing credits.
 
-### 3. What is the difference between Section 1 and Section 2 on a California pest report?
-Section 1 items represent active infestations of wood-destroying organisms or active wood decay fungi requiring immediate treatment or structural repair. Section 2 items represent conditions conducive to infestation (such as buried stucco weep screeds, earth-to-wood contact, or plumbing leaks). Under standard California contracts, sellers customarily pay for Section 1 repairs.
-
-### 4. What are the key warning signs of termites during a Murrieta home showing?
-Look for tiny piles of hexagonal frass (resembling coarse sand or pepper) on window ledges or garage floors, vertical mud shelter tubes running up exterior concrete stem walls, hollow-sounding baseboards, and small circular drill holes in exterior concrete walkways indicating past perimeter chemical treatments.
+### What must a Murrieta seller disclose about past termite treatments?
+Under **California Civil Code § 1102** and **C.A.R. SPQ Section V**, sellers must disclose all known past or present termite infestations, spot treatments, tent fumigations, prior WDO reports, and structural pest repairs—even in an "As-Is" sale. If a seller knowingly conceals active damage or omits an adverse pest report in their possession, review buyer legal options in our [seller disclosure fraud and nondisclosure remedies guide](/blog/seller-disclosure-fraud-nondisclosure-remedies/).
