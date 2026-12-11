@@ -4,8 +4,6 @@
   "newArticlesPerRun": 2,
   "refreshesPerRun": 2,
   "refreshQueue": [
-    "jackson-ms-termites",
-    "thousand-oaks-ca-termites",
     "springfield-ma-termites",
     "simi-valley-ca-termites",
     "bloomington-in-termites",
