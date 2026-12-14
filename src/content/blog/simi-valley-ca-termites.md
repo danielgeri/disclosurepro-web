@@ -1,123 +1,127 @@
 ---
-title: "The Ultimate Guide to Spotting Termite Damage in Simi Valley Real Estate Disclosures"
-description: "Buying a home in Simi Valley, CA? Learn how to uncover subterranean and drywood termite damage in Ventura County disclosures, navigate the California TDS and SPCB reports, and protect your investment."
+title: "Termites in Simi Valley, CA: Section 1 WDO, TDS/SPQ & Repair Credits"
+description: "Buying a home in Simi Valley, CA? Audit California TDS/SPQ disclosures, SPCB Section 1 WDO reports, Santa Ana drywood risks & C.A.R. Form RR repair credits."
 pubDate: "Sep 08 2026"
+updatedDate: "Dec 14 2026"
 heroImage: "../../assets/red_flags_hero.jpg"
 ---
 
-As an experienced California real estate attorney and active broker representing residential buyers across Ventura County and the greater Santa Susana corridor, I regularly advise clients purchasing homes in Simi Valley. Nestled in a picturesque valley between the Santa Susana Mountains and the Simi Hills, Simi Valley offers one of Southern California's most desirable suburban communities, renowned for its excellent safety ratings, top-ranked schools, and direct commuter access to Los Angeles. Prospective homebuyers can tour a diverse selection of residences—from classic 1960s single-story ranch homes in the Texas Tract and Santa Susana to equestrian estates in Bridle Path and master-planned golf course communities in Big Sky and Wood Ranch.
+Overlooking an outdated *"localized spot treatment"* note on a **C.A.R. Form SPQ** or skipping an independent **SPCB Branch 3 WDO inspection** routinely hits Simi Valley homebuyers with **$6,000 to $54,000+ in uninsured whole-house fumigation, subterranean soil trenching, and slab-perimeter structural framing repairs**.
 
-However, behind scenic mountain backdrops, manicured desert landscaping, and newly upgraded quartz kitchens lies a persistent and damaging structural threat: wood-destroying organisms. Simi Valley’s inland microclimate—characterized by blistering summer heat exceeding 100°F, powerful autumnal Santa Ana wind cycles, and mild winters—creates ideal conditions for both subterranean and drywood termite colonies to thrive. In Simi Valley, concrete slab foundations with concealed settling cracks, low-clearance stucco weep screeds, and expansive attics subject to hot dry swarming winds provide continuous pathways for insect infestation.
+Under **California Civil Code § 1102**, sellers must deliver the **Real Estate Transfer Disclosure Statement (TDS)** alongside the **Seller Property Questionnaire (C.A.R. Form SPQ)**—yet fast-moving Ventura County escrows routinely compress standard **17-day C.A.R. RPA inspection contingencies** down to **7–12 calendar days**. Cross-checking TDS/SPQ answers against your general home inspection and Branch 3 WDO diagram *before* signing Contingency Removal (**C.A.R. Form CR**) is essential across **the Texas Tract, Wood Ranch, Big Sky, Bridle Path, and Santa Susana**.
 
-Navigating California’s strict disclosure rules under Civil Code § 1102 and deciphering Structural Pest Control Board (SPCB) inspection reports is vital for every Simi Valley buyer. Overlooking ambiguous seller disclosures, dismissing Section 1 pest infestations as routine maintenance, or relying on visual-only home inspections can expose a buyer to tens of thousands of dollars in emergency structural rebuilding bills. This comprehensive guide provides the legal, architectural, and biological knowledge necessary to safeguard your Simi Valley home purchase.
+---
 
-## The Hidden Threat: Termite Infestations Across Simi Valley
+## Why Simi Valley's 100°F+ Heat, Slab Cracks & Santa Ana Winds Drive Termites
 
-Simi Valley’s geography and inland climate subject residential framing to constant pest pressures that differ significantly from coastal Ventura County communities.
+Simi Valley's inland microclimate subjects residential timber framing to simultaneous pressure from two biologically distinct wood-destroying species—**Western subterranean termites (*Reticulitermes hesperus*)** and **Western drywood termites (*Incisitermes minor*)**—requiring different eradication methods and disclosure checks:
 
-### Why Interior Valley Heat and Santa Ana Winds Exacerbate Termite Vulnerability
+- **100°F+ Inland Heat & Concrete Slab Hairline Fissures:** Most post-1960 Simi Valley residences rest on concrete slab-on-grade foundations. Cyclical thermal expansion, clay soil movement, and regional seismic micro-tremors open hairline slab cracks and unsealed plumbing expansion joints. Subterranean colonies forage beneath damp sub-slab soil to escape desert-valley heat, ascending straight into interior mudsills and wall studs.
+- **Autumn Santa Ana Wind Drywood Swarms:** Late-summer and autumn Santa Ana winds funnel hot, dry gusts through the Santa Susana passes right during peak **Western drywood termite** swarming flights. Winged swarmers blow directly into attic gable vents, exposed rafter tails, patio covers, and fascia boards across foothill subdivisions, leaving six-sided sand-like fecal pellets (*frass*) near window sills.
+- **Buried Stucco Weep Screeds & Decorative Planters:** On 1960s–1990s stucco ranch and two-story homes, decades of river-rock borders, flagstone patios, and raised mulch beds frequently bury the metal stucco weep screed below grade—bridging the concrete foundation barrier and creating a dark moisture highway into wall framing.
+- **Exterior Cellulose Reservoirs on Large & Equestrian Lots:** In **Bridle Path** and semi-rural foothill enclaves, wooden corral fencing, barn timbers, stacked firewood, and rail ties sustain sprawling subterranean colonies that expand into adjacent primary dwellings.
 
-Several localized architectural and environmental factors make Simi Valley properties especially vulnerable to termite activity:
+### Simi Valley, CA Neighborhood & Construction Termite Risk Profile
 
-- **Intense Valley Summer Heat and Concrete Slab Cracking:** Summer temperatures in Simi Valley frequently climb past 100°F. The majority of homes built since the 1960s rest on concrete slab-on-grade foundations. Decades of seismic micro-tremors from nearby fault zones and cyclical thermal expansion create hairline fissures across concrete slabs. Subterranean termites forage deep in damp subsoil beneath the slab to escape the surface heat, ascending through concrete cracks and plumbing penetrations to feed on internal wood plates and partition framing.
-- **Santa Ana Wind Swarms in Big Sky and Wood Ranch:** In late summer and autumn, severe Santa Ana wind events blow hot, dry desert air from the Great Basin through Simi Valley's mountain passes. These dry, gusty conditions coincide with the annual swarming flights of Western Drywood Termites. Wind currents carry swarms of winged reproductive termites directly into roof gables, soffits, fascia boards, and exposed rafter tails throughout foothill subdivisions.
-- **Siding-to-Earth Contact and Buried Stucco Screeds in the Texas Tract:** Built during the 1960s boom, homes in the historic Texas Tract feature concrete slabs with low clearance. Over sixty years, homeowners have added decorative river rock, flagstone patios, raised planter beds, and organic mulch against exterior stucco walls. Burying the metal weep screed bridges the foundation barrier, giving subterranean termites a hidden moisture conduit directly into sill plates and exterior wall studs.
-- **Equestrian and Wooded Outbuildings in Bridle Path:** In rural and equestrian enclaves like Bridle Path, properties frequently feature wooden fencing, outbuildings, barns, and stored hay or wood chips in close proximity to the main dwelling. These exterior cellulose sources support massive subterranean colonies that expand outward, eventually establishing foraging tunnels toward the primary residential structure.
+| Simi Valley Neighborhood | Typical Housing & Foundation Type | Primary Termite & Disclosure Red Flags |
+| :--- | :--- | :--- |
+| **Texas Tract & Santa Susana** | 1960s single-story slab-on-grade ranches with stucco exteriors | Low-clearance slabs with buried stucco weep screeds behind rock/patio additions, unsealed kitchen/bath plumbing slab penetrations, and aged localized spot treatments. |
+| **Wood Ranch & Big Sky** | 1980s–2000s two-story stucco estates & master-planned HOA tracts | Autumn Santa Ana windblown drywood colonies inside vaulted eaves and attic roof trusses, stucco-to-patio moisture wicking, and ignored Section 2 conducive conditions. |
+| **Bridle Path & Foothill Estates** | Custom ranches, horse properties & multi-structure rural lots | Large subterranean colonies migrating from wooden barns, corrals, and fencing into main house mudsills, plus detached-structure exclusions on Branch 3 WDO reports. |
+| **East Simi Valley & Tapo Canyon** | 1970s–1990s tract slabs, townhomes & renovated split-levels | Drywood frass in garage headers and exposed patio beams, hillside drainage pooling against retaining stem walls, and fresh exterior paint masking soft fascia dry rot. |
 
-### Pest Biology: Western Subterranean vs. Western Drywood Termites
+---
 
-Simi Valley homeowners must defend their properties against two biologically distinct wood-destroying insect species:
+<aside class="mid-article-cta" aria-label="Scan your California TDS, SPQ, and Simi Valley Branch 3 WDO PDF with DisclosurePro AI">
+  <h3>Reviewing a California TDS, SPQ, or Simi Valley Section 1 WDO PDF Right Now?</h3>
+  <p>Upload your 180+ page California Transfer Disclosure Statement, C.A.R. SPQ, SPCB Branch 3 termite report, and home inspection PDFs to <strong>DisclosurePro AI</strong>—spot Section 1/Section 2 traps, verify exact PDF page numbers, and build your C.A.R. Form RR credit request in 10 seconds (1st property free).</p>
+  <div class="mid-article-cta-buttons">
+    <a href="https://play.google.com/store/apps/details?id=ai.disclosurepro.app" target="_blank" rel="noopener noreferrer" class="mid-cta-btn-play" data-gtag-event="play_store_click" data-gtag-label="blog_mid_cta_google_play">Get Free App on Google Play 🚀</a>
+    <a href="/download" class="mid-cta-btn-web" data-gtag-event="blog_cta_click" data-gtag-label="blog_mid_cta_ios_web">iPhone &amp; Web Upload &rarr;</a>
+  </div>
+</aside>
 
-- **Western Subterranean Termites (*Reticulitermes hesperus*):** These insects live underground in subterranean colonies that can number hundreds of thousands of individuals. Because they require constant soil moisture to prevent desiccation, they construct earthen mud shelter tubes across foundation footings, concrete stem walls, and plumbing lines to reach structural lumber. They consume softer springwood rings from the inside out, packing damaged galleries with moist soil and fecal pellets while leaving an exterior shell of wood or paint intact.
-- **Western Drywood Termites (*Incisitermes minor*):** Drywood termites require no contact with soil or external groundwater. They establish colonies directly inside sound, dry structural wood, rafters, window frames, and decorative exposed beams. They carve smooth, clean chambers across both springwood and summerwood rings and eject distinctive six-sided, sand-like fecal pellets (frass) through microscopic kickout holes.
+---
 
-<div style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-left: 4px solid #16a34a; padding: 1.5rem; border-radius: 0 8px 8px 0; margin: 2rem 0; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);">
-  <h4 style="margin-top: 0; color: #166534; font-size: 1.1rem; font-weight: 700;">Tired of manually reading 200-page disclosures?</h4>
-  <p style="margin-bottom: 0; color: #15803d; font-size: 1rem;">Let <strong style="color: #166534;">DisclosurePro AI</strong> scan your documents for hidden termite damage, structural issues, and unpermitted work in 10 seconds. <a href="/download" style="color: #16a34a; font-weight: 700; text-decoration: underline;">Try it free today.</a></p>
-</div>
+## California Disclosure Laws (Civil Code § 1102) & SPCB Section 1 vs. Section 2 Rules
 
-## California Real Estate Disclosure Laws: Civil Code § 1102
+California imposes comprehensive statutory seller disclosure duties—provided buyers know how to cross-examine standardized forms against official pest diagrams. For full statewide rules, see our [California TDS and SPQ disclosure guide](/blog/california-tds-spq-disclosure-guide/).
 
-In California, statutory disclosure rules provide comprehensive protections for residential homebuyers, provided the buyer knows how to read between the lines of standardized forms.
+### Statutory Forms & Visual Inspection Duties
+- **Real Estate Transfer Disclosure Statement (TDS — Cal. Civ. Code § 1102.6):** Requires sellers to disclose known defects in structural components, foundations, slabs, drainage, roofs, and wood-destroying organisms, with written explanations for every affirmative item.
+- **Seller Property Questionnaire (C.A.R. Form SPQ):** Explicitly asks whether the seller is aware of any **past or present** termites, dry rot, wood-destroying pests, fumigations, spot treatments, warranties, or prior WDO reports—and requires attaching existing reports in the seller's possession.
+- **Agent Visual Inspection Disclosure (AVID — Cal. Civ. Code § 2079):** Both listing and buyer's agents must conduct a reasonably competent visual inspection of accessible areas and note red flags such as stained fascia boards, frass accumulations, or soil piled against stucco walls. Selling "as-is" never excuses withholding known termite history.
 
-### The Statutory Framework: TDS, SPQ, and SPCB Pest Reports
+### SPCB Branch 3 WDO Reports (Cal. Bus. & Prof. Code § 8516)
+General California home inspectors following CREIA/ASHI standards explicitly disclaim termite and wood-destroying organism inspections. Only a licensed **Structural Pest Control Board (SPCB) Branch 3** operator can issue a binding WDO report—see the full breakdown in our [Section 1 vs. Section 2 termite report California guide](/blog/section-1-vs-section-2-termite-report-california/):
+1. **Section 1 Items:** Active infestations of drywood or subterranean termites, wood-boring beetles, or active fungal dry rot requiring immediate fumigation, soil treatment, or structural wood replacement.
+2. **Section 2 Items:** Conducive conditions likely to lead to future infestation or rot (buried stucco weep screeds, leaking sprinkler heads hitting eaves, earth-to-wood patio posts) without visible live insects yet.
+3. **Further Inspection Items:** Concealed areas behind drywall, kitchen cabinets, attic insulation, or slab flooring where moisture stains or previous drill scars require invasive opening before the operator can clear the structure.
 
-In a standard Simi Valley residential purchase, the buyer receives a detailed disclosure packet:
+---
 
-- **Real Estate Transfer Disclosure Statement (TDS):** Mandated under California Civil Code § 1102.6, Section II requires the seller to explicitly disclose whether they are aware of any environmental hazards, soil settling, foundation cracks, or wood-destroying pests and organisms. The seller must provide detailed written explanations for any affirmative answers.
-- **Seller Property Questionnaire (C.A.R. Form SPQ):** Published by the California Association of REALTORS® (C.A.R.), Section V of the SPQ specifically asks:
-  - *"Are you aware of any past or present wood-destroying pests, termites, dry rot, or other organisms affecting the Property?"*
-  - *"Are you aware of any past or present treatments, inspections, warranties, or repairs relating to termites or pests?"*
-- **Structural Pest Control Board (SPCB) Inspection Reports:** Governed by California Business and Professions Code § 8516, official Wood Destroying Organisms (WDO) reports classify findings into two critical sections:
-  - **Section 1 Items:** Active infestations, infections, or immediate structural damage caused by wood-destroying organisms that must be addressed immediately.
-  - **Section 2 Items:** Conditions deemed conducive to future infestations (such as earth-to-wood contact, faulty grade levels, plumbing leaks, or unvented crawlspaces) where active infestation is not currently visible.
+## Cross-PDF Contradictions: What Sellers Minimize in Simi Valley Packets
 
-### Common Disclosure Evasions in Simi Valley Real Estate
+In competitive Ventura County escrows, buyers receive 200+ pages combining TDS, SPQ, Natural Hazard Disclosure (NHD) wildfire and fault maps, AVID forms, general home inspections, and prior pest clearances. The **DisclosurePro Real Estate Research Team** repeatedly catches three high-cost contradictions:
 
-In competitive Ventura County transactions, sellers and listing agents frequently use euphemistic language to minimize severe pest histories:
+- **C.A.R. SPQ notes *"Localized spot treatment in garage eave in 2022; Section 1 clearance issued"*.**
+  **General Home Inspection (Page 39) & New Branch 3 WDO reveal:** Freshly ejected drywood frass inside inaccessible western attic rafter tails and *"Further Inspection"* flags along the kitchen slab wall—proving localized orange-oil or borate sprays missed deeper framing galleries.
+- **TDS checks "No" to exterior wall, drainage, or foundation defects.**
+  **AVID & Branch 3 WDO Section 2 Diagram reveal:** Newly laid decorative river-rock borders and a raised backyard patio slab burying the metal stucco weep screed along 30+ linear feet of exterior wall, trapping irrigation water directly against the bottom mudsill.
+- **Listing remarks advertise *"Freshly painted stucco, eaves & updated kitchen drywall"*.**
+  **Home Inspection Photos (Page 26) reveal:** Heavy wood putty smeared over soft fascia ends and mismatched drywall texture beneath the kitchen sink—classic signs of cosmetic patching over active drywood or subterranean destruction.
 
-- *"Section 1 clearance completed by prior owner in 2022; localized localized chemical spray performed."* (Conceals that drywood termites were merely spot-treated in an accessible attic hatch, leaving widespread colonies in roof rafter tails untreated).
-- *"Perimeter landscaping refreshed with decorative rock borders for curb appeal."* (Masks the reality that high gravel was piled over termite mud tubes climbing exterior stucco stem walls).
-- *"Minor drywall patch and paint completed near sliding patio door."* (Disguises emergency cosmetic repairs made after subterranean termites chewed through interior wall framing and baseboards).
+Instead of manually cross-checking 200+ pages of TDS/SPQ narratives against buried Branch 3 WDO diagrams and CREIA inspector disclaimers before your contingency clock runs out, upload your full escrow packet to the [DisclosurePro AI app](/download) to flag cross-PDF contradictions and jump directly to exact page citations in seconds. Buyers comparing adjacent Ventura County markets should also review our [Thousand Oaks, CA termite disclosure guide](/blog/thousand-oaks-ca-termites/), [Ventura, CA termite disclosure guide](/blog/ventura-ca-termites/), and national [WDO and WDI termite inspection buyer guide](/blog/termite-inspection-wdo-wdi-report-buyer-guide/).
 
-## The Manual Review Problem: Overlooking Critical Red Flags in Simi Valley Closings
+---
 
-In Simi Valley real estate transactions, standard C.A.R. purchase contracts afford buyers a 10-to-17-calendar-day inspection contingency period. During this rapid review timeframe, buyers are inundated with hundreds of pages of complex paperwork:
+## Simi Valley Termite Inspection, Fumigation & Structural Cost Breakdown
 
-- The statutory Transfer Disclosure Statement (TDS) and Seller Property Questionnaire (SPQ).
-- The Natural Hazard Disclosure (NHD) statement showing high fire risk and seismic fault zones.
-- The certified SPCB Branch 3 Wood Destroying Organisms (WDO) report and termite inspection diagrams.
-- A 50-to-80-page general home inspection report.
-- Past building permits, solar lease documents, and municipal records.
+Standard California homeowners insurance strictly excludes termite damage and fungal dry rot. Use these realistic Ventura County contractor ranges when auditing a Branch 3 WDO bid or preparing your **C.A.R. Form RR**:
 
-### The Dangerous Blindspot in General Home Inspection Reports
+| Inspection, Treatment, or Structural Repair Item | Typical Simi Valley, CA Cost Range |
+| :--- | :--- |
+| **SPCB Branch 3 WDO Termite Inspection Report** | $125 – $275 |
+| **Localized Drywood Spot Treatment (Orange Oil / Borates — Limited Scope)** | $1,000 – $2,300 |
+| **Whole-Structure Vikane Tent Fumigation (1,800–3,200 Sq. Ft. Home)** | $2,800 – $5,400 |
+| **Subterranean Liquid Soil Trenching & Sub-Slab Injection (Termidor)** | $1,800 – $3,500 |
+| **Stucco Weep-Screed Cutback, Planter Removal & Grade Correction** | $3,000 – $7,200 |
+| **Rafter Tail Sistering, Fascia Board & Patio Cover Wood Replacement** | $4,800 – $13,500 |
+| **Slab-Perimeter Mudsill & Load-Bearing Stud Wall Reconstruction** | $14,000 – $30,000 |
+| **Combined Tenting, Subterranean Barrier, Stucco & Major Structural Rebuild** | **$24,000 – $56,000+** |
 
-Many Simi Valley buyers mistakenly assume that a clean general home inspection guarantees the home is free from wood-destroying organisms. However, licensed California home inspectors operate under strict standards of practice established by the California Real Estate Inspection Association (CREIA) and ASHI that expressly disclaim pest inspections:
+---
 
-> *"The inspection is a non-invasive, visual examination of accessible mechanical, electrical, and structural systems. The inspector does not inspect for wood-destroying organisms, termites, dry rot, or pests, nor does the inspector inspect areas concealed behind walls, subfloors, or drop ceilings."*
+## C.A.R. Form RR Negotiation Strategy: Texas Tract Case Study & Verified Math
 
-In Simi Valley slab-on-grade ranch homes, subterranean termites operate inside wall cavities behind drywall, while drywood termites tunnel inside structural rafters covered by insulation. A general home inspector will not drill inspection holes or dismantle wall materials. Without a thorough cross-examination of disclosure documents and WDO reports, severe framing degradation remains completely hidden.
+Consider a realistic Simi Valley escrow in the **Texas Tract** off Royal Avenue: buyers under contract at **$715,000** for a 1964 single-story four-bedroom stucco ranch. On Section V of the C.A.R. SPQ, the seller disclosed *"Localized wood-beetle spot treatment in garage eave in 2022"* and attached an older clearance certificate.
 
-## Financial Impact: A Simi Valley Neighborhood Case Study
+Rather than relying on a clean visual general inspection during their 10-day contingency window, the buyers ordered an independent **SPCB Branch 3 WDO inspection** paired with moisture-meter probing behind the kitchen sink wall flagged for *"freshly patched drywall"* on page 42 of the general inspection. Opening a small inspection cavity exposed **Western subterranean termites** entering through an unsealed concrete sewer-drain expansion joint—hollowing **24 linear feet of bottom mudsill and eight load-bearing wall studs**—alongside widespread **Western drywood colonies** across the western roof rafter tails.
 
-To understand how ambiguous disclosure phrasing translates into severe financial distress, consider this realistic scenario from the **Texas Tract neighborhood in Simi Valley**.
+### Itemized Written Ventura County Contractor & Branch 3 Bids
 
-### The 1964 Ranch Home on Royal Avenue
+- **Whole-structure Vikane (sulfuryl fluoride) tent fumigation (attic & eave drywood colonies):** $4,500
+- **Perimeter liquid termiticide soil trenching & sub-slab plumbing injection (Termidor):** $2,700
+- **Temporary structural hydraulic shoring & roof-truss jacking:** $7,800
+- **Replacement of 24 LF pressure-treated mudsills & 8 load-bearing wall studs:** $16,400
+- **Rafter-tail sistering, fascia rebuild & stucco weep-screed clearance cutback:** $8,900
+- **Plumbing slab-penetration re-sealing (hydraulic cement/vapor barrier) & kitchen drywall/cabinet reset:** $9,100
+- **Total Verified Remediation & Credit Valuation:** **$49,400**
 
-Jason and Kimberly purchased a 1964 single-story four-bedroom ranch home on Royal Avenue for $695,000. In Section V of the California SPQ, the seller answered "Yes" to past pest treatments, writing: *"Annual perimeter pest control maintained; localized spot treatment for wood beetles completed in garage eave in 2021."* The seller provided a Section 1 clearance report from three years prior showing no active infestation at that time.
+To satisfy mortgage underwriting while ensuring licensed structural carpentry after closing, the buyers submit **C.A.R. Form RR (Request for Repair)** in two parts: (1) seller pays **$7,200** for licensed Branch 3 whole-house fumigation and subterranean soil treatment to deliver clean Section 1 treatment clearance prior to closing, and (2) seller provides **$42,200** in closing cost credits and/or purchase price reduction—totaling the exact **$49,400** verified scope so the buyers' chosen general contractor completes the framing, weep-screed cutback, and kitchen reconstruction post-closing. Running your TDS, SPQ, WDO diagram, and contractor bids through [DisclosurePro AI](/download) outputs a clean, page-cited summary to anchor your Form RR—pair it with proven credit addendum wording in our [repair credit addendum negotiation guide](/blog/how-to-write-repair-credit-addendum-after-inspection/).
 
-Facing a competitive multi-offer situation, Jason and Kimberly relied on the clean general home inspection report—which noted the home had freshly painted exterior stucco and clean drywall—and opted not to order an independent pest inspection during their 10-day inspection contingency.
+---
 
-Ten months after closing, while remodeling the kitchen and laundry room, the contractor noticed that the bottom plates beneath the kitchen sink were completely soft. When the drywall and kitchen cabinets were removed, the extent of the damage was catastrophic. Western Subterranean Termites had penetrated an unsealed concrete expansion joint around the sewer drain line. Over several years, the insects had consumed 24 linear feet of bottom mudsills, eight structural wall studs, and the lower perimeter rim framing supporting the roof trusses. In addition, an inspection of the attic revealed widespread Western Drywood Termite colonies across the western roof rafter tails. The seller’s "localized spot treatment" had addressed an isolated garage rafter while leaving massive subterranean and drywood colonies completely intact.
+## Frequently Asked Questions About Termites in Simi Valley, CA
 
-### Itemized Out-of-Pocket Repair Costs
+### How much does a termite inspection (WDO) cost in Simi Valley, CA?
+An independent **SPCB Branch 3 Wood-Destroying Organism (WDO)** inspection in Simi Valley typically costs **$125 to $275**, depending on square footage, attic clearance, and detached structures (such as barns, patio covers, or ADUs). Avoid relying solely on free pest inspections designed to upsell localized spot sprays without full structural carpentry estimates.
 
-Because the purchase agreement was executed "as is" and the seller had moved out of state, Jason and Kimberly had to pay for immediate structural reconstruction out of pocket:
+### Who pays for Section 1 termite work in Simi Valley, California?
+Who pays for **Section 1** active infestation and fungal rot clearance is **completely negotiable** under the California Residential Purchase Agreement (C.A.R. Form RPA)—no state law forces the seller to pay automatically. However, VA, FHA, and many conventional lenders require clean Section 1 clearance before loan funding, and buyers routinely negotiate seller-funded clearance or equivalent closing credits via **C.A.R. Form RR** prior to removing contingencies.
 
-- **Whole-House Sulfuryl Fluoride Tent Fumigation (Drywood Termites):** $4,400
-- **Perimeter Soil Trenching, Slab Drilling, and Liquid Termiticide Barrier:** $2,800
-- **Temporary Structural Hydraulic Shoring and Roof Truss Jacking:** $8,200
-- **Replacement of 24 Linear Feet of Pressure-Treated Mudsills and Eight Studs:** $16,800
-- **Framing Repair and Sistering of Damaged Roof Rafter Tails and Fascia Boards:** $8,900
-- **Plumbing Penetration Re-sealing with Hydraulic Cement and Vapor Barrier:** $3,600
-- **Drywall Installation, Texture Matching, and Kitchen Rebuilding:** $5,900
-- **Total Financial Impact:** **$50,600**
+### Does whole-house tenting kill subterranean termites in Simi Valley?
+No. **Whole-structure Vikane tent fumigation** penetrates dry framing lumber to eradicate **Western drywood termites** carried into attics and eaves by Santa Ana winds, but it leaves zero soil residual and will **not** eliminate underground **Western subterranean termite** colonies beneath a Simi Valley slab. Properties showing evidence of both species require **both** structural fumigation (for drywood) **and** a perimeter liquid soil trenching or bait barrier (for subterranean).
 
-What began as an exciting purchase of a classic Simi Valley rancher turned into an unexpected $50,600 structural rebuilding ordeal.
-
-## Frequently Asked Questions about Termites in Simi Valley
-
-### 1. Is a termite inspection mandatory when buying a home in Simi Valley, California?
-California state law does not legally mandate a termite inspection for residential property sales. However, standard C.A.R. purchase contracts contain optional pest inspection contingencies, and VA, FHA, and certain conventional lenders require a clean Section 1 pest clearance report before funding mortgage loans. In Ventura County, ordering an independent WDO inspection is an essential risk mitigation measure.
-
-### 2. What is the difference between Section 1 and Section 2 items on a California pest report?
-Under California Business and Professions Code § 8516, Section 1 items denote active infestations of wood-destroying organisms or active fungal rot causing immediate structural damage that must be repaired. Section 2 items represent conditions conducive to future infestations (such as earth-to-wood contacts, faulty drainage, plumbing leaks, or unvented subfloors) where active infestation is not yet present.
-
-### 3. How do Santa Ana winds affect drywood termite infestations in Simi Valley?
-Santa Ana winds blow hot, dry desert air through Simi Valley during late summer and autumn. These weather events coincide with the annual swarming flights of Western Drywood Termites. The powerful winds carry swarms of winged reproductive termites directly into roof vents, exposed rafter tails, and eaves across residential neighborhoods.
-
-### 4. What red flags should Simi Valley buyers look for in disclosure documents?
-Simi Valley buyers should closely examine:
-- Mentions of "localized spot treatments" or "foam injections" without a whole-house tent fumigation or active warranty.
-- Disclosures noting past slab crack repairs, floor leveling, or plumbing leaks without accompanying pest clearances.
-- Explanations citing "routine cosmetic trim repairs" along exterior eaves, fascia boards, or patio covers.
+### What must Simi Valley sellers disclose on the TDS and SPQ about past termites?
+Under **California Civil Code § 1102** and **C.A.R. Form SPQ**, sellers must disclose all known past or present termite infestations, dry rot, wood repairs, fumigations, spot treatments, and prior Branch 3 WDO reports—even if the home is sold "as-is" or was treated years earlier. Review your remedies if a seller conceals known damage in our [seller disclosure fraud and nondisclosure remedies guide](/blog/seller-disclosure-fraud-nondisclosure-remedies/).
