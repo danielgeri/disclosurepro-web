@@ -1,111 +1,123 @@
 ---
-title: "The Ultimate Guide to Spotting Termite Damage in Billings MT Real Estate Disclosures"
-description: "Buying property in Billings, MT? Discover how Yellowstone River hydrology and heated basements foster subterranean termites, navigate Montana seller disclosure laws, and prevent costly structural repairs."
+title: "Termites in Billings, MT: Montana Disclosures, Heated Basements & WDI Credits"
+description: "Buying a home in Billings, MT? Audit Montana adverse material fact disclosures, heated basement termite risks, and NPMA-33 WDI reports for $5k–$50k credits."
 pubDate: "Sep 14 2026"
+updatedDate: "Dec 16 2026"
 heroImage: "../../assets/red_flags_hero.jpg"
 ---
 
-Local real estate attorneys and buyer's brokers regularly witness countless individuals and families navigate the unique real estate landscape of Billings. Known as the "Magic City" due to its rapid historical expansion as a railroad hub, Billings stands as Montana’s largest commercial and medical center. Flanked by the dramatic sandstone cliffs of the Rimrocks and the meandering course of the Yellowstone River, Billings offers a striking architectural contrast—from historic 1910 Craftsman bungalows and Queen Anne cottages in Downtown, North Park, and the South Side, to sprawling mid-century ranches in the central avenues, and modern custom homes overlooking the valley in Rehberg Ranch and the West End.
+Assuming Montana's sub-zero winters eliminate wood-destroying insects can cost a **Billings, Montana** homebuyer **$6,500 to $50,000+ in uninsured structural timber, joist, and beam replacements**. Although **Montana Code Annotated (MCA) § 37-51-313** requires sellers and licensed brokers to disclose known **adverse material facts**—typically documented on the **Montana Association of REALTORS® (MAR) Owner's Property Disclosure Statement**—sellers have no statutory duty to open finished basement walls or hire a pest inspector before listing.
 
-A common misconception among prospective homebuyers is that Montana’s harsh, sub-zero winter temperatures protect homes from wood-destroying insect infestations. In reality, Billings harbors active, resilient populations of Arid-land Subterranean Termites (*Reticulitermes tibialis*) and Western Subterranean Termites (*Reticulitermes hesperus*). By nesting beneath the deep regional frost line and exploiting the warm microclimates created by heated residential basements, foundation stem walls, and radiant heating pipes, subterranean termites thrive in Yellowstone County, tunneling unseen through structural sill plates, floor joists, and subflooring year-round.
+Across **Historic Downtown**, **North Park**, the **South Side**, **Pioneer Park**, and the **West End**, Yellowstone River alluvial moisture and heated residential basements create year-round microclimates where **Arid-land Subterranean Termites (*Reticulitermes tibialis*)** and **Western Subterranean Termites (*Reticulitermes hesperus*)** silently hollow out sill plates and carrying beams. Before your **10-to-14-day Montana Buy-Sell Agreement inspection contingency** expires, cross-checking every disclosure note against an independent **NPMA-33 Wood-Destroying Insect (WDI) report** gives you hard leverage to negotiate a closing credit or price reduction.
 
-Navigating a real estate acquisition in Montana requires strict vigilance. While Montana has modernized its disclosure requirements through statutory definitions of "adverse material facts" under Montana Code Annotated (MCA) § 37-51-313, sellers often use vague, non-committal language on the Montana Owner's Property Disclosure Statement. Misunderstanding these subtle disclosures can leave buyers burdened with massive structural timber replacement bills exceeding $48,000. This comprehensive guide details localized termite mechanics in Billings, Montana real estate disclosure statutes, and essential investigative steps to take before removing your inspection contingency.
+---
 
-## The Hidden Threat: Subterranean Termites in Billings, MT
+## Do Termites Really Exist in Billings, MT Despite Sub-Zero Winters?
 
-The intersection of Yellowstone River Valley hydrology, regional semi-arid geology, and residential construction methods makes Billings properties surprisingly vulnerable to severe structural termite damage.
+Yes. One of the costliest myths in Yellowstone County real estate is that freezing northern plains winters prevent structural termite infestations. In reality, Billings harbors established colonies of two resilient subterranean species that bypass the cold completely:
 
-### How River Lowlands, Heated Basements, and Valley Soils Enable Infestations
+- **Heated Basements Defeat the 36–48 Inch Frost Line:** While winter temperatures in Billings drive outdoor soil frost 3 to 4 feet deep, heated full basements, boiler rooms, and sub-slab radiant ducts maintain warm soil rings around foundation footings all winter—allowing colonies to feed on mudsills and floor joists **365 days a year**.
+- **Yellowstone River Alluvial Moisture & Lawn Irrigation:** Lowland neighborhoods near the Yellowstone River feature shallow alluvial groundwater and silty soils, while West End and Heights subdivisions rely on heavy summer lawn irrigation directly against stem walls—supplying all the subsurface moisture colonies need.
+- **Arid-land (*Reticulitermes tibialis*) vs. Western (*Reticulitermes hesperus*) Subterranean Termites:** Arid-land termites are uniquely adapted to eastern Montana's alkaline, compact soils and can forage long distances through hairline basement slab cracks and plumbing cold joints. Western subterranean termites concentrate along irrigated yards and damp river-valley crawlspaces, chewing out softer springwood while leaving exterior wood paint deceptively intact.
+- **Spring Outdoor Swarms & Mid-Winter Basement "False Swarms":** Outdoor winged swarmers typically emerge between late April and July after spring rains, but heated Billings basements frequently trigger indoor false swarms in January or February—leaving piles of translucent wings near floor drains, sump pits, or egress window wells.
 
-Several localized environmental conditions create ideal habitats for subterranean termites in Billings:
+### Billings Neighborhood Termite & Structural Risk Profile
 
-- **The Yellowstone River Alluvial Basin and Soil Moisture:** Billings sits along the expansive Yellowstone River corridor. While the surrounding high plains are semi-arid, residential neighborhoods situated in the river valley lowlands (such as the South Side, South Hills, and sections of the West End) feature shallow alluvial groundwater tables, fine silty soils, and extensive residential landscape irrigation. Subterranean termites require continuous humidity to survive and forage extensively through this moist subterranean environment.
-- **Deep Frost Lines and Heated Foundation Microclimates:** In Yellowstone County, winter temperatures routinely drop below zero, driving the frost line 36 to 48 inches deep. To survive, subterranean termites tunnel downward below the frost level. However, modern residential construction provides a permanent warmth shortcut: heated full basements, boiler rooms, and sub-slab heating ducts. These continuous heat sources keep perimeter foundation soils warm throughout January and February, allowing termite colonies to remain actively feeding on structural wood 365 days a year.
-- **Vulnerabilities Across Billings Neighborhoods:**
-  - *Historic Downtown, North Park & South Side:* Homes constructed between 1890 and 1940 commonly feature unreinforced stone or poured concrete foundations, timber-post basements, and direct wood-to-soil contact around exterior basement access bulkheads and coal chutes. Decades of coal ash, damp dirt floors, and settlement cracks offer open paths for termites into load-bearing sills.
-  - *Central Avenue & Pioneer Park Ranches:* 1950s and 1960s brick ranches with partially finished daylight basements where finished wood furring strips and gypsum board hide perimeter concrete cracks from visual inspection.
-  - *The West End & Alkali Creek:* Modern homes constructed with slab-on-grade or walkout basements where shifting clay soils cause hairline fissures around plumbing penetrations, offering termites hidden entry points into interior partition walls.
+| Billings Neighborhood | Dominant Housing Stock | Primary Termite & Disclosure Vulnerability |
+| :--- | :--- | :--- |
+| **Historic Downtown, North Park & South Side** | 1890–1940 Craftsman bungalows, Queen Anne cottages & timber-post homes | Unreinforced stone or aging poured-concrete foundations, coal chutes, damp basement dirt sections, and direct wood-to-soil contact around exterior bulkheads. |
+| **Central Avenue & Pioneer Park** | 1950s–1960s brick ranches & daylight-basement homes | Finished wood basement paneling and fiberglass insulation batts concealing concrete settlement cracks, perimeter mudsills, and rim joists from visual inspection. |
+| **West End & Rimrock Corridor** | 1980s–2020s slab-on-grade & walkout-basement subdivisions | Shifting expansive clay soils creating hairline fissures at plumbing penetrations, unsealed garage expansion joints, and dense sprinkler overspray on stem walls. |
+| **South Hills, Heights & Alkali Creek** | Mid-century split-levels & hillside walkouts | Shallow groundwater pockets in lowland lots, grade sloping toward rear foundation walls, and buried wood porch posts or deck ledgers. |
 
-### Pest Biology: Arid-land and Western Subterranean Termites
+---
 
-Homebuyers in Yellowstone County must be aware of the biological characteristics of local termite species:
+<aside class="mid-article-cta" aria-label="Scan your Billings Montana disclosure packet with DisclosurePro AI">
+  <h3>Reviewing a Montana Owner's Property Disclosure or WDI Inspection PDF Right Now?</h3>
+  <p>Upload your 100+ page Montana disclosures, general home inspection, NPMA-33 WDI report, and prior pest invoices to <strong>DisclosurePro AI</strong>—flag buried basement exclusions, cross-PDF contradictions, and exact PDF page numbers to calculate your repair credit in 10 seconds (1st property free).</p>
+  <div class="mid-article-cta-buttons">
+    <a href="https://play.google.com/store/apps/details?id=ai.disclosurepro.app" target="_blank" rel="noopener noreferrer" class="mid-cta-btn-play" data-gtag-event="play_store_click" data-gtag-label="blog_mid_cta_google_play">Get Free App on Google Play 🚀</a>
+    <a href="/download" class="mid-cta-btn-web" data-gtag-event="blog_cta_click" data-gtag-label="blog_mid_cta_ios_web">iPhone &amp; Web Upload &rarr;</a>
+  </div>
+</aside>
 
-- **Arid-land Subterranean Termite (*Reticulitermes tibialis*):** This species is uniquely adapted to the high plains and alkaline soils of eastern Montana. They require less ambient moisture than coastal varieties and can forage over long distances through compact soils. They construct durable mud shelter tubes across foundation footings to bridge concrete barriers, consuming softer structural timber layers while leaving exterior surfaces deceptively sound.
-- **Western Subterranean Termite (*Reticulitermes hesperus*):** Found in river valleys and irrigated suburban areas throughout Billings. These termites live in large underground colonies and are capable of rapid structural destruction, especially when infesting moist structural timbers near leaky plumbing or poorly graded perimeter landscaping.
-- **Swarming Timing in Billings:** Unlike warm southern states where termites swarm as early as February, swarming in Billings typically occurs between late April and July on warm, humid afternoons following spring rains. In heated basements, however, false swarms can erupt indoors in mid-winter. Piles of shed translucent wings around basement window wells or sump basins are an unmistakable indicator of an established colony.
+---
 
-<div style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-left: 4px solid #16a34a; padding: 1.5rem; border-radius: 0 8px 8px 0; margin: 2rem 0; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);">
-  <h4 style="margin-top: 0; color: #166534; font-size: 1.1rem; font-weight: 700;">Tired of manually reading 200-page disclosures?</h4>
-  <p style="margin-bottom: 0; color: #15803d; font-size: 1rem;">Let <strong style="color: #166534;">DisclosurePro AI</strong> scan your documents for hidden termite damage, structural issues, and unpermitted work in 10 seconds. <a href="/download" style="color: #16a34a; font-weight: 700; text-decoration: underline;">Try it free today.</a></p>
-</div>
+## Montana Disclosure Laws: MCA § 37-51-313 & Adverse Material Facts
 
-## Montana Real Estate Disclosure Laws: MCA § 37-51-313 & Adverse Material Facts
+Montana's residential disclosure framework centers on statutory **adverse material fact** duties rather than a single state-mandated checklist form:
 
-Understanding real estate legalities in Montana requires navigating both statutory requirements and professional licensee disclosure obligations.
+- **Statutory Definition (MCA § 37-51-102(1)(a)):** Montana defines an *adverse material fact* as a fact that should be recognized by a broker as significantly affecting a person's decision to enter a transaction, or as materially affecting the structural integrity, safety, or value of the property. Active termite infestations, mud tubes, and structural timber decay fall squarely under this definition.
+- **Affirmative Disclosure Duty (MCA § 37-51-313):** Both sellers and licensed Montana real estate brokers must disclose known adverse material facts. In practice, Yellowstone County sellers complete the **MAR Owner's Property Disclosure Statement**, where **Section 7 (Structural and Pests)** explicitly asks about past or present wood-destroying insects, termite treatments, and structural repairs.
+- **No Duty to Inspect & High Post-Closing Proof Burden:** Montana law does not force sellers to remove finished basement drywall or pay for an invasive pest survey before listing. If a seller checks *"Don't Know"* or *"No"* on concealed framing damage, winning a post-closing lawsuit requires proving **actual knowledge and intentional concealment**—a costly, uphill battle covered in our [seller disclosure fraud and nondisclosure remedies guide](/blog/seller-disclosure-fraud-nondisclosure-remedies/).
+- **Dedicated WDI Inspections & VA/FHA Financing:** Montana does not automatically require a seller-paid termite clearance on cash or conventional deals. However, **VA loans**—and FHA loans when an appraiser notes suspect wood decay—mandate an official **NPMA-33 Wood-Destroying Insect (WDI) report** and documented clearance of any active infestation before closing. Learn how to decode NPMA-33 inaccessible-area boxes in our [WDO and WDI termite inspection buyer guide](/blog/termite-inspection-wdo-wdi-report-buyer-guide/).
 
-### The Statutory Framework: Adverse Material Facts Under Montana Law
+---
 
-Montana real estate practice is governed by the Montana Code Annotated (MCA):
+## Cross-PDF Contradictions That Hide Damage in Billings Escrows
 
-- **The Owner's Property Disclosure Statement:** Published by the Montana Association of Realtors (MAR), this standardized questionnaire asks sellers to disclose all known conditions affecting the property. Under Section 7 (Structural and Pests), sellers are specifically asked:
-  - *"Are you aware of any pest infestations, wood-destroying organisms, or termite activity, past or present?"*
-  - *"Have any treatments, repairs, or preventive applications been performed for wood-destroying insects?"*
-- **The Definition of "Adverse Material Fact" (MCA § 37-51-102(1)(a)):** Montana statute defines an adverse material fact as a fact that should be recognized by a broker as significantly affecting a person’s decision to buy or sell, or as materially affecting the structural integrity, safety, or value of the property. Under MCA § 37-51-313, both sellers and licensed brokers have an affirmative obligation to disclose known adverse material facts to prospective buyers.
-- **Limits of Seller Disclosure in Montana:** While sellers must disclose known material defects, Montana does not require them to hire experts or conduct invasive evaluations. If a seller genuinely claims ignorance of structural damage hidden behind drywall or buried foundation sills, proving fraudulent non-disclosure under Montana common law requires demonstrating actual knowledge and intentional deceit—a difficult legal standard.
+During a tight **10-to-14-day Montana Buy-Sell inspection period**, buyers juggle 120 to 200+ pages of contracts, MAR Owner's Property Disclosure notes, general home inspection narratives, well/septic or water-right records, and prior contractor receipts. Costly termite liabilities hide *between* documents:
 
-### Common Evasive Language in Billings Disclosures
+- **MAR Disclosure Statement notes:** *"Professional spot treatment performed near basement water heater in 2021; property clean."*
+  **Attached Pest Receipt (Page 3 fine print) reveals:** Localized liquid foam injection near a plumbing drain only—with a bold disclaimer that **finished basement paneling prevented inspection of perimeter mudsills and main carrying beams**.
+- **MAR Disclosure Statement notes:** *"Minor wood rot on basement sill plate reinforced during egress window installation."*
+  **General Home Inspection (Page 34) notes:** *"North basement foundation wall insulated with fiberglass batts; rim joists and sill plate obscured from visual evaluation; elevated moisture staining noted below kitchen plumbing chase."*
+- **MAR Disclosure Statement checks "No" to pest issues.**
+  **Garage / Basement Perimeter Slab shows:** Patched 1/2-inch concrete drill plugs spaced every 12 to 18 inches—physical proof of prior sub-slab termiticide injection omitted from the seller's narrative.
 
-Sellers and property flippers often disclose past termite issues in ways that downplay structural consequences:
+Instead of manually cross-checking 160+ pages of disclosure addenda, inspector limitation clauses, and old pest invoices while your Montana Buy-Sell inspection clock ticks down, upload your complete packet to the [DisclosurePro AI app](/download) to automatically flag cross-PDF contradictions and jump straight to exact PDF page citations in seconds. When a seller mentions *any* prior pest service or "preventative annual spray," walk through our checklist on [buying a house with a history of termites](/blog/buying-house-with-termite-history-disclosure-guide/) to confirm whether treatment warranties transfer and whether structural timber was ever verified.
 
-- *"Basement perimeter treated for insects during 2021 ownership transition; no active bugs observed since."* (Minimizes severe historical framing destruction behind finished basement walls).
-- *"Minor wood rot on basement sill plate reinforced during egress window installation."* (Conceals that subterranean termites, not just moisture rot, had hollowed out adjacent floor joists).
-- *"Pest prevention service performed annually as routine preventative measure."* (Fails to disclose that treatment was initiated due to active mud tubes discovered in the boiler room).
+---
 
-## The Manual Review Problem: Concealed Red Flags in Billings Closing Dossiers
+## Billings Termite Treatment & Structural Repair Cost Benchmarks
 
-Purchasing a property in Billings involves a thick packet of legal contracts, title documents, water right certificates, and physical condition reports. In Montana's standard Buy-Sell Agreement, inspection contingency timelines are typically tight—often 10 to 14 calendar days.
+Standard Montana homeowners insurance policies exclude termite damage, dry rot, and continuous wood decay. Use these realistic Yellowstone County contractor ranges to anchor your inspection objection notice:
 
-Standard home inspectors in Montana are generalists. Their professional scope of practice explicitly limits inspections to readily accessible, non-invasive visual examinations. When an inspector's 60-page narrative report notes, "North basement foundation wall insulated with fiberglass batts; mudsill obscured from view," prospective buyers often assume the timber is sound. If the buyer does not order a dedicated Wood Destroying Insect (WDI) inspection or use advanced diagnostic tools, major subterranean termite damage can remain completely hidden until main floor joists sag.
+| Inspection, Treatment, or Repair Item | Typical Billings Cost Range |
+| :--- | :--- |
+| **Licensed NPMA-33 WDI Termite Inspection** | $100 – $195 |
+| **Perimeter Termite Baiting System (Sentricon / Trelona)** | $1,300 – $2,500 |
+| **Pressurized Sub-Slab & Perimeter Termidor HE Chemical Barrier** | $2,200 – $4,800 |
+| **Finished Basement Drywall Removal & Diagnostic Framing Exposure** | $2,500 – $5,500 |
+| **Perimeter Mudsill Replacement & Joist Sistering (10–20 Linear Ft)** | $6,500 – $17,500 |
+| **Engineered Glulam Carrying Beam Replacement & Hydraulic Shoring** | $12,000 – $26,000 |
+| **Full Basement Structural Timber, Subfloor & Bathroom Rebuild** | **$25,000 – $50,000+** |
 
-## Financial Impact: A Billings Neighborhood Case Study
+---
 
-To understand the financial peril of overlooking subtle disclosure language, review this scenario from **the South Side neighborhood of Billings**.
+## Repair Credit Negotiation Strategy: South Side Case Study
 
-### The 1924 Craftsman on 4th Avenue South
+When a Billings inspection flags active subterranean termites or concealed framing near a prior spot treatment, **negotiating a closing credit or purchase price reduction beats accepting a rushed seller patch job**. Your own licensed Montana structural contractor can strip finished paneling properly, verify every bearing point along the girder, and pull City of Billings building permits.
 
-Jason and Megan purchased a renovated 1924 Craftsman bungalow on 4th Avenue South for $365,000. On the Montana Owner's Property Disclosure Statement, the seller answered "Yes" to past pest treatments, adding a short comment: *"Professional spot treatment performed near water heater in 2021; property clean."* An attached receipt from a local pest management company noted a localized termiticide foam injection near the water main, with a disclaimer stating that finished basement paneling prevented inspection of perimeter mudsills.
+### South Side 1924 Craftsman Bungalow: Itemized Restoration Math
 
-Satisfied that the issue had been professionally addressed, Jason and Megan waived further invasive structural inspections and finalized their purchase.
+Consider a **$365,000** renovated 1924 Craftsman bungalow on 4th Avenue South. The seller's MAR Disclosure notes *"Professional spot treatment performed near water heater in 2021; property clean,"* while the attached pest invoice disclaims access behind finished basement paneling. When buyers skip an invasive framing check and NPMA-33 WDI inspection, Arid-land Subterranean Termites traveling through an unsealed retrofit drain cold joint can hollow 16 linear feet of a 6x8 fir carrying timber, 8 floor joist ends, and the bathroom subfloor—triggering this exact itemized restoration bill:
 
-Nine months later, Jason noticed that the hardwood floor in the hallway adjacent to the bathroom had begun to bounce underfoot and doors refused to latch properly. A licensed structural contractor removed sections of the finished basement ceiling directly beneath the hallway. The findings were severe. Arid-land Subterranean Termites had traveled up an unsealed cold joint in the concrete foundation floor where an old plumbing drain was retrofitted. The insects had completely eaten through 16 linear feet of the central fir carrying timber, devastated the bearing ends of eight floor joists, and tunneled into the subfloor sheathing beneath the bathroom tile.
+- **Temporary hydraulic shoring & heavy steel girder support:** $7,800
+- **Demolition of basement finishes, insulation & ceiling drywall:** $4,200
+- **Extraction of destroyed 6x8 historic carrying timber:** $5,100
+- **Fabrication & placement of replacement engineered glulam beam:** $8,600
+- **Sistering & structural flitch-plating of 8 damaged floor joists:** $7,400
+- **Bathroom floor re-framing & tile substrate reconstruction:** $5,900
+- **Comprehensive pressurized sub-slab termiticide injection (Termidor HE):** $3,400
+- **Exterior foundation perimeter trenching & chemical barrier:** $2,800
+- **Structural engineer certification & City of Billings building permits:** $3,200
+- **Total Documented Restoration Impact:** **$48,400**
 
-### Itemized Out-of-Pocket Remediation Costs
+To avoid absorbing a $48,400 structural rebuild after closing, exercise your Montana Buy-Sell inspection notice to demand (1) seller-funded whole-perimeter licensed Termidor HE treatment (**$6,200** combined sub-slab + exterior trenching) with written clearance before closing if required by your lender, plus (2) a documented closing-cost credit and/or purchase price reduction (respecting conventional, FHA, or VA lender concession caps) backed by written contractor bids for the timber rebuild. Scanning your inspection PDFs and contractor estimates with [DisclosurePro AI](/download) compiles page-cited defect evidence in seconds—ready to pair with tested contract language from our [repair credit addendum negotiation guide](/blog/how-to-write-repair-credit-addendum-after-inspection/).
 
-Because the seller had noted the prior treatment and the buyer's home inspection excluded covered framing, Jason and Megan had to fund the reconstruction entirely out of pocket:
+---
 
-- **Temporary Hydraulic Shoring & Heavy Steel Girder Installation:** $7,800
-- **Demolition of Basement Finishes, Insulation, & Ceiling Drywall:** $4,200
-- **Extraction of Destroyed 6x8 Historic Carrying Timber:** $5,100
-- **Fabrication & Placement of Replacement Engineered Glulam Beam:** $8,600
-- **Sistering & Structural Flitch-Plating of 8 Damaged Floor Joists:** $7,400
-- **Bathroom Floor Re-framing & Tile Substrate Reconstruction:** $5,900
-- **Comprehensive Pressurized Sub-Slab Termiticide Injection (Termidor HE):** $3,400
-- **Exterior Foundation Perimeter Trenching & Chemical Barrier:** $2,800
-- **Structural Engineer Certification & City of Billings Building Permits:** $3,200
-- **Total Financial Impact:** **$48,400**
+## Frequently Asked Questions About Termites in Billings, MT
 
-A $48,400 structural rebuild was triggered by an innocent-looking disclosure notation that masked widespread subterranean activity.
+### Do termites really exist in Billings, MT given the cold climate?
+Yes. Billings harbors both **Arid-land Subterranean Termites (*Reticulitermes tibialis*)** and **Western Subterranean Termites (*Reticulitermes hesperus*)**. Colonies burrow beneath Montana's 36-to-48-inch frost line and exploit warm microclimates around heated basements, boiler rooms, and sub-slab utility chases to feed on structural wood year-round.
 
-## Frequently Asked Questions about Termites in Billings, MT
+### Does Montana law require a seller to provide a termite clearance?
+No. Montana statutes do not mandate a seller-paid termite clearance certificate on standard residential sales. While **MCA § 37-51-313** requires sellers and brokers to disclose known adverse material facts, buyers must independently order an official **NPMA-33 WDI inspection** during their Buy-Sell inspection period—and VA or FHA lenders typically require treatment clearance if active evidence is found.
 
-### 1. Do termites really exist in Billings, MT given the cold climate?
-Yes. Billings is home to both Arid-land Subterranean Termites and Western Subterranean Termites. While they burrow deep underground below the 3-to-4-foot winter frost line, heated basements, boiler rooms, and sub-slab plumbing lines provide permanent warm microclimates, allowing them to remain active year-round.
+### What is an "adverse material fact" under Montana real estate law?
+Under **MCA § 37-51-102(1)(a)**, an adverse material fact is any condition that significantly affects a buyer's transaction decision or materially impacts the property's structural integrity, safety, or value. Known active termite infestations, past structural wood damage, and unverified foundation decay qualify as adverse material facts that must be disclosed in writing.
 
-### 2. Does Montana law require a seller to provide a termite clearance?
-No. Montana law does not require sellers to provide a wood-destroying insect clearance certificate for real estate transactions. While sellers and brokers must disclose known adverse material facts, buyers using conventional, VA, or FHA financing must independently negotiate and order a dedicated pest inspection.
-
-### 3. What is the difference between an adverse material fact and routine wear in Montana?
-Under MCA § 37-51-102(1)(a), an adverse material fact is an issue that significantly impacts property value, structural safety, or the transaction decision. Active termite infestations or structural timber damage are legally recognized as adverse material facts and must be formally disclosed if known to the seller or licensee.
-
-### 4. What are common signs of termite damage in Billings basements?
-Look for earthen mud tubes traveling up concrete or stone foundation walls, hairline cracks in basement slabs with dirt tracks, soft spots in wood mudsills or window frames, and discarded translucent insect wings near floor drains or basement egress windows in spring.
+### How can I spot hidden termite damage in a Billings basement before closing?
+Check exposed concrete and stone foundation walls for pencil-thick earthen mud tubes, inspect basement floor slabs near plumbing retrofits for dirt-filled hairline cracks, probe accessible wooden mudsills and egress frames for hollow spots, look for shed translucent wings near sump pits or window wells, and always confirm whether finished paneling or fiberglass batts blocked your general inspector from viewing perimeter framing.

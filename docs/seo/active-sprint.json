@@ -4,8 +4,6 @@
   "newArticlesPerRun": 2,
   "refreshesPerRun": 2,
   "refreshQueue": [
-    "bloomington-in-termites",
-    "billings-mt-termites",
     "hemet-ca-termites",
     "riverside-ca-termites",
     "santa-ana-ca-termites",
