@@ -4,8 +4,6 @@
   "newArticlesPerRun": 2,
   "refreshesPerRun": 2,
   "refreshQueue": [
-    "hemet-ca-termites",
-    "riverside-ca-termites",
     "santa-ana-ca-termites",
     "irvine-ca-termites",
     "chandler-az-termites",
