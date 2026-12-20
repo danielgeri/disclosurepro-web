@@ -1,122 +1,117 @@
 ---
-title: "The Ultimate Guide to Spotting Termite Damage in Irvine Real Estate Disclosures"
-description: "Uncover hidden termite risks in Irvine real estate disclosures. Learn California TDS rules, Orange County drywood & subterranean threats, and protect your home purchase."
+title: "Termite Inspections in Irvine, CA: Section 1 WDO, HOA Rules & Repair Credits"
+description: "Scheduling termite inspections in Irvine, CA? Decode SPCB Section 1 vs. Section 2 WDO reports, Irvine HOA fumigation rules, California TDS/SPQ & repair credits."
 pubDate: "Aug 23 2026"
+updatedDate: "Dec 20 2026"
 heroImage: "../../assets/red_flags_hero.jpg"
 ---
 
-Local real estate attorneys and buyer's brokers regularly counsel homebuyers through one of the most prestigious master-planned housing markets in the nation. From the classic lakeside homes and detached townhomes of Woodbridge and University Park to the scenic hillside residences of Turtle Rock, Northwood, and modern enclaves in Portola Springs and Quail Hill, Irvine offers world-class community planning, exceptional schools, and sustained property appreciation.
+Ordering thorough **termite inspections in Irvine, CA** before your **17-day California inspection contingency** expires—often compressed to 7–10 days in competitive Orange County bidding—can protect you from **$4,500 to $45,000+ in hidden roof-truss reconstruction, stucco tear-outs, and whole-structure Vikane fumigations**. Across Irvine's master-planned villages, continuous automated HOA landscape irrigation feeds underground **Western Subterranean Termites** beneath post-tension concrete slabs, while warm coastal autumn swarms drive **Western Drywood Termites** straight into attic trusses and decorative fascia boards.
 
-However, Irvine's Mediterranean climate, combined with extensive automated community landscape irrigation and dense wood-frame stucco construction, creates an environment where wood-destroying pests thrive. Homebuyers in Orange County must navigate threats from both subterranean termites penetrating concrete slab expansion joints and destructive drywood termites colonizing attic roof trusses and exposed wood trim. Deciphering California's statutory disclosure forms under Civil Code § 1102, interpreting Structural Pest Control Board (SPCB) reports, and navigating complex Homeowners Association (HOA) maintenance boundaries are critical due diligence steps for every Irvine homebuyer.
+Compiled by the **DisclosurePro Real Estate Research Team**, this technical due-diligence guide breaks down how **California Structural Pest Control Board (SPCB) Branch 3 WDO reports** interact with **California Civil Code § 1102 TDS/SPQ disclosures** and Irvine's complex master/sub-HOA maintenance matrices—plus local contractor pricing and repair credit negotiation tactics.
 
-## The Hidden Threat: Subterranean and Drywood Termites in Irvine and Orange County
+---
 
-Irvine experiences a coastal Mediterranean climate featuring warm, dry summers, mild winters, and frequent morning marine layer moisture rolling inland from the Pacific Ocean.
+## Why Termite Inspections in Irvine Require Dual-Species & HOA Verification
 
-### Why Irvine's Architecture and Master-Planned Irrigation Foster Infestations
+Unlike many U.S. markets threatened by only one wood-destroying pest, Irvine properties face simultaneous structural attack from two biologically opposite species:
 
-Several regional construction practices and landscaping features make Irvine homes particularly vulnerable:
-- **Dual Termite Pressure (Subterranean & Drywood):** Irvine properties face continuous activity from both **Western Subterranean Termites (*Reticulitermes hesperus*)** nesting beneath concrete slabs and **Western Drywood Termites (*Incisitermes minor*)** that infiltrate structures through roof louvers, eaves, and wood trim during late summer swarming seasons.
-- **Automated Landscape Irrigation Micro-Climates:** Master-planned Irvine villages feature extensive manicured greenbelts and residential drip/sprinkler systems that run continuously. These irrigation systems keep soils damp along foundation perimeters year-round, creating ideal moisture zones for subterranean colonies in an otherwise arid climate.
-- **Post-Tension Concrete Slab Penetrations:** Most Irvine homes are built on monolithic post-tension concrete slabs. Over time, settling and seismic micro-movement cause shrinkage gaps around sub-slab plumbing lines, bath traps, and patio expansion joints. Subterranean termites require an opening of only 1/32 of an inch to enter structural framing.
-- **Stucco-to-Grade and Decorative Wood Trim:** The architectural guidelines across Irvine villages emphasize stucco exteriors with decorative wood fascias, rafter tails, and window casings. If exterior soil, turf, or planter beds cover the bottom stucco weep screed, subterranean termites tunnel directly behind the stucco into structural wall framing without building visible exterior mud tubes.
-- **HOA Maintenance Ambiguities:** In attached and detached planned unit developments (PUDs) across Woodbridge, Northwood, and Oak Creek, confusion often arises over whether the master HOA or individual homeowner is responsible for structural termite treatments and tent fumigation.
+1. **Western Subterranean Termites (*Reticulitermes hesperus*):** Live underground in soil kept damp year-round by master-planned village sprinklers and drip lines. They breach 1/32-inch hairline shrinkage cracks around post-tension slab plumbing risers, bath traps, and buried stucco weep screeds—hollowing out bottom plates and wall studs invisibly behind exterior stucco.
+2. **Western Drywood Termites (*Incisitermes minor*):** Require zero soil contact. Winged swarmers fly straight into attic louver vents, vaulted ceiling cavities, and exterior wood trim in late summer and autumn, carving clean galleries across structural rafters and expelling sand-like hexagonal fecal pellets (**frass**).
 
-When irrigated landscape soils meet wood-framed construction, termite colonies can silently hollow out primary structural framing over several years.
+### Irvine Village & Master-Planned Community Termite Risk Matrix
 
-### Biology and Mechanics: How Termites Destroy Orange County Homes
+| Irvine Village / Enclave | Typical Home & HOA Type | Primary Termite & Disclosure Vulnerability | Typical Remediation Stakes |
+| :--- | :--- | :--- | :--- |
+| **Woodbridge & University Park** | 1970s–1980s detached homes & zero-lot-line townhomes, vaulted ceilings | Aging stucco trim, inaccessible vaulted attic cavities hiding drywood trusses, spot-treatment history masking active colonies | $8,000 – $45,000+ |
+| **Turtle Rock & Shady Canyon** | Hillside custom estates and mid-century architectural wood-beam homes | Exposed tongue-and-groove ceilings, hillside irrigation runoff against retaining walls, complex multi-level tenting | $14,000 – $55,000+ |
+| **Northwood, Westpark & El Camino Real** | 1970s–1990s stucco single-family homes & patio-home PUDs | Stucco weep screeds buried by decades of landscaping mulch, garage framing drywood damage, sub-slab bath trap breaches | $6,500 – $36,000+ |
+| **Quail Hill, Oak Creek & Woodbury** | 2000s–2010s attached townhomes, condos & motor-court homes | Master vs. sub-HOA maintenance boundary disputes over exterior balconies, eaves, and mandatory multi-unit fumigations | $4,500 – $30,000+ |
+| **Portola Springs, Cypress Village & Great Park** | Newer construction on post-tension slabs (heavy Mello-Roos CFDs) | High-density irrigation along tight side-yard setbacks, drywood colonization of decorative wood pergolas and fascia | $4,000 – $22,000+ |
 
-Understanding the mechanical differences between these species is essential for spotting red flags in disclosure documents:
-1. **Western Subterranean Termites:** Subterranean termites require continuous soil moisture and build airtight mud shelter tubes across concrete stem walls, post bases, and plumbing risers. They excavate wood along the soft springwood grain from the inside out, packing feeding galleries with mud and digested cellulose.
-2. **Western Drywood Termites:** Drywood termites live entirely inside dry structural timber without soil contact. They colonize attic roof trusses, tongue-and-groove ceiling beams, and fascia boards, carving clean galleries across wood grains and expelling distinctive sand-like hexagonal fecal pellets (frass) through microscopic kick-out holes.
+---
 
-Because both species destroy wood within concealed wall assemblies and attic cavities, extensive structural weakening often progresses undetected until structural deflection occurs or swarmers emerge indoors.
+<aside class="mid-article-cta" aria-label="Scan your Irvine California disclosure and WDO packet with DisclosurePro AI">
+  <h3>Reviewing a 200+ Page Irvine TDS, SPCB WDO &amp; HOA Packet Right Now?</h3>
+  <p>Upload your California TDS, SPQ, Section 1/2 termite report, NHD, and Irvine HOA resale PDFs to <strong>DisclosurePro AI</strong>—spot buried spot-treatment cover-ups, HOA maintenance traps, and repair credit amounts in 10 seconds (1st property free).</p>
+  <div class="mid-article-cta-buttons">
+    <a href="https://play.google.com/store/apps/details?id=ai.disclosurepro.app" target="_blank" rel="noopener noreferrer" class="mid-cta-btn-play" data-gtag-event="play_store_click" data-gtag-label="blog_mid_cta_google_play">Get Free App on Google Play 🚀</a>
+    <a href="/download" class="mid-cta-btn-web" data-gtag-event="blog_cta_click" data-gtag-label="blog_mid_cta_ios_web">iPhone &amp; Web Upload &rarr;</a>
+  </div>
+</aside>
 
-<div style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-left: 4px solid #16a34a; padding: 1.5rem; border-radius: 0 8px 8px 0; margin: 2rem 0; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);">
-  <h4 style="margin-top: 0; color: #166534; font-size: 1.1rem; font-weight: 700;">Tired of manually reading 200-page disclosures?</h4>
-  <p style="margin-bottom: 0; color: #15803d; font-size: 1rem;">Let <strong style="color: #166534;">DisclosurePro AI</strong> scan your documents for hidden termite damage, structural issues, and unpermitted work in 10 seconds. <a href="/download" style="color: #16a34a; font-weight: 700; text-decoration: underline;">Try it free today.</a></p>
-</div>
+---
 
-## California Real Estate Disclosure Laws: What Irvine Buyers Must Know
+## Decoding California TDS, SPQ, SPCB Section 1/2 & Irvine HOA Rules
 
-California enforces rigorous statutory disclosure laws designed to protect residential buyers, codified under **California Civil Code § 1102 et seq.**
+California mandates transparent written disclosures under **Cal. Civ. Code § 1102 et seq.**, but Irvine transactions layer extensive HOA and structural pest paperwork on top of statutory forms. Always cross-reference four documents together:
 
-### Key California Disclosure Documents
+1. **California TDS & C.A.R. SPQ:** On the Transfer Disclosure Statement (Section II.C) and Seller Property Questionnaire (Section V.A), sellers must disclose **any past or present termite/WDO infestations, localized spot treatments, whole-home fumigations, structural repairs, and active pest warranties**. See our master checklist on [how to read a California seller disclosure packet (TDS, SPQ, AVID & NHD)](/blog/california-tds-spq-disclosure-guide/).
+2. **SPCB Branch 3 WDO Inspection Report (Cal. Bus. & Prof. Code § 8516):** A standard general home inspector is *not* licensed to issue a structural termite clearance. Only a California **Structural Pest Control Board (SPCB) Branch 3** operator can separate findings into:
+   - **Section 1:** Active subterranean/drywood infestations, wood-destroying fungus (dry rot), and visible structural damage requiring immediate eradication or repair.
+   - **Section 2:** Conditions likely to trigger future infestations (buried stucco weep screeds, leaky shower pans, earth-to-wood contact).
+   - **Further Inspection Items:** Locked or vaulted roof cavities, finished garage walls, or inaccessible sub-areas. Never waive "Further Inspection" findings—learn exact escrow strategies in our [California Section 1 vs. Section 2 termite report negotiation guide](/blog/section-1-vs-section-2-termite-report-california/).
+3. **Irvine HOA CC&Rs, Maintenance Matrices & SB 326 Balcony Audits:** In attached townhomes and condos across Woodbridge, Quail Hill, and Oak Creek, check the HOA's **Maintenance Responsibility Matrix** to verify whether the association pays for whole-building tent fumigation and exterior dry-rot framing or shifts interior framing repairs onto the individual owner. For multi-family HOA buildings with elevated balconies or walkways, cross-check dry-rot findings against [California SB 326 balcony inspection and special assessment rules](/blog/california-sb-326-balcony-inspection-hoa-assessments/)—and review annual parcel taxes inside your NHD using our [California Mello-Roos & 1915 bond disclosure guide](/blog/mello-roos-special-tax-districts-california-nhd/).
 
-When purchasing a home in Irvine, prospective buyers must review several statutory and standard association documents:
-- **Real Estate Transfer Disclosure Statement (TDS):** Mandated by Cal. Civ. Code § 1102.6. In Section II.C, sellers must explicitly disclose known structural defects, soil issues, or environmental hazards.
-- **Seller Property Questionnaire (SPQ):** Promulgated by the California Association of Realtors (C.A.R.). Section V.A specifically asks whether the seller is aware of:
-  - Any past or present pest infestations, including termites, dry rot, or wood-destroying organisms.
-  - Any past chemical treatments, localized spot treatments, or whole-structure tent fumigations.
-  - Any structural repairs completed to correct wood-destroying pest damage.
-  - Any active pest control warranties or ongoing service agreements.
-- **Structural Pest Control Board (SPCB) Inspection Report (Form Standard):** Governed by the California Business and Professions Code § 8516. A licensed Branch 3 structural pest control operator inspects the property and divides findings into two crucial categories:
-  - **Section 1 Items:** Active infestations of termites or wood-destroying organisms, or visible damage caused by them, requiring immediate remediation.
-  - **Section 2 Items:** Conditions deemed likely to lead to infestation or infection, such as earth-to-wood contact, faulty plumbing leaks, or defective stucco grade clearances.
-- **HOA Resale Disclosure Packages:** In planned communities, buyers must review HOA CC&Rs, maintenance matrices, and board meeting minutes to verify whether the association handles exterior wood repair and structural fumigation.
+### Evasive Seller Phrases to Flag in Irvine Disclosure Packets
+- **"Localized spot treatment performed with 1-year warranty"** — Orange oil or foam injection treats only the visible pinhole where frass appeared; it cannot reach hidden drywood colonies nesting inside vaulted attic trusses.
+- **"Replaced exterior fascia board prior to repainting"** — Frequently conceals deeper drywood or fungal decay extending back into structural rafter tails.
+- **"Seller has never occupied the property (investor/trust sale)"** — Trust or non-occupant exemptions do not excuse concealing known termite reports, prior Section 1 bids, or HOA violation notices already in the seller's possession.
 
-### What California Sellers Reveal vs. Conceal
+---
 
-Despite strict statutory guidelines, sellers often disclose minimal information or use ambiguous phrasing to downplay past infestations:
-- *"Localized spot treatment performed on patio overhang in 2023; transferable warranty on file"* (omitting that the pest company recommended whole-structure fumigation for attic drywood colonies that the seller declined).
-- *"Replaced decorative fascia board prior to exterior repainting"* (masking that drywood termites had hollowed out structural roof rafter tails).
-- *"Seller is an investor or non-occupant owner and has never resided on the property"* (investor or trustee status does not excuse failure to disclose known material defects documented in previous inspection reports or repair invoices).
+## Catching Contradictions Across 250-Page Irvine Disclosure & HOA Packets
 
-## The Manual Review Problem: Red Flags in Massive Documentation
+A typical Irvine escrow delivers **175 to 275+ pages** across Glide or Disclosures.io: the TDS, SPQ, AVID, general home inspection, seller-ordered Section 1 pest report, NHD/Mello-Roos summary, and dense master/sub-HOA CC&Rs and board minutes. The most costly traps hide between files—for instance, when a seller's Section 1 pest report grants *"clearance"* via a localized patio spot spray while **Page 94 of the HOA Board Minutes** notes *"drywood termite tenting deferred on Building 4 pending special assessment,"* or the SPCB diagram quietly marks vaulted living room ceilings **"Inaccessible."**
 
-In a typical Irvine residential transaction, the full due diligence packet frequently spans 175 to 275 pages. This package includes:
-- The completed California TDS and SPQ statutory forms
-- Multi-page general home inspection reports with 80+ structural and roof photos
-- SPCB Section 1 and Section 2 Wood-Destroying Organisms inspection reports
-- Extensive Irvine Master HOA CCRs, budget disclosures, and maintenance responsibility guidelines
-- Orange County property records, Natural Hazard Disclosures (NHD), and City of Irvine permit histories
+Rather than skimming 250 pages by hand before your contingency deadline expires, [scan your Irvine disclosure and HOA packet free with DisclosurePro AI](/download) to automatically flag cross-document contradictions, jump straight to exact PDF page numbers, and verify inaccessible-area exclusions in seconds.
 
-### How Critical Warnings Get Overlooked
+---
 
-Crucial indications of termite damage are frequently buried in technical inspection comments:
-- An SPCB report might state: *"Attic crawlspace partially inaccessible due to low roof pitch and vaulted ceilings; top plates and rafter connections in living room could not be inspected."* If a buyer overlooks this caveat, they absorb all financial risk for hidden structural decay.
-- An attached termite warranty receipt might show *"applied localized orange oil / localized foam injection to garage door framing,"* proving that a localized spot treatment was performed instead of full structural fumigation.
+## Irvine Termite Inspection, Fumigation & Structural Cost Breakdown
 
-Manually cross-referencing hundreds of dense pages during a fast-paced 17-day contingency window creates substantial risk for Orange County homebuyers.
+Use these Orange County licensed Branch 3 pest and structural contractor benchmarks when evaluating bids or drafting a Request for Repair:
 
-## Financial Impact: An Irvine Neighborhood Case Study
+| Inspection / Remediation Scope | Typical Irvine / OC Cost Range | Technical & Escrow Notes |
+| :--- | :--- | :--- |
+| **Independent SPCB Branch 3 WDO Termite Inspection** | $125 – $275 | Order your own independent inspector—do not rely solely on a seller's discount "clearance" company. |
+| **Localized Drywood Spot Treatment (Orange Oil / Borate / Foam)** | $900 – $2,200 | Only effective for isolated exterior trim; rarely eliminates whole-house attic or wall colonies. |
+| **Whole-Structure Vikane (Sulfuryl Fluoride) Tent Fumigation** | $3,200 – $6,500+ | Gold standard for widespread drywood infestations; requires 48–72 hours of temporary relocation. |
+| **Sub-Slab Concrete Drilling & Subterranean Barrier (Termidor SC)** | $1,800 – $3,600 | Trenching irrigated perimeters and injecting beneath slab plumbing/garage expansion joints. |
+| **Fascia, Eave & Rafter-Tail Dry-Rot / Termite Carpentry** | $3,500 – $12,000 | Common Section 1 wood replacement plus exterior priming and HOA color-matched painting. |
+| **Vaulted Truss Reconstruction, Stucco Demolition & Engineering** | $15,000 – $40,000+ | Tile roof removal, structural truss/stud replacement, City of Irvine permits, and stucco matching. |
 
-To understand how overlooked termite disclosures lead to severe financial hardship, consider this realistic scenario from Irvine's historic **Woodbridge** neighborhood.
+### Real-World Case Study: Woodbridge Spot-Treatment Failure ($43,500)
 
-### The Woodbridge Single-Family Disaster
+Buyers purchased a $1,150,000 1982 four-bedroom detached home in **Woodbridge** after the seller noted on the SPQ: *"Localized spot treatment performed on garage framing in 2023; 1-year service warranty included,"* backed by a seller-provided spot-treatment Section 1 clearance on an exterior trellis. Nine months later, remodeling the second-floor vaulted master suite exposed hollowed engineered roof trusses, ridge beams, and exterior wall studs from an un-eradicated drywood colony—plus a subterranean breach beneath the ground-floor laundry slab:
 
-Kevin and Michelle purchased a 1982 four-bedroom single-family home in Woodbridge for $1,150,000. On the SPQ disclosure form, the seller marked "Yes" to past pest treatments, noting: *"Localized spot treatment performed on garage framing in 2023; 1-year service warranty included."*
+| Itemized Woodbridge Structural & Pest Restoration Expense | Actual Cost |
+| :--- | :--- |
+| Whole-structure Vikane (sulfuryl fluoride) tent fumigation | $3,800 |
+| Sub-slab concrete drilling & subterranean soil barrier treatment | $2,400 |
+| Licensed structural engineering assessment & City of Irvine building permits | $3,600 |
+| Roof tile lift, engineered truss reconstruction & rafter sistering | $15,200 |
+| Exterior stucco demolition, 2x6 wall stud replacement & stucco patching | $8,900 |
+| Master suite vaulted ceiling re-framing, drywall restoration & painting | $5,400 |
+| Temporary furnished housing during fumigation & structural framing (2 weeks) | $4,200 |
+| **Total Out-of-Pocket Structural & Pest Cost** | **$43,500** |
 
-During their contractual inspection window, the general home inspector performed a visual assessment of the exterior and attic, noting: *"Minor exterior wood weathering on fascia boards; no active swarming insects observed."* The seller provided a Section 1 pest clearance report from a pest company that performed localized chemical injection to an exterior trellis. Kevin and Michelle accepted the report and closed on the purchase.
+### Negotiating Whole-Home Fumigation or a Closing Credit
 
-Nine months later, while remodeling the second-floor master suite, the general contractor removed the vaulted ceiling drywall and discovered that Western Drywood Termites had extensively hollowed out the engineered roof trusses, ridge beam framing, and exterior wall studs. A subsequent comprehensive inspection revealed that the 2023 spot treatment had failed to eliminate the broader colony, which had migrated deep into the roof assembly. In addition, subterranean termites had breached an unsealed plumbing penetration beneath the ground-floor laundry room slab.
+When an independent SPCB Branch 3 inspection uncovers active drywood colonies inside inaccessible vaulted ceilings or widespread Section 1 framing decay, avoid accepting a seller's bare-minimum spot spray. Next, [run a 10-second AI credit check on your Section 1 bids](/download) to assemble a page-cited cost summary, then negotiate either **whole-structure Vikane fumigation with full Section 1 clearance** or an itemized closing credit using our playbook on [how to write a repair credit addendum after inspection](/blog/how-to-write-repair-credit-addendum-after-inspection/).
 
-### Itemized Out-of-Pocket Repair Costs
+---
 
-Because the purchase agreement was executed as-is and the seller had provided a spot-treatment clearance, Kevin and Michelle were forced to cover all reconstruction costs:
+## Frequently Asked Questions About Termite Inspections in Irvine, CA
 
-- **Whole-Structure Structural Tent Fumigation (Sulfuryl Fluoride / Vikane):** $3,800
-- **Sub-Slab Concrete Drilling & Subterranean Soil Barrier Treatment:** $2,400
-- **Licensed Structural Engineering Assessment & City of Irvine Building Permits:** $3,600
-- **Roof Tile Removal, Engineered Truss Reconstruction, & Rafter Sistering:** $15,200
-- **Exterior Stucco Demolition, 2x6 Wall Stud Replacement, & Stucco Patching:** $8,900
-- **Master Suite Vaulted Ceiling Re-Framing, Drywall Restoration, & Painting:** $5,400
-- **Temporary Furnished Rental Housing During Fumigation and Structural Framing (2 Weeks):** $4,200
+### How much do termite inspections in Irvine, CA cost and what does an SPCB Branch 3 report cover?
+An independent **SPCB Branch 3 Wood-Destroying Organism (WDO) inspection** in Irvine typically costs **$125 to $275** (avoid "free" inspections tied to inflated repair quotes when you need an unbiased escrow report). The licensed inspector probes accessible framing, attic spaces, eaves, and perimeter slabs, issuing a standardized diagram separating **Section 1** active pests/rot, **Section 2** conducive moisture conditions, and **Further Inspection** inaccessible areas.
 
-**Total Out-of-Pocket Cost: $43,500**
+### Should Irvine buyers accept a localized spot treatment instead of whole-structure tent fumigation?
+Only if the drywood infestation is demonstrably confined to a detached exterior element (such as a backyard pergola or isolated fascia board). When drywood frass or kick-out holes appear inside interior walls, garages, or vaulted attics, **Vikane gas tent fumigation** is the only method proven to penetrate concealed framing cavities completely.
 
-Had Kevin and Michelle insisted on a comprehensive whole-structure SPCB inspection and probed why whole-structure fumigation was avoided in 2023, they could have negotiated a $40,000 credit or required complete fumigation and structural repair before closing.
+### Does a general home inspection in Irvine replace a termite inspection?
+No. General home inspectors in California are not licensed under the Structural Pest Control Board to diagnose wood-destroying organisms, write Section 1 clearances, or issue official WDO diagrams required by lenders and escrow addenda. Always order a separate Branch 3 WDO inspection during your contingency window.
 
-## Frequently Asked Questions about Termites in Irvine
-
-**1. Are termites common in Irvine and Orange County?**
-Yes. Irvine is located in a high-activity zone for both Western Subterranean Termites and Western Drywood Termites. The combination of warm Mediterranean climate, extensive landscape irrigation, and wood-framed stucco construction allows subterranean and drywood colonies to thrive.
-
-**2. What is the difference between Section 1 and Section 2 on a California pest report?**
-Under California SPCB regulations, Section 1 items represent active wood-destroying pest infestations or visible damage that requires immediate treatment or structural repair. Section 2 items represent conditions conducive to future infestations (e.g., earth-to-wood contact, plumbing leaks, or inadequate stucco clearance).
-
-**3. Does a standard home inspection in Irvine include a structural pest inspection?**
-No. A general home inspection provides an overview of the property's systems and components but does not replace an official SPCB Branch 3 Wood-Destroying Organisms (WDO) inspection. Homebuyers should always hire a licensed pest control operator to issue a formal WDO report.
-
-**4. Who is responsible for termite fumigation in an Irvine HOA community?**
-In master-planned communities and condominium developments, responsibility depends on the specific CC&Rs and maintenance matrix. In detached single-family homes, the homeowner is typically responsible. In condominiums and attached townhomes, the HOA is often responsible for exterior common area wood and tent fumigation, but interior framing repairs may fall on the individual unit owner. Always check the HOA governing documents.
+### Who pays for termite tenting and wood repairs in an Irvine HOA community?
+Responsibility is governed strictly by the community's **CC&Rs and Maintenance Matrix**. In detached single-family Irvine homes, the homeowner bears 100% of fumigation and framing costs. In attached condominiums and townhomes, the HOA frequently covers exterior stucco/trim wood repair and common-roof tenting—while interior wall studs, flooring, and temporary lodging during fumigation often remain the unit owner's financial obligation.

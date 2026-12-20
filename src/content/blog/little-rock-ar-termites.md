@@ -1,132 +1,120 @@
 ---
-title: "The Ultimate Guide to Spotting Termite Damage in Little Rock Real Estate Disclosures"
-description: "Buying a home in Little Rock, AR? Learn how to uncover hidden subterranean termite damage in Arkansas property disclosures, navigate caveat emptor rules, and avoid devastating repairs."
+title: "Little Rock Termite Damage: Caveat Emptor, WDI Reports & When to Call a Lawyer"
+description: "Found hidden termite damage in Little Rock, AR? Compare Arkansas caveat emptor fraud claims and lawyer costs vs. pre-close ASPB WDI reports and repair credits."
 pubDate: "Aug 28 2026"
+updatedDate: "Dec 20 2026"
 heroImage: "../../assets/red_flags_hero.jpg"
 ---
 
-As an experienced real estate attorney and managing broker serving Pulaski County and Central Arkansas, I have assisted hundreds of clients purchasing property in Little Rock. From the grand historic estates of The Heights and Hillcrest to the antebellum charm of the Quapaw Quarter and executive residences in Chenal Valley, Little Rock’s neighborhoods boast remarkable character. However, our warm, humid river valley climate creates a severe structural hazard: subterranean termites.
+Uncovering concealed Eastern or Formosan subterranean termite destruction in a Pulaski County home can instantly saddle buyers with **$12,000 to $45,000+ in structural girder, sill-plate, and floor-joist repairs**—and because Arkansas remains one of the strictest *caveat emptor* ("buyer beware") real estate states in the country, recovering those dollars after closing is an uphill battle. Whether you are still inside your **10-business-day Arkansas Realtors inspection period** or searching for a **Little Rock termite damage lawyer** after pulling up a sagging subfloor, understanding exactly where Arkansas disclosure law protects you—and where it leaves you exposed—is essential.
 
-Because Arkansas operates largely under common law *caveat emptor* ("buyer beware") principles, homebuyers carry the primary legal burden of identifying property defects before closing. Missing obscured wood-destroying insect damage in disclosure packets can result in catastrophic financial losses. In this comprehensive guide, we examine Little Rock’s unique termite dynamics, analyze Arkansas disclosure rules, reveal misleading seller representations, and provide a detailed neighborhood case study to protect your investment.
+*(Published by the **DisclosurePro Real Estate Research Team** for educational due-diligence purposes; this guide is not legal advice. Consult a licensed Arkansas real estate litigation attorney regarding active post-close legal disputes.)*
 
-## The Hidden Hazard: Subterranean Termites in Little Rock and the Arkansas River Valley
+---
 
-Little Rock is located along the Arkansas River, characterized by dense alluvial soil, rolling hills, high humidity, and annual rainfall exceeding 50 inches. This environment provides optimal breeding conditions for wood-destroying organisms.
+## Why Little Rock Homes Face Severe Subterranean & Formosan Termite Pressure
 
-### Why Little Rock Housing Stock and Geology Elevate Termite Risk
+Positioned along the Arkansas River with over 50 inches of annual rainfall, humid subtropical summers, and expansive Pulaski County clay soils, Little Rock sits in one of the nation's highest wood-destroying insect activity zones. Expansive alluvial clay swells during spring storms and shrinks during August droughts, opening hairline settlement cracks through concrete slabs and brick crawlspace piers that let **Eastern Subterranean Termites (*Reticulitermes flavipes*)** and invasive **Formosan Subterranean Termites (*Coptotermes formosanus*)** breach untreated heart-pine and oak framing invisibly from below.
 
-Several distinct regional factors increase termite hazards across Little Rock:
+### Little Rock & Pulaski County Neighborhood Termite Risk Matrix
 
-- **Heavy Rainfall and High Ground Moisture:** Frequent spring thunderstorms and humid summer temperatures saturate Central Arkansas topsoils. Subterranean termites require continuous moisture to survive, and poorly graded yards or damp crawl spaces create thriving colony habitats.
-- **Expansive Clay Soils and Foundation Movement:** Pulaski County features expansive clay subsoils that swell when wet and contract during dry periods. This constant ground shifting creates foundation settlement cracks in concrete slabs and masonry crawl space stem walls, providing direct entry conduits for foraging termites.
-- **Architectural Vulnerabilities in Historic and Suburban Neighborhoods:**
-  - *Hillcrest and The Heights:* Established between the 1890s and 1930s, these premier historic districts feature Craftsman bungalows, Tudor Revival homes, and Colonial Revival properties. Most sit on raised brick or sandstone pier-and-beam foundations with damp crawl spaces, where untreated oak and heart pine floor joists touch humid soil or masonry piers.
-  - *Quapaw Quarter and Central High Historic District:* 19th-century Victorian and Queen Anne residences featuring expansive wooden porches, architectural timber corbels, and deep stone basements where termites exploit old lime mortar joints to access structural sills.
-  - *Chenal Valley and West Little Rock:* 1990s to contemporary subdivisions built on concrete slab-on-grade foundations. Heavy landscape irrigation systems and mulch beds installed directly against synthetic stucco (EIFS) or brick veneer allow subterranean termites to enter behind wall cladding undetected.
+| Little Rock Area | Dominant Construction Style | Primary Structural Vulnerability | Typical Repair Stakes |
+| :--- | :--- | :--- | :--- |
+| **Hillcrest & The Heights** | 1890s–1930s Craftsman bungalows, Tudors, Colonials on raised brick/sandstone piers | Damp unencapsulated crawlspaces, hollow brick piers, fiberglass batt insulation hiding hollowed heart-pine sills & girders | $14,000 – $45,000+ |
+| **Quapaw Quarter & Central High Historic District** | 19th-century Victorians and Queen Annes with wrap-around porches & stone basements | Deteriorated lime mortar joints letting colonies climb directly into structural sill beams and porch framing | $18,000 – $55,000+ |
+| **Chenal Valley & West Little Rock** | 1990s–modern homes on concrete slabs with brick veneer or EIFS stucco | Irrigated mulch beds stacked against slab edges/stucco weep screeds; expansion cracks around plumbing bath traps | $8,500 – $32,000+ |
+| **Midtown, Cammack Village & Stifft Station** | 1940s–1960s mid-century ranches over partial crawlspaces and additions | Poor perimeter lot drainage, wood-to-soil porch steps, unsealed addition tie-ins | $10,000 – $35,000+ |
+| **North Little Rock (Park Hill) & Maumelle** | River-corridor brick ranches and slab subdivisions | High alluvial water tables, Formosan rail/river spread, aging expired pre-construction soil barriers | $9,000 – $34,000+ |
 
-### Pest Biology: Eastern and Formosan Subterranean Termites
+---
 
-Homebuyers in Little Rock face two aggressive termite species:
+<aside class="mid-article-cta" aria-label="Scan your Arkansas disclosure and WDI report with DisclosurePro AI">
+  <h3>Reviewing a Little Rock Seller Disclosure &amp; ASPB WDI Report Right Now?</h3>
+  <p>Post-close termite litigation in Arkansas is slow and expensive. Upload your Seller Property Disclosure, home inspection, and ASPB WDI PDFs to <strong>DisclosurePro AI</strong>—flag hidden contradictions and inaccessible-area traps in 10 seconds (1st property free).</p>
+  <div class="mid-article-cta-buttons">
+    <a href="https://play.google.com/store/apps/details?id=ai.disclosurepro.app" target="_blank" rel="noopener noreferrer" class="mid-cta-btn-play" data-gtag-event="play_store_click" data-gtag-label="blog_mid_cta_google_play">Get Free App on Google Play 🚀</a>
+    <a href="/download" class="mid-cta-btn-web" data-gtag-event="blog_cta_click" data-gtag-label="blog_mid_cta_ios_web">iPhone &amp; Web Upload &rarr;</a>
+  </div>
+</aside>
 
-1. **Eastern Subterranean Termite (*Reticulitermes flavipes*):** The most common structural pest in Arkansas. Colonies nest underground and build earthen mud shelter tubes over foundation piers to reach wooden framing members, hollowing out structural timbers from the inside out.
-2. **Formosan Subterranean Termite (*Coptotermes formosanus*):** Increasingly detected in Central Arkansas through rail and river transportation corridors. Formosan "super termites" establish massive colonies of several million individuals, build aerial carton nests inside wall cavities, and cause rapid structural degradation.
+---
 
-<div style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-left: 4px solid #16a34a; padding: 1.5rem; border-radius: 0 8px 8px 0; margin: 2rem 0; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);">
-  <h4 style="margin-top: 0; color: #166534; font-size: 1.1rem; font-weight: 700;">Tired of manually reading 200-page disclosures?</h4>
-  <p style="margin-bottom: 0; color: #15803d; font-size: 1rem;">Let <strong style="color: #166534;">DisclosurePro AI</strong> scan your documents for hidden termite damage, structural issues, and unpermitted work in 10 seconds. <a href="/download" style="color: #16a34a; font-weight: 700; text-decoration: underline;">Try it free today.</a></p>
-</div>
+## Arkansas Disclosure Law: Caveat Emptor, AREC Forms & ASPB WDI Reports
 
-## Arkansas Real Estate Disclosure Laws: Caveat Emptor and Seller Obligations
+Unlike mandatory statutory disclosure states, Arkansas common law still begins with **caveat emptor** (*Cannaday v. St. Vincent Infirmary*; *Grendell v. Kiehl*), placing the primary duty of discovery on the homebuyer. However, sellers face strict legal liability the moment they speak—or actively conceal a defect:
 
-Unlike states with mandatory statutory disclosure forms, Arkansas real estate law requires buyers to understand the interplay between common law and professional association disclosures.
+1. **Voluntary Seller Property Disclosure & Fraudulent Misrepresentation (*Currier v. Spencer*):** Although Arkansas has no universal statutory mandate forcing every residential seller to fill out a disclosure form, the standard **Arkansas Realtors Association (ARA) Seller Property Disclosure** asks specifically about current/prior termite infestations, chemical treatments, transferable termite bonds, and unrepaired wood damage. Once a seller elects to answer those questions, Arkansas courts hold them liable for **affirmative misrepresentation, deceptive half-truths, or intentional concealment of known latent defects**.
+2. **"As-Is" Clauses Do Not Immunize Fraud:** Selling a Little Rock home "As-Is, Where-Is" waives implied warranties of habitability, but it **never shields a seller who actively hides known termite damage** (such as painting over mud tubes, covering hollowed joists with fresh drywall, or hiding a prior pest bid).
+3. **Arkansas State Plant Board (ASPB) WDI Inspection & Clearance Letters:** Pest inspectors in Arkansas are licensed by the **Arkansas Department of Agriculture / State Plant Board (ASPB)** and issue official **Wood Destroying Insect (WDI)** reports (commonly referred to as termite clearance letters). Always examine **Section IV (Inaccessible Areas)**—inspectors cannot legally see behind crawlspace fiberglass batt insulation, spray foam, or finished basement drywall. Learn how to decode every checkbox in our [complete WDO / WDI termite inspection buyer guide](/blog/termite-inspection-wdo-wdi-report-buyer-guide/).
 
-### The Arkansas Doctrine of Caveat Emptor
+### Common Evasive Seller Phrasing in Pulaski County Packets
+- *"Active transferable termite bond with local company since 2019"* — Fails to clarify whether the bond is **retreatment-only** (pays **$0** for structural carpentry!) versus **retreatment-and-repair**, or whether pre-existing framing damage is excluded. See our breakdown of [buying a house with a history of termites and termite bonds](/blog/buying-house-with-termite-history-disclosure-guide/).
+- *"Minor crawlspace moisture addressed previously"* — Frequently masks active wood-decay fungus and subterranean termite mud tubes on adjacent floor joists.
+- *"Booster treatment performed as preventative maintenance"* — Often means live swarmers emerged indoors and the seller paid for a quick spot spray without evaluating structural sill integrity.
 
-Under Arkansas common law (*Cannaday v. St. Vincent Infirmary* and *Grendell v. Kiehl*), the doctrine of **caveat emptor** ("let the buyer beware") governs real estate transactions. In general:
-- The seller is not legally required to volunteer information regarding property defects unless specifically asked or bound by a fiduciary duty.
-- However, exceptions exist: a seller cannot engage in **affirmative fraudulent misrepresentation**, actively conceal known latent defects that cannot be discovered by reasonable inspection, or make deceptive half-truths.
+---
 
-### The AREC Seller Property Disclosure Form
+## Do You Need a Little Rock Termite Damage Lawyer? Post-Close Claims vs. Pre-Close Leverage
 
-To mitigate legal disputes, the **Arkansas Real Estate Commission (AREC)** and Arkansas Realtors provide standard Seller Property Disclosure forms. When sellers elect to execute this form, they must answer specific inquiries:
-- **Wood-Destroying Insects Section:** Asks whether the seller has knowledge of:
-  - Any current or previous termite or wood-destroying organism infestations
-  - Any previous chemical treatments, warranties, or active termite bonds
-  - Structural damage caused by past infestations and whether repairs were professionally executed
-- **Legal Ramifications:** Once a seller undertakes to answer these questions, Arkansas courts hold them accountable for fraudulent statements or deliberate omissions regarding known defects (*Currier v. Spencer*).
+Homeowners who discover hollowed beams after closing frequently search for a **Little Rock termite damage lawyer** to explore suing the seller, the listing brokerage, or the pest inspection company. Before retaining litigation counsel, weigh the exact legal hurdles and economics under Arkansas law:
 
-### Official Arkansas State Plant Board Pest Inspection Report
+- **Proving Seller Actual Knowledge & Fraud:** Because of Arkansas *caveat emptor*, winning against a seller requires objective third-party proof that they knew about the active infestation or structural damage—such as subpoenaed local exterminator quotes, treatment stickers inside the utility closet, fresh stain-blocking paint over mud tubes, or neighbor testimony. Review the full evidentiary checklist in our guide on [what to do when a seller lied on the property disclosure statement](/blog/seller-disclosure-fraud-nondisclosure-remedies/).
+- **Evaluating Pest Inspector / Termite Bond Liability:** If an ASPB-licensed inspector missed visible mud tubes in an *accessible* crawlspace—or if a transferable **Repair Bond** company wrongly denies a covered claim—an Arkansas real estate attorney may also evaluate negligence, breach of contract, or Arkansas State Plant Board regulatory complaints. (Note: Most WDI reports cap inspector liability via contract clauses and disclaim all *inaccessible* obstructed zones.)
+- **Comparing Litigation Cost vs. Pre-Close AI Review:** Post-close Arkansas civil litigation commonly costs **$15,000 to $50,000+ in legal fees and structural expert witnesses** over 12–24 months. By contrast, if you are still under contract, catching fragmented warnings across your ARA disclosure, 60-page home inspection, and ASPB WDI PDF takes 10 seconds when you [scan your Arkansas disclosure and WDI packet free with DisclosurePro AI](/download) before your inspection period closes.
 
-In Arkansas, pest control operators are licensed by the **Arkansas State Plant Board (ASPB)**. A formal real estate pest inspection produces an official Wood Destroying Insect (WDI) report:
-- **Section II (Findings):** Notes active infestation, dead insects, mud shelter tubes, or visible damage to wood framing.
-- **Section IV (Inaccessible Areas):** Highlights obstructed crawl spaces, spray-foam insulated rim joists, or finished wall cavities.
+### How Disconnected Clues Hide Inside Little Rock Closing Packets
+Critical termite evidence almost never appears on one page. In typical Pulaski County escrows:
+- **Home Inspection (Page 34):** *"Slight subfloor slope in living room; crawlspace vapor barrier torn."*
+- **ASPB WDI Report (Section IV):** *"Fiberglass insulation between floor joists obstructed visual inspection of subfloor and perimeter sills."*
+- **ARA Seller Disclosure (Page 2):** *"Termite booster treatment performed in 2022; annual inspections passed."*
 
-### What Little Rock Sellers Disclose vs. Strategically Conceal
+Connected together, those three lines scream **hidden structural framing damage behind crawlspace insulation**—giving you immediate grounds to demand invasive inspection access before closing.
 
-Sellers frequently use ambiguous terminology on disclosure forms to avoid frightening prospective buyers:
-- *"Under current transferable termite contract with local pest company."* (Fails to disclose that the contract was purchased to satisfy a re-treatment order following extensive structural damage).
-- *"Previous minor dampness in crawl space repaired."* (Masks rot and subterranean termite tunneling in structural subfloor joists).
-- *"Property sold As-Is, Where-Is."* Under Arkansas law, selling "as-is" protects sellers against implied warranties, but does not shield them from liability for intentional fraudulent concealment of severe structural damage.
+---
 
-## The Manual Review Problem: Sifting Through Central Arkansas Transaction Records
+## Little Rock Termite Inspection, Treatment & Structural Repair Cost Breakdown
 
-During standard inspection contingency windows in Little Rock, buyers receive thick disclosure packets:
-- Arkansas Realtors Standard Real Estate Contract
-- AREC Seller Property Disclosure Form with handwritten addenda
-- 40-to-60-page licensed home inspection report with thermal imaging data
-- Official ASPB Wood Destroying Insect (WDI) Inspection Report
-- Pulaski County tax records, historic preservation guidelines, and preliminary title commitments
+Use these Pulaski County contractor ranges to evaluate whether a pre-close credit or post-close claim is economically viable:
 
-### The Danger of Overlooking Disconnected Disclosures
+| Scope of Work | Typical Little Rock Cost Range | Technical & Negotiation Notes |
+| :--- | :--- | :--- |
+| **Licensed ASPB WDI Termite Inspection (Clearance Letter)** | $95 – $200 | Mandatory for VA/FHA loans; demand crawlspace photos and full Section IV access notes. |
+| **Full Perimeter Liquid Termiticide Trenching (Termidor SC)** | $1,500 – $3,200 | Non-repellent fipronil barrier around crawlspace piers, foundation walls, and drilled patio slabs. |
+| **Baiting System Installation (Sentricon Always Active)** | $1,400 – $2,800 | Plus $350–$600/year monitoring renewal; verify whether bond includes structural repair coverage. |
+| **Crawlspace Insulation Removal, Mold Remediation & Encapsulation** | $3,500 – $8,500 | Eliminates trapped clay moisture and restores direct visibility to floor framing. |
+| **Hydraulic Jacking, Carrying Girder & Floor Joist Replacement** | $12,000 – $28,000+ | Structural beam replacement, sistering compromised joists, and rebuilding crumbled brick piers. |
+| **Hardwood Floor Restoration, Historic Permits & Engineering** | $5,500 – $12,000+ | Restoring original Hillcrest/Quapaw Quarter oak flooring plus structural engineer sign-off. |
 
-Critical evidence of termite damage is rarely presented in a single obvious statement. Instead, clues are fragmented across separate documents:
-- The home inspector writes on page 34: *"Subfloor slope noted in formal living room; crawl space vapor barrier missing."*
-- The pest inspector notes in Section IV: *"Insulation between crawl space floor joists prevents complete visual examination of subfloor decking."*
-- The seller writes on page 2 of the AREC disclosure: *"Termite booster treatment performed in 2022."*
+### Real-World Case Study: Hillcrest 1928 Craftsman Subfloor Collapse ($40,500)
 
-Without thorough document cross-referencing, a buyer will not connect the subfloor slope to hidden termite hollows concealed beneath fiberglass floor insulation.
+Buyers closed on a $315,000 1928 Craftsman bungalow in **Hillcrest** after the seller marked *"No"* to unrepaired damage and wrote *"Termite bond in place since 2019; annual inspections passed."* The ASPB WDI report found no live termites in open areas while noting that 40% of perimeter sills were obscured by batt insulation. Seven months after closing, a bathroom remodel uncovered hollow heart-pine girders and eight eaten floor joists above crumbled brick piers—stemming from a 2021 spot chemical spray that killed surface insects without fixing compromised framing:
 
-## Financial Impact: A Little Rock Neighborhood Case Study
+| Itemized Hillcrest Restoration Expense | Actual Cost |
+| :--- | :--- |
+| Crawlspace debris removal, mold remediation & vapor encapsulation | $3,800 |
+| Temporary hydraulic jacking & heavy structural beam shoring | $7,500 |
+| Replacement of 18 linear feet of heavy heart-pine center carrying girder | $8,900 |
+| Sistering 8 structural floor joists & rebuilding subfloor framing | $6,400 |
+| Rebuilding 4 crumbling brick crawlspace masonry piers | $4,200 |
+| Full perimeter liquid termiticide injection (Termidor SC) | $2,100 |
+| Restoration of original quartersawn white oak hardwood flooring | $5,800 |
+| City of Little Rock Historic District building permits & structural engineering | $1,800 |
+| **Total Out-of-Pocket Structural Restoration Cost** | **$40,500** |
 
-To understand the financial exposure of an overlooked disclosure, consider this realistic scenario from Little Rock’s historic **Hillcrest** neighborhood.
+If you spot inaccessible crawlspace notes or prior booster treatments during escrow, [run a 10-second AI disclosure contradiction audit before closing](/download) to pull exact page citations, obtain an invasive contractor estimate, and negotiate a formal seller concession using our [repair credit addendum negotiation guide](/blog/how-to-write-repair-credit-addendum-after-inspection/) rather than counting on post-close litigation.
 
-### The Hillcrest Craftsman Disaster
+---
 
-Thomas and Claire purchased a charming 1928 Craftsman bungalow in Hillcrest for $315,000. On the AREC Seller Property Disclosure form, the seller marked "No" to active infestations or unrepaired damage, adding a handwritten note: *"Termite bond in place since 2019; regular annual inspections passed."*
+## Frequently Asked Questions About Termite Damage & Disclosures in Little Rock
 
-During their 10-day inspection period, Thomas and Claire hired a licensed home inspector and an ASPB pest inspector. The pest inspector’s report noted no live termites in open crawl space areas, noting that 40% of the perimeter sill was obscured by batt insulation. Satisfied by the seller's active "termite bond," the buyers waived further invasive inspections and closed the deal.
+### When should you hire a Little Rock termite damage lawyer?
+Consult a licensed Arkansas real estate litigation attorney if you discovered concealed termite structural damage **exceeding $15,000–$20,000** after closing AND have objective evidence that the seller intentionally lied on the ARA Seller Property Disclosure, actively hid mud tubes or prior exterminator quotes, or that an ASPB-licensed pest inspector negligently missed visible damage in an accessible area. Preserve photos and damaged wood before contractors demolish anything.
 
-Seven months later, during a bathroom renovation, the tiling contractor removed the subfloor and discovered catastrophic structural timber devastation:
+### Is a seller legally required to disclose termites in Arkansas?
+Arkansas follows common-law *caveat emptor*, meaning sellers are not universally forced by statute to volunteer defects if no disclosure form is completed. However, whenever a seller completes the standard Arkansas Realtors Seller Property Disclosure—or answers direct buyer questions—they are legally bound to answer truthfully and face fraud liability (*Currier v. Spencer*) for deceptive half-truths or active concealment.
 
-Subterranean termites had ascended through hollow brick crawl space piers beneath the master bathroom and dining room. They had completely eaten out 18 linear feet of the main 4x8 heart pine center carrying girder, destroyed 8 floor joists, and hollowed out the bottom wall plates. The seller's "annual inspections" had noted minor frass and mud tubes in 2021, prompting a spot chemical treatment that killed the surface insects without repairing the compromised structural framing.
+### What is the difference between a Little Rock termite clearance letter (WDI) and a termite bond?
+An ASPB **Wood Destroying Insect (WDI) report** (clearance letter) is a one-time point-in-time visual inspection documenting visible infestation, prior damage, and inaccessible areas prior to closing. A **termite bond** is an ongoing annual service warranty—always read the contract to verify whether it covers *retreatment only* ($0 structural carpentry) or *retreatment plus structural repair*.
 
-### Itemized Out-of-Pocket Restoration Costs
-
-Because Arkansas caveat emptor doctrine placed the inspection burden on the buyers and the seller claimed no knowledge of framing damage behind insulation, Thomas and Claire bore the full cost of structural repairs:
-
-- **Crawl Space Debris Removal, Mold Remediation & Encapsulation:** $3,800
-- **Temporary Structural Hydraulic Jacking & Heavy Beam Shoring:** $7,500
-- **Replacement of 18 Linear Feet of Heavy Heart-Pine Center Girder:** $8,900
-- **Sistering 8 Structural Floor Joists & Rebuilding Subfloor Framing:** $6,400
-- **Rebuilding 4 Crumbling Brick Crawl Space Masonry Piers:** $4,200
-- **Full Soil Perimeter Liquid Termiticide Injection (Termidor SC):** $2,100
-- **Restoration of Original Quartersawn White Oak Hardwood Flooring:** $5,800
-- **City of Little Rock Historic District Building Permits & Engineering:** $1,800
-
-**Total Out-of-Pocket Restoration Cost: $40,500**
-
-Had Thomas and Claire requested full historical treatment invoices and required the removal of crawl space insulation during their inspection period, they could have negotiated a $35,000 repair credit prior to closing.
-
-## Frequently Asked Questions about Termites in Little Rock
-
-### 1. Are termites common in Little Rock, Arkansas?
-Yes. Central Arkansas has high subterranean termite pressure due to warm temperatures, heavy annual rainfall, and dense river valley vegetation. Both Eastern Subterranean and Formosan termites cause structural damage in the region.
-
-### 2. Is a seller required to disclose termites under Arkansas real estate law?
-While Arkansas follows the common law doctrine of *caveat emptor*, sellers who complete the standard AREC Seller Property Disclosure form must answer truthfully regarding known active infestations, past damage, chemical treatments, and active termite bonds.
-
-### 3. What is an Arkansas Wood Destroying Insect (WDI) report?
-A WDI report is an official inspection document prepared by a pest control applicator licensed by the Arkansas State Plant Board. It identifies visible evidence of termites, wood-boring beetles, and carpenter ants, as well as inaccessible areas of the home.
-
-### 4. Does standard homeowners insurance cover termite damage in Arkansas?
-No. Standard homeowner insurance policies in Arkansas exclude termite and insect damage from coverage, deeming wood-destroying insect prevention a routine homeowner maintenance responsibility.
+### Does Arkansas homeowners insurance cover termite damage?
+No. Standard Arkansas homeowners insurance policies exclude wood-destroying insect damage as a preventable maintenance issue, leaving homeowners responsible for 100% of out-of-pocket extermination and structural carpentry unless covered by an active, transferable repair termite bond or a successful legal recovery.
