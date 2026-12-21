@@ -1,116 +1,138 @@
 ---
-title: "The Ultimate Guide to Spotting Termite Damage in Santa Ana Real Estate Disclosures"
-description: "Learn how to detect hidden termite damage in Santa Ana real estate disclosures. Understand California Transfer Disclosures, Orange County WDO reports, and protect your home."
+title: "Termites in Santa Ana, CA: TDS/SPQ Disclosures, Section 1 WDO Reports & Credits"
+description: "Buying a home in Santa Ana, CA? Audit California TDS/SPQ termite disclosures, SPCB Section 1 WDO reports, drywood risks & $5k–$45k repair credits."
 pubDate: "Aug 21 2026"
+updatedDate: "Dec 21 2026"
 heroImage: "../../assets/red_flags_hero.jpg"
 ---
 
-Local real estate attorneys and buyer's brokers regularly see how buyers navigate buyers entering one of Southern California's most historic and diverse property markets. From the stately historic homes of Floral Park and French Park to post-war single-story homes in Washington Square, Santa Ana features exceptional architectural heritage. However, that vintage timber construction also makes the city an active hotspot for wood-destroying organisms.
+Missing a buried **"Further Inspection"** disclaimer inside an Orange County **Structural Pest Control Board (SPCB) Branch 3 Wood-Destroying Pests and Organisms (WDO) Report**—or signing off on a seller's localized spot-treatment receipt on the **California Transfer Disclosure Statement (TDS)** and **Seller Property Questionnaire (SPQ)** before your **10-to-17-day C.A.R. inspection contingency** expires—regularly hits Santa Ana homebuyers with **$5,000 to $45,000+ in uninsured structural framing, tent fumigation, and dry-rot reconstruction costs**.
 
-In Orange County's warm coastal basin, termite infestations are an ongoing certainty rather than an isolated incident. Western Drywood Termites attack exterior fascia boards, exposed rafters, and window framing from the air, while Western Subterranean Termites silently enter from below ground through perimeter foundation cracks. Understanding California's comprehensive statutory disclosure laws and knowing how to interpret pest inspection reports are critical to ensuring your historic or modern home does not harbor severe hidden damage.
+Across Santa Ana's diverse housing stock—from 1920s Spanish Colonial Revival and Craftsman estates in **Floral Park, French Park, and Washington Square** to mid-century slab tracts in **Park Santiago, Riverview, and South Coast Metro**—warm inland basin temperatures and year-round landscape irrigation keep both **Western Drywood Termites** and **Western Subterranean Termites** active twelve months a year. Catching cross-PDF disclosure contradictions *before* removing contingencies costs a fraction of post-close non-disclosure disputes, where hiring a real estate litigation or termite damage lawyer can easily consume **$15,000 to $50,000+ in legal fees** just to prove a seller had actual knowledge of concealed framing decay.
 
-## The Hidden Threat: Termite Infestations in Santa Ana
+---
 
-Santa Ana's unique geographic position—experiencing warm inland valley temperatures tempered by marine layer moisture—creates ideal conditions for wood-destroying pests.
+## Why Santa Ana Homes Face Dual Drywood & Subterranean Termite Pressure
 
-### Why Santa Ana's Climate and Architecture Foster Termite Colonies
+Santa Ana sits in central Orange County along the Santa Ana River alluvial basin, where marine layer humidity meets hot late-summer and autumn Santa Ana wind events. That climate allows two biologically distinct termite species—plus fungal dry rot—to attack the same home from the roofline and the soil simultaneously.
 
-Multiple regional and architectural elements make Santa Ana properties particularly susceptible to structural termite decay:
-- **Warm Microclimates and Late-Summer Swarming:** Santa Ana regularly experiences extended dry summer heat and warm autumn Santa Ana wind conditions. High temperatures between August and November trigger massive swarming flights of **Western Drywood Termites (*Incisitermes minor*)**, which enter structures through unsealed exterior eaves, attic dormers, and decorative wood scrollwork.
-- **Urban Landscape Moisture and Subterranean Colonies:** Heavy residential garden watering, legacy mature shade trees, and dense alluvial soils along the Santa Ana River basin sustain large populations of **Western Subterranean Termites (*Reticulitermes hesperus*)**.
-- **Historic Architectural Gems in Floral Park, French Park, and Washington Square:** Homes built between the 1880s and 1930s feature original old-growth Douglas fir and redwood framing, raised crawl space foundations, and elaborate wooden architectural features (corbels, exposed rafter tails, and decorative siding) that provide abundant cellulose food sources.
-- **Mid-Century Post-and-Beam and Stucco Tracts:** Neighborhoods developed between the 1940s and 1960s often feature direct earth-to-wood stucco weep screed contact, unsealed slab expansion joints, and wooden patio pergolas directly attached to main roof structures.
+### Wood-Destroying Threats Commonly Flagged in Santa Ana WDO Reports
 
-Because drywood termites hollow out upper roof trusses while subterranean termites consume mudsills and floor joists from below, Santa Ana properties frequently suffer from simultaneous multi-species infestations.
+1. **Western Drywood Termites (*Incisitermes minor*):** Drywood termites require zero soil contact or plumbing leaks. Between August and November, winged swarmers enter unscreened attic vents, exposed redwood rafter tails, decorative corbels, and wooden window trim. Colonies excavate smooth galleries across structural grain and kick out distinctive six-sided fecal pellets (**frass**) through pinhole openings—often remaining undetected inside plaster-and-lath ceilings until joists sag.
+2. **Western Subterranean Termites (*Reticulitermes hesperus*):** Subterranean colonies live underground in irrigated alluvial soil and construct pencil-thin earthen mud tubes across concrete stem walls, brick piers, and garage expansion joints to reach perimeter mudsills and wall framing.
+3. **Wood-Decaying Fungi (Dry Rot):** Under California SPCB rules, **Section 1** also encompasses active fungal decay triggered by leaking stall shower pans, failed stucco weep screeds buried below flowerbed grade, and water-damaged Spanish tile roof eaves. In pre-1950 Santa Ana homes, concealed dry rot frequently multiplies a $3,500 termite fumigation into a $20,000+ structural rebuild.
 
-### The Biology and Mechanics of Southern California Termite Activity
+### Santa Ana Neighborhood Termite & Disclosure Risk Profile
 
-Homebuyers must understand the destruction mechanisms of the two dominant species:
-1. **Western Drywood Termites (*Incisitermes minor*):** These termites do not need contact with soil or external water supplies; they extract all necessary moisture from ambient humidity and structural wood. Swarming reproductives enter attics and wall voids, excavating wide galleries across timber grain and ejecting distinctive six-sided fecal pellets (frass) through microscopic kick-out holes.
-2. **Western Subterranean Termites (*Reticulitermes hesperus*):** Subterranean colonies nest underground and construct earthen mud tubes over concrete stem walls and brick piers to reach wooden mudsills. They eat wood along the softer springwood grain, leaving hollowed timber containing dried soil deposits.
+| Santa Ana Neighborhood | Dominant Housing Stock | Primary Termite & Disclosure Vulnerability |
+| :--- | :--- | :--- |
+| **Floral Park, French Park & Historic Downtown** | 1890s–1930s Spanish Colonial Revival, Victorian & Craftsman homes | Raised crawlspaces, original Douglas fir mudsills, exposed decorative rafter tails, lath-and-plaster walls concealing drywood colonies, and historic preservation permit requirements for exterior trim rebuilds. |
+| **Washington Square & Park Santiago** | 1920s–1950s bungalows & mid-century single-story residences | Low-clearance perimeter crawlspaces, detached wood garages with prior localized spot treatments, and unsealed brick porch steps inviting subterranean mud tubes. |
+| **Riverview, West Floral Park & Morrison Park** | 1950s–1960s ranch & slab-on-grade tract homes | Alluvial Santa Ana River basin soil moisture, concrete slab expansion joints, stucco weep screeds in direct earth-to-wood contact, and attached wood patio covers tied into main fascia boards. |
+| **South Coast Metro & Sandpointe** | 1970s–2000s townhomes, condos & stucco PUDs | Shared HOA attic fire-walls allowing drywood spread between units, balcony ledger dry-rot flashing failures, and HOA reserve funding gaps for community-wide tenting. |
 
-Because drywood termites live deep inside attic beams and wall cavities without causing visible surface damage for years, severe structural weakening often remains hidden behind plaster and drywall until whole-structure tent fumigation or structural replacement is needed.
+---
 
-<div style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-left: 4px solid #16a34a; padding: 1.5rem; border-radius: 0 8px 8px 0; margin: 2rem 0; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);">
-  <h4 style="margin-top: 0; color: #166534; font-size: 1.1rem; font-weight: 700;">Tired of manually reading 200-page disclosures?</h4>
-  <p style="margin-bottom: 0; color: #15803d; font-size: 1rem;">Let <strong style="color: #166534;">DisclosurePro AI</strong> scan your documents for hidden termite damage, structural issues, and unpermitted work in 10 seconds. <a href="/download" style="color: #16a34a; font-weight: 700; text-decoration: underline;">Try it free today.</a></p>
-</div>
+## California Termite Disclosure Laws: TDS, SPQ & SPCB Section 1 Reports
 
-## California Real Estate Disclosure Laws: What Santa Ana Buyers Must Know
+Under **California Civil Code §§ 1102 et seq.**, residential sellers in Santa Ana must deliver a statutory **Real Estate Transfer Disclosure Statement (TDS)** disclosing all known material defects, structural damage, water intrusion, and past pest issues. Most Orange County purchase contracts pair the TDS with the **C.A.R. Seller Property Questionnaire (SPQ)**—which asks targeted yes/no questions about past or present wood-destroying organisms, chemical treatments, and pest reports in the seller's possession—plus the **Agent Visual Inspection Disclosure (AVID)** completed by both agents.
 
-California enforces robust consumer disclosure protections under **California Civil Code §§ 1102 et seq.** In Orange County residential transactions, sellers must deliver standard statutory disclosure packets and detailed wood-destroying insect reports.
+For a line-by-line audit of California statutory disclosures, exemptions, and buyer rescission rights, review our [California TDS and SPQ disclosure guide](/blog/california-tds-spq-disclosure-guide/).
 
-### Key California Disclosure Documents
+### Decoding SPCB Branch 3 Section 1, Section 2 & Further Inspection Findings
 
-When purchasing real estate in Santa Ana, buyers should examine three critical disclosure instruments:
-- **Real Estate Transfer Disclosure Statement (TDS):** Mandated by Cal. Civ. Code § 1102.6, the TDS requires sellers to disclose known material defects, past pest treatments, roof leaks, and unpermitted structural alterations.
-- **Seller Property Questionnaire (SPQ):** A California Association of Realtors (CAR) standard disclosure where sellers must answer specific yes/no questions regarding known insect infestations, prior termite treatments, and ongoing pest control contracts.
-- **Structural Pest Control Board (SPCB) Inspection Report (WDO Report):** Prepared by a licensed California Branch 3 pest control operator under Cal. Bus. & Prof. Code § 8516. The SPCB report is separated into two vital categories:
-  - **Section 1 Findings:** Active infestations, live drywood/subterranean termites, active wood-boring beetles, or active fungal dry rot requiring immediate remediation.
-  - **Section 2 Findings:** Conditions deemed conducive to future infestation (e.g., plumbing leaks, earth-to-wood contact, cellulose debris in crawl spaces, faulty roof flashings).
+Under **California Business & Professions Code § 8516**, only a pest control operator licensed in **Branch 3** by the **California Structural Pest Control Board (SPCB)** may issue an official WDO report. Every Santa Ana buyer must separate findings into three buckets:
 
-### What California Sellers Reveal vs. Conceal
+- **Section 1 (Active Infestation, Active Fungus & Existing Damage):** Live drywood or subterranean termites, wood-boring beetles, active wood-decaying fungus, and visible wood damage caused by those organisms. Section 1 is the primary repair-credit benchmark, and FHA/VA lenders typically mandate Section 1 clearance before funding.
+- **Section 2 (Conducive Conditions):** Defects likely to trigger future infestation or rot—such as soil piled over stucco weep screeds, earth-to-wood patio posts, leaking exterior hose bibs, or cellulose debris left in a crawlspace.
+- **Further Inspection (Inaccessible & Obstructed Areas):** Spaces the Branch 3 inspector could not visually probe, including tiled stall showers lacking subarea access, glued hardwood over slabs, seller-packed garages, or low-clearance attic bays. **Five-figure structural surprises almost always hide inside "Further Inspection" paragraphs**, where no repair dollar figure is quoted until walls or subfloors are opened.
 
-While California law requires honest disclosure of all known material facts affecting property value and desirability, sellers frequently minimize past infestations through vague or incomplete phrasing:
-- *"Attic eaves spot treated in 2023; pest clearance issued"* (concealing that localized chemical sprays were applied instead of whole-structure tent fumigation, leaving active colonies inside inaccessible rafters).
-- *"Replaced decorative wood trim on front porch gables"* (masking that drywood termites had hollowed out the underlying load-bearing support beam).
-- *"Property sold AS-IS; buyer to verify all conditions"* (under California law, an AS-IS clause does not excuse a seller from liability for intentional non-disclosure of known latent structural defects).
+Learn how Orange County buyers allocate treatment costs and lender clearance conditions in our [California Section 1 vs. Section 2 termite report guide](/blog/section-1-vs-section-2-termite-report-california/).
 
-## The Manual Review Problem: Red Flags in Massive Documentation
+---
 
-In a typical Santa Ana purchase transaction, the total disclosure package routinely exceeds 250 pages. This thick dossier includes:
-- The California TDS, SPQ, and Agent Visual Inspection Disclosures (AVID)
-- SPCB WDO reports with multi-page diagrammatic wood damage maps
-- Natural Hazard Disclosure (NHD) reports (detailing seismic fault and liquefaction zones)
-- General home inspection reports, roof certifications, and sewer line video logs
-- City of Santa Ana historical building permits and code compliance archives
+<aside class="mid-article-cta" aria-label="Scan your Santa Ana TDS SPQ and Section 1 WDO PDF with DisclosurePro AI">
+  <h3>Reviewing a Santa Ana TDS, SPQ &amp; Section 1 WDO Packet Right Now?</h3>
+  <p>Upload your 200+ page Orange County disclosure packet, SPCB Branch 3 WDO report, roof certification, and general inspection PDF to <strong>DisclosurePro AI</strong>—spot buried Further Inspection traps, cross-PDF contradictions, and realistic repair credits in 10 seconds (1st property free).</p>
+  <div class="mid-article-cta-buttons">
+    <a href="https://play.google.com/store/apps/details?id=ai.disclosurepro.app" target="_blank" rel="noopener noreferrer" class="mid-cta-btn-play" data-gtag-event="play_store_click" data-gtag-label="blog_mid_cta_google_play">Get Free App on Google Play 🚀</a>
+    <a href="/download" class="mid-cta-btn-web" data-gtag-event="blog_cta_click" data-gtag-label="blog_mid_cta_ios_web">iPhone &amp; Web Upload &rarr;</a>
+  </div>
+</aside>
 
-### The Risk of Missing Obscured Pest Warnings
+---
 
-Critical warnings about termite damage are frequently buried in technical commentary:
-- A pest inspector might write in the SPCB report limitations: *"Attic storage decking and ductwork obstruct access to north eaves; inspection deemed inaccessible."* If you do not require a follow-up accessible inspection, you might inherit extensive attic truss damage.
-- An SPQ note stating *"routine pest maintenance performed annually"* may obscure previous chemical spot treatments that failed to stop an active drywood colony.
+## Cross-PDF Contradictions & Seller Minimization Tactics in Santa Ana
 
-Manually cross-checking hundreds of pages while managing strict contractual contingency timeframes creates significant risk for homebuyers.
+A typical Santa Ana escrow delivers 200 to 350 pages across the TDS, SPQ, AVIDs, Natural Hazard Disclosure (NHD), general home inspection, sewer scope, and SPCB WDO report. Sellers rarely deny past pest activity outright; instead, material risks slip through via mismatched phrasing across separate PDFs:
 
-## Financial Impact: A Santa Ana Neighborhood Case Study
+- **SPQ notes *"Localized spot treatment on eaves and detached garage in 2023; Section 1 cleared."***
+  **SPCB WDO Diagram & Attic Notes reveal:** Drywood frass pellets reappear along inaccessible attic rafters above lath-and-plaster bedrooms—proving orange-oil or foam spot treatment missed interior framing colonies that require whole-structure **Vikane (sulfuryl fluoride) tent fumigation**.
+- **TDS checks "No" to active structural defects and lists *"Porch gable wood trim replaced & painted."***
+  **General Home Inspection (Page 41) flags:** *"Elevated moisture meter readings (>24%) and soft framing beneath freshly painted front porch beam; heavy seller storage blocks adjacent crawlspace access."*
+- **Purchase contract includes an "As-Is" clause.**
+  Under California Civil Code § 1102 and established common law, an "As-Is" clause waives a seller's duty to make repairs—it **never** immunizes a seller against fraud or intentional concealment of known latent termite damage.
 
-To understand how overlooked termite disclosures can lead to financial devastation, consider this realistic scenario from Santa Ana's historic **Floral Park** neighborhood.
+Instead of manually cross-referencing 250+ pages of TDS/SPQ answers against buried inspector disclaimers before your inspection contingency expires, [scan your disclosure packet free with DisclosurePro AI](/download) to flag contradictions and jump straight to exact PDF page citations in 10 seconds.
 
-### The Floral Park Period Revival Disaster
+---
 
-Julian and Megan purchased a 1928 Spanish Colonial Revival home in Floral Park for ,000. The seller completed the California TDS and SPQ, marking "No" to active infestations, but noting: *"Localized chemical spot treatment performed on detached garage and south roof eaves in 2023; Section 1 clearance obtained."*
+## Santa Ana Termite Treatment & Structural Repair Cost Breakdown
 
-During their standard inspection contingency period, Julian and Megan reviewed the seller's clear pest certification. Because the home featured original lath-and-plaster walls, dark hardwood beams, and fresh exterior paint, the general home inspector saw no obvious exterior mud tubes or frass piles and did not insist on structural probing. Julian and Megan waived their inspection contingencies.
+Standard California homeowners insurance excludes termite infestation and gradual fungal dry rot. Use these realistic Orange County contractor ranges when pricing a **C.A.R. Request for Repair (Form RR)** or pre-close credit:
 
-Ten months later, during winter rains, the master bedroom plaster ceiling developed a noticeable sag. When a structural engineer and master pest inspector opened the ceiling, they discovered that Western Drywood Termites had consumed the interior of five main ceiling joists, the ridge beam, and the structural top plates. The 2023 spot treatment had only addressed exterior eaves, leaving the primary drywood colony active within the attic frame.
+| Inspection, Treatment, or Structural Repair Item | Typical Santa Ana / Orange County Cost Range |
+| :--- | :--- |
+| **SPCB Branch 3 WDO Termite Inspection Report** | $115 – $225 |
+| **Localized Drywood Spot Treatment (Termidor Foam / Orange Oil / Borate)** | $950 – $2,200 |
+| **Sub-Slab & Perimeter Subterranean Trenching (Termidor HE Barrier)** | $1,800 – $3,600 |
+| **Whole-Structure Vikane Tent Fumigation (1,600–2,500 sq ft Home)** | $2,800 – $5,400 |
+| **Section 1 Eave, Fascia & Decorative Trim Dry-Rot Replacement** | $2,800 – $8,500 |
+| **Stall Shower Pan Replacement & Subfloor Fungus Rebuild** | $6,800 – $14,500 |
+| **Raised-Foundation Mudsill, Rim Joist & Porch Beam Reconstruction** | $8,500 – $22,000 |
+| **Spanish Tile Roof Batten, Rafter & Ridge Beam Structural Repair** | $12,000 – $28,000 |
+| **Historic Preservation Plan Review & City of Santa Ana Permits** | $1,800 – $4,200 |
+| **Major Multi-Elevation Drywood + Dry-Rot Structural Restoration** | **$25,000 – $45,000+** |
 
-### Itemized Out-of-Pocket Repair Costs
+---
 
-Because the purchase agreement was executed as-is and the seller claimed they believed the 2023 spot treatment had provided full remediation, Julian and Megan were forced to pay for structural restoration out of pocket:
+## Repair Credit Negotiation Strategy & Floral Park Case Study
 
-- **Whole-Structure Structural Sulfuryl Fluoride Fumigation (Tenting):** ,100
-- **Historic Preservation Plan Review & City of Santa Ana Building Permits:** ,400
-- **Hydraulic Shoring & Temporary Load-Bearing Ceiling Jacking:** ,800
-- **Replacement of Spanish Tile Roof Battens, Rafters, & Ridge Beam:** ,500
-- **Rebuilding Second-Floor Wall Top Plates & Structural Framing:** ,600
-- **Lath-and-Plaster Restoration & Historic Texture Matching:** ,200
-- **Attic Insulation Sanitization, Replacement, & Painting:** ,500
+Letting a seller "clear Section 1" with their own lowest-bid vendor frequently backfires when a contractor installs cosmetic wood filler over compromised rafters or applies localized sprays instead of tent fumigation. Whenever your lender allows, negotiate **named-vendor Section 1 fumigation clearance plus a buyer-controlled closing credit** for structural framing and plaster work.
 
-**Total Out-of-Pocket Cost: ,100**
+### Floral Park 1928 Spanish Colonial Revival Case Study (Verified Math)
 
-Had Julian and Megan scrutinized the 2023 spot treatment disclosure and demanded whole-structure tent fumigation or acoustic/fiber-optic probing prior to contingency removal, they could have required the seller to complete repairs or negotiated a ,000 price reduction.
+Consider buyers under contract on a **$1,185,000** 1928 Spanish Colonial Revival home in **Floral Park**. The seller's SPQ marked "No" to active termites but noted *"localized spot treatment on detached garage and south eaves in 2023."* During their 10-day inspection contingency, the buyers ordered an independent SPCB Branch 3 inspection and invasive attic probing after spotting a "Further Inspection" note over the master bedroom plaster ceiling. The independent inspection uncovered active Western Drywood colonies inside five ceiling joists and the ridge beam, plus subterranean mud tubes along the perimeter stem wall:
 
-## Frequently Asked Questions about Termites in Santa Ana
+| Verified Section 1 Treatment & Structural Scope | Itemized Estimate |
+| :--- | :--- |
+| **Whole-Structure Vikane (Sulfuryl Fluoride) Tent Fumigation (2,250 sq ft + Garage)** | $3,800 |
+| **Sub-Perimeter Subterranean Termidor HE Trenching & Stem-Wall Injection** | $2,400 |
+| **Hydraulic Shoring & Temporary Load-Bearing Ceiling Jacking** | $4,600 |
+| **Replacement of Spanish Tile Roof Battens, 5 Ceiling Joists & Ridge Beam** | $14,800 |
+| **Second-Floor Wall Top Plates & Perimeter Mudsill Structural Framing Rebuild** | $8,400 |
+| **Historic Lath-and-Plaster Ceiling Restoration & Texture Matching** | $5,200 |
+| **City of Santa Ana Historic Plan Review, Permits & Attic Insulation Replacement** | $2,900 |
+| **Total Verified Restoration & Clearance Cost** | **$42,100** |
 
-**1. Is tent fumigation required for drywood termites in Santa Ana?**
-Tenting with sulfuryl fluoride gas is the only method proven to eliminate 100% of drywood termites throughout an entire structure. Localized spot treatments (chemical foam, heat, or orange oil) only kill termites in the immediate treated area, leaving colonies in inaccessible rafters untouched.
+Armed with page-cited WDO photos and licensed contractor bids, the buyers structured a clean **C.A.R. Request for Repair**: seller-funded pre-close tent fumigation and subterranean treatment (**$6,200** total, documented with an official **SPCB Notice of Work Completed**) plus a **$35,900** closing credit / purchase price reduction so the buyers' own historic restoration contractor completed the **$35,900** framing, plaster, and permitting scope after closing. Before drafting your request, [run a 10-second AI contradiction check on your inspection bids](/download) and pair those citations with tested clauses from our [repair credit addendum negotiation guide](/blog/how-to-write-repair-credit-addendum-after-inspection/).
 
-**2. Are sellers in Santa Ana required to pay for Section 1 termite repairs?**
-Under standard California Association of Realtors purchase contracts, sales are "as-is" unless negotiated otherwise. While VA and FHA lenders may require Section 1 clearance before approving a mortgage, sellers are not legally required to pay for repairs unless agreed upon in the purchase contract.
+### Pre-Close AI Audit vs. Hiring a Santa Ana Termite Damage Lawyer After Closing
 
-**3. What is the difference between Section 1 and Section 2 on a California pest report?**
-Section 1 items represent active infestations (live termites, mud tubes, or active dry rot) requiring immediate remediation. Section 2 items are preventative warnings (such as earth-to-wood contact or plumbing leaks) that could lead to infestations if not corrected.
+If you discover hidden termite devastation *after* closing in Orange County, pursuing the seller requires proving **actual knowledge**—often via subpoenaed pest-company service logs, prior WDO filings with the SPCB, or contractor invoices—while navigating mandatory **C.A.R. mediation and arbitration clauses** that can cost **$15,000 to $50,000+ in attorney and expert-witness fees**. Review the evidence standards and statutory hurdles in our [seller disclosure fraud and nondisclosure remedies guide](/blog/seller-disclosure-fraud-nondisclosure-remedies/). *(Educational note: This guide is for informational due-diligence purposes only and is not legal advice; consult a licensed California real estate attorney regarding active post-close legal claims.)*
 
-**4. How often should a Santa Ana homeowner have their property inspected for termites?**
-Given the high prevalence of drywood and subterranean termites in Orange County, homeowners should schedule a professional structural pest inspection every 2 to 3 years.
+---
+
+## Frequently Asked Questions About Termites in Santa Ana, CA
+
+### Is tent fumigation required for drywood termites in Santa Ana?
+Whole-structure fumigation with sulfuryl fluoride (Vikane) is the only treatment proven to eliminate 100% of Western Drywood Termite colonies inside inaccessible lath-and-plaster walls, ceiling joists, and roof rafters. Localized spot treatments (foam, heat, or orange oil) only kill pests in directly accessible galleries and routinely leave hidden attic colonies active.
+
+### Who pays for Section 1 termite repairs when buying a house in Santa Ana?
+Under standard California Association of Realtors (C.A.R.) purchase agreements, Section 1 termite clearance is **100% negotiable** unless a buyer's VA or FHA lender mandates active-infestation clearance before funding. Buyers commonly negotiate seller-paid fumigation prior to closing combined with a closing credit for structural wood replacement.
+
+### When should you hire a Santa Ana termite damage lawyer?
+Consult a licensed California real estate litigation attorney if you discover major structural termite damage after closing **and** uncover objective evidence the seller or agent concealed known issues—such as an undisclosed prior SPCB WDO report, freshly painted-over frass holes, or pest-company invoices predating the sale. Because litigation and C.A.R. arbitration are expensive and uncertain, auditing disclosures *before* waiving contingencies remains far more cost-effective.
+
+### What is the difference between Section 1, Section 2, and Further Inspection on a California WDO report?
+**Section 1** documents active live infestations (termites or beetles), active wood-decaying fungus (dry rot), and existing structural wood damage. **Section 2** flags conducive conditions (like earth-to-wood contact or leaking plumbing) likely to cause future infestation. **Further Inspection** marks obstructed or inaccessible areas that carry unquoted repair risk until opened and examined.
