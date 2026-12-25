@@ -1,116 +1,137 @@
 ---
-title: "The Ultimate Guide to Spotting Termite Damage in Stockton Real Estate Disclosures"
-description: "Learn how to detect hidden termite damage in Stockton real estate disclosures. Master California Transfer Disclosures, San Joaquin County WDO reports, and protect your home."
+title: "Stockton, CA Termite Inspections & Disclosures: Section 1 WDO, TDS/SPQ & Credits"
+description: "Buying in Stockton, CA? Audit California TDS/SPQ termite disclosures, SPCB Section 1 vs. Section 2 WDO reports, Delta drywood risks & $5k–$45k credits."
 pubDate: "Aug 21 2026"
+updatedDate: "Dec 25 2026"
 heroImage: "../../assets/red_flags_hero.jpg"
 ---
 
-As an experienced California real estate attorney and active broker representing buyers across Stockton, San Joaquin County, and the Central Valley, I regularly guide clients through one of the region's most architecturally diverse and competitive housing markets. From the stately historic homes of the Magnolia Historic District and the tree-lined streets of the Miracle Mile to modern master-planned communities in Brookside and Spanos Park, Stockton offers exceptional residential opportunities.
+Missing a buried **"localized spot treatment"** note on a California **Transfer Disclosure Statement (TDS)** or skimming past an **"inaccessible attic eaves"** exclusion on a **Structural Pest Control Board (SPCB) Wood-Destroying Organism (WDO) Report** before your **17-day CAR investigation contingency** expires routinely costs Stockton and San Joaquin County homebuyers **$5,000 to $45,000+ in uninsured fumigation and structural framing repairs**.
 
-However, Stockton's unique geographic setting—where the San Joaquin River Delta's high water tables and dense canal networks meet intense Central Valley summer heat—makes the city an active hotspot for wood-destroying organisms. In San Joaquin County, properties face simultaneous pressure from airborne drywood termites attacking roof eaves and subterranean termites invading foundation mudsills. Navigating California's statutory disclosure framework and knowing how to decode Structural Pest Control Board reports are indispensable steps to protecting your financial investment.
+Stockton sits at the collision point of intense Central Valley summer heat (95°F–105°F+) and high water tables along the **San Joaquin River Delta**, **Calaveras River**, and **Smith Canal**. That microclimate forces properties across the **Magnolia Historic District**, **Miracle Mile**, **Lincoln Village**, and **Brookside** to battle simultaneous attacks from **Western Drywood Termites** hollowing out upper roof trusses and **Western Subterranean Termites** invading foundation mudsills from below. Catching cross-PDF disclosure contradictions *before* you waive contingencies protects your closing budget far more effectively than hiring a Stockton real estate or termite damage lawyer after closing—where proving intentional seller concealment routinely runs **$15,000 to $50,000+** in legal and structural expert fees. *(Educational note from the DisclosurePro Real Estate Research Team: this guide provides real estate due-diligence education, not legal advice; consult a licensed California real estate attorney regarding active contract or post-close legal disputes.)*
 
-## The Hidden Threat: Termite Activity in Stockton and San Joaquin County
+---
 
-Stockton's inland delta environment creates a distinct microclimate where abundant groundwater and high summer temperatures foster multi-species termite populations.
+## Why Stockton's Delta Microclimate Fuels Dual-Species Termite Damage
 
-### Why Stockton's Delta Climate and Architecture Foster Termite Infestations
+Unlike coastal California markets dominated primarily by one pest profile, San Joaquin County's inland Delta moisture and hot late-summer thermals sustain aggressive populations of two structurally destructive species:
 
-Several local factors make Stockton properties especially vulnerable to wood-destroying organisms:
-- **Central Valley Heat and Delta Moisture:** Stockton experiences summer temperatures frequently exceeding 95°F, coupled with elevated ambient humidity from the Sacramento-San Joaquin River Delta and surrounding agricultural waterways. These conditions trigger large swarming flights of **Western Drywood Termites (*Incisitermes minor*)** in late summer and autumn.
-- **High Delta Water Tables and Subterranean Colonies:** Constant soil moisture along the Calaveras River and Smith Canal sustains massive colonies of **Western Subterranean Termites (*Reticulitermes hesperus*)**.
-- **Historic Architecture in the Magnolia District and Miracle Mile:** Built between the 1890s and 1940s, Stockton's historic Craftsman bungalows, Queen Anne Victorians, and Tudor Revivals feature extensive old-growth timber framing, raised crawl spaces, and decorative exterior wood elements (corbels, exposed rafter tails, and wood siding) that provide prime food for pests.
-- **Post-War and Modern Slab Homes in Lincoln Village and Brookside:** Single-story ranch homes and modern two-story properties utilize slab-on-grade foundations where plumbing penetrations, concrete settlement fissures, and attached wooden patio covers create hidden pathways for subterranean entry.
+1. **Western Drywood Termites (*Incisitermes minor*):** Live entirely inside dry structural lumber—attic rafters, roof eaves, barge boards, and wall framing—without needing soil contact. Reproductives swarm during hot late-summer and autumn afternoons, excavating wide galleries across timber grain and pushing six-sided fecal pellets (frass) through pinpoint kick-out holes.
+2. **Western Subterranean Termites (*Reticulitermes hesperus*):** Nest below grade in moist Delta alluvial clay along canal corridors and irrigated yards. Workers build earthen mud shelter tubes over concrete stem walls, raised-foundation piers, and slab-on-grade expansion joints to reach wood mudsills, subfloors, and lower wall plates.
 
-Because drywood termites hollow out upper roof trusses while subterranean termites consume mudsills and floor joists from below, Stockton properties frequently suffer from simultaneous multi-species infestations.
+### Stockton Neighborhood Termite & Disclosure Risk Profile
 
-### The Biology and Mechanics of Central Valley Termites
+| Stockton Neighborhood | Dominant Housing & Foundation Stock | Primary Termite & Disclosure Vulnerability |
+| :--- | :--- | :--- |
+| **Magnolia Historic District & University Area** | 1890s–1930s Queen Anne Victorians, Craftsman bungalows & Tudor Revivals | Raised pier-and-beam crawlspaces with old-growth timber framing, exposed rafter tails, wood siding, and multi-layer paint hiding drywood kick-out holes and subterranean mud tubes. |
+| **Miracle Mile & Pacific Corridor** | 1920s–1950s Spanish Revival, stucco & raised-foundation cottages | Original stucco skirts extending near soil grade, damp perimeter crawlspace sills, aging plumbing leaks triggering Section 1 fungal dry rot, and unpermitted rear patio enclosures. |
+| **Lincoln Village & Sherwood Manor** | 1950s–1970s mid-century ranch homes (mixed slab & raised foundations) | Subterranean entry through slab plumbing penetrations and attached wooden patio covers; attic ductwork and stored items creating "inaccessible area" exclusions on WDO diagrams. |
+| **Brookside, Spanos Park & North Stockton** | 1990s–2020s two-story stucco slab-on-grade subdivisions | Expansive Delta clay settlement hairline cracks in perimeter slabs, irrigated flower beds mounded against stucco weep screeds, and drywood colonies entering south-facing fascia boards. |
 
-Homebuyers must understand the destruction mechanisms of the two dominant species:
-1. **Western Drywood Termites (*Incisitermes minor*):** These insects live entirely inside dry structural wood without requiring soil contact or external moisture. Swarming reproductives enter attics and wall voids, excavating wide galleries across timber grain and ejecting distinctive six-sided fecal pellets (frass) through microscopic kick-out holes.
-2. **Western Subterranean Termites (*Reticulitermes hesperus*):** Subterranean colonies nest underground and construct earthen mud tubes over concrete stem walls and foundation piers to reach wooden mudsills. They consume timber along the softer springwood grain, leaving hollowed timber packed with dried mud deposits.
+---
 
-Because drywood termites live deep inside attic rafters and wall cavities without causing visible exterior damage for years, severe structural weakening often remains hidden behind plaster and drywall until whole-structure tent fumigation or structural replacement is needed.
+## California Termite Disclosure Laws: TDS, SPQ & SPCB Section 1 vs. Section 2 WDO
 
-<div style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-left: 4px solid #16a34a; padding: 1.5rem; border-radius: 0 8px 8px 0; margin: 2rem 0; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);">
-  <h4 style="margin-top: 0; color: #166534; font-size: 1.1rem; font-weight: 700;">Tired of manually reading 200-page disclosures?</h4>
-  <p style="margin-bottom: 0; color: #15803d; font-size: 1rem;">Let <strong style="color: #166534;">DisclosurePro AI</strong> scan your documents for hidden termite damage, structural issues, and unpermitted work in 10 seconds. <a href="/download" style="color: #16a34a; font-weight: 700; text-decoration: underline;">Try it free today.</a></p>
-</div>
+Under **California Civil Code §§ 1102 et seq.** and **Cal. Bus. & Prof. Code § 8516**, Stockton homebuyers receive one of the most detailed statutory disclosure packages in the country—provided you know how to audit the exact language across all three core documents (covered statewide in our [California TDS and SPQ disclosure guide](/blog/california-tds-spq-disclosure-guide/)):
 
-## California Real Estate Disclosure Laws: What Stockton Buyers Must Know
+- **Real Estate Transfer Disclosure Statement (TDS):** Mandated by Cal. Civ. Code § 1102.6, requiring sellers to disclose known material defects, structural damage, prior roof/plumbing leaks, and unpermitted modifications.
+- **Seller Property Questionnaire (SPQ):** Standard CAR form asking targeted questions about known wood-destroying insects, prior pest treatments, chemical spot sprays, active service warranties, and structural wood repairs.
+- **SPCB Branch 3 Wood-Destroying Organism (WDO) Inspection Report:** Issued by a California Structural Pest Control Board licensed inspector and split into two legally distinct findings (see our deep-dive [Section 1 vs. Section 2 California termite report guide](/blog/section-1-vs-section-2-termite-report-california/)):
+  - **Section 1 Findings:** Active live drywood or subterranean termites, wood-boring beetles, or active fungal dry rot requiring immediate corrective action.
+  - **Section 2 Findings:** Conducive conditions likely to trigger future infestations—such as earth-to-wood contact, dripping shower pans, faulty roof flashing, or cellulose debris left inside a crawlspace.
+  - **Further Inspection Items:** Inaccessible attics, subareas, or covered framing where the inspector **cannot confirm the absence of active infestation** without physical opening or removal of obstructions.
 
-California enforces robust consumer disclosure protections under **California Civil Code §§ 1102 et seq.** In San Joaquin County residential transactions, sellers must deliver standard statutory disclosure packets and detailed wood-destroying insect inspection reports.
+### How California Sellers Downplay Termite History (And Why "As-Is" Has Limits)
 
-### Key California Disclosure Documents
+Even under California's strict statutory framework, sellers routinely soften termite history with passive language:
 
-When purchasing real estate in Stockton, buyers should examine three critical disclosure instruments:
-- **Real Estate Transfer Disclosure Statement (TDS):** Mandated by Cal. Civ. Code § 1102.6, the TDS requires sellers to disclose known material defects, past pest treatments, roof leaks, and unpermitted structural alterations.
-- **Seller Property Questionnaire (SPQ):** A California Association of Realtors (CAR) standard disclosure where sellers must answer specific yes/no questions regarding known insect infestations, prior termite treatments, and ongoing pest control contracts.
-- **Structural Pest Control Board (SPCB) Inspection Report (WDO Report):** Prepared by a licensed California Branch 3 pest control operator under Cal. Bus. & Prof. Code § 8516. The SPCB report is separated into two vital categories:
-  - **Section 1 Findings:** Active infestations, live drywood/subterranean termites, active wood-boring beetles, or active fungal dry rot requiring immediate remediation.
-  - **Section 2 Findings:** Conditions deemed conducive to future infestation (e.g., plumbing leaks, earth-to-wood contact, cellulose debris in crawl spaces, faulty roof flashings).
+- *"Attic eaves spot treated in 2024; pest clearance issued"* — often masks localized chemical foam or orange-oil applications that leave drywood colonies thriving inside adjacent inaccessible roof trusses.
+- *"Replaced decorative wood trim on front porch gables"* — may conceal that drywood termites hollowed out the underlying structural support beam before cosmetic carpentry covered it.
+- *"Property sold AS-IS"* — under standard **CAR Residential Purchase Agreement (RPA)** terms, "As-Is" relieves the seller from automatically performing repairs, **never** from California's statutory duty to disclose known material facts or liability for active concealment.
 
-### What California Sellers Reveal vs. Conceal
+---
 
-While California law requires honest disclosure of all known material facts affecting property value and desirability, sellers frequently minimize past infestations through vague or incomplete phrasing:
-- *"Attic eaves spot treated in 2023; pest clearance issued"* (concealing that localized chemical sprays were applied instead of whole-structure tent fumigation, leaving active colonies inside inaccessible rafters).
-- *"Replaced decorative wood trim on front porch gables"* (masking that drywood termites had hollowed out the underlying load-bearing support beam).
-- *"Property sold AS-IS; buyer to verify all conditions"* (under California law, an AS-IS clause does not excuse a seller from liability for intentional non-disclosure of known latent structural defects).
+<aside class="mid-article-cta" aria-label="Scan your Stockton TDS, SPQ, and SPCB WDO packet with DisclosurePro AI">
+  <h3>Reviewing a Stockton TDS, SPQ, or Section 1 WDO Report Before Your 17-Day Contingency Ends?</h3>
+  <p>Upload your 200+ page California Transfer Disclosure Statement, SPQ, AVID, NHD, and SPCB WDO packet to <strong>DisclosurePro AI</strong>—spot buried inaccessible-area exclusions, cross-PDF contradictions, and realistic repair credits in 10 seconds (1st property free).</p>
+  <div class="mid-article-cta-buttons">
+    <a href="https://play.google.com/store/apps/details?id=ai.disclosurepro.app" target="_blank" rel="noopener noreferrer" class="mid-cta-btn-play" data-gtag-event="play_store_click" data-gtag-label="blog_mid_cta_google_play">Get Free App on Google Play 🚀</a>
+    <a href="/download" class="mid-cta-btn-web" data-gtag-event="blog_cta_click" data-gtag-label="blog_mid_cta_ios_web">iPhone &amp; Web Upload &rarr;</a>
+  </div>
+</aside>
 
-## The Manual Review Problem: Red Flags in Massive Documentation
+---
 
-In a typical Stockton purchase transaction, the total disclosure package routinely exceeds 250 pages. This thick dossier includes:
-- The California TDS, SPQ, and Agent Visual Inspection Disclosures (AVID)
-- SPCB WDO reports with multi-page diagrammatic wood damage maps
-- Natural Hazard Disclosure (NHD) reports (detailing Delta flood zones and liquefaction risks)
-- General home inspection reports, roof certifications, and sewer line video logs
-- San Joaquin County Assessor property records and historical building permit archives
+## Cross-PDF Contradictions Hidden Inside 250-Page Stockton Disclosure Packets
 
-### The Peril of Overlooking Buried Inspection Limitations
+A standard San Joaquin County disclosure file routinely spans **200 to 300+ pages**—combining the TDS, SPQ, Agent Visual Inspection Disclosures (AVID), SPCB WDO report with wood-damage diagrams, Natural Hazard Disclosure (NHD) Delta flood/liquefaction zones, general home inspection, roof certification, and City of Stockton permit history. Costly termite liabilities hide in the gaps between PDFs:
 
-Critical warnings about termite damage are frequently buried in technical commentary:
-- A pest inspector might write in the SPCB report limitations: *"Attic storage decking and ductwork obstruct access to north eaves; inspection deemed inaccessible."* If you do not require a follow-up accessible inspection, you might inherit extensive attic truss damage.
-- An SPQ note stating *"routine pest maintenance performed annually"* may obscure previous chemical spot treatments that failed to stop an active drywood colony.
+- **Seller SPQ checks *"No"* to structural wood damage and notes *"Routine pest maintenance performed."***
+  **SPCB WDO Report Diagram (Page 14) + Attached 2024 Invoice reveal:** Localized liquid foam spot treatment along the south turret fascia—leaving the main attic framing untreated and carrying **zero whole-structure fumigation warranty**.
+- **Seller-provided WDO Clearance checks *"Section 1 Cleared."***
+  **General Home Inspection (Page 42) + WDO Limitation Box reveal:** *"North attic eaves obstructed by plywood storage decking and HVAC ducts; subarea crawlspace clearance below 14 inches near rear kitchen plumbing—deemed inaccessible for probing."*
+- **AVID notes *"Fresh exterior paint and newly replaced porch posts."***
+  **City of Stockton Permit History shows:** Zero structural permits pulled for porch header replacement, while moisture-meter readings along the adjacent mudsill exceed **22%**.
 
-Manually cross-checking hundreds of pages while managing strict contractual contingency timeframes creates significant risk for homebuyers.
+Instead of manually cross-referencing 250+ pages of TDS checkboxes, AVID notes, and SPCB inaccessible-area disclaimers before your CAR investigation contingency expires, [scan your disclosure packet free with DisclosurePro AI](/download) to catch every contradiction and jump straight to exact PDF page numbers in 10 seconds.
 
-## Financial Impact: A Stockton Neighborhood Case Study
+If the seller's SPQ mentions prior treatments or an existing pest bond, verify every warranty exclusion using our [guide to buying a house with a history of termites](/blog/buying-house-with-termite-history-disclosure-guide/).
 
-To understand how overlooked termite disclosures can lead to financial devastation, consider this realistic scenario from Stockton's historic **Magnolia Historic District**.
+---
 
-### The Magnolia District Victorian Disaster
+## Stockton Termite Fumigation, Treatment & Structural Repair Cost Breakdown
 
-Robert and Linda purchased a 1912 Queen Anne Victorian in the Magnolia Historic District for ,000. The seller completed the California TDS and SPQ, noting: *"Localized chemical spot treatment completed on rear pergola and south eaves in 2023; clear pest certification on file."*
+Standard California homeowners insurance policies exclude subterranean termites, drywood termites, and gradual fungal dry rot. Use these realistic San Joaquin County contractor ranges when evaluating Section 1 and Section 2 findings:
 
-During their contractual inspection period, Robert and Linda reviewed the seller-provided pest report, which showed Section 1 clearance based on the localized foam treatment. Because the home featured original lath-and-plaster walls, stained-glass windows, and fresh exterior paint, their general home inspector saw no obvious surface defects and did not recommend tenting. Robert and Linda removed their inspection contingencies.
+| Inspection, Treatment, or Structural Repair Scope | Typical Stockton / San Joaquin County Cost Range |
+| :--- | :--- |
+| **SPCB Branch 3 WDO / Termite Inspection Report** | $95 – $195 |
+| **Localized Drywood Spot Treatment (Foam / Orange Oil / Heat)** | $900 – $2,200 |
+| **Whole-Structure Sulfuryl Fluoride Fumigation (Tenting)** | $2,400 – $5,200 |
+| **Full-Perimeter Subterranean Termiticide Barrier (Termidor HE) & Sub-Slab Drilling** | $1,600 – $3,600 |
+| **Section 1 Eave, Fascia, Rafter Tail & Dry-Rot Trim Replacement** | $2,800 – $8,500 |
+| **Raised-Foundation Mudsill, Rim Joist & Subfloor Framing Rebuild** | $6,500 – $18,500 |
+| **Structural Engineering Plans & City of Stockton Building Permits** | $1,800 – $4,200 |
+| **Major Historic Victorian Turret / Roof Truss & Siding Reconstruction** | **$20,000 – $45,000+** |
 
-Eleven months later, during a severe summer heat wave, fine sawdust-like frass pellets began falling from the second-floor turret ceiling. When a structural engineer and master pest inspector removed exterior wood siding, they discovered that Western Drywood Termites had infested the roof trusses, structural ceiling rafters, and wall plates across the entire turret and upper gables. The 2023 localized spot treatment had addressed only a small fraction of the colony, leaving the primary infestation active inside the main structural framing.
+---
 
-### Itemized Out-of-Pocket Repair Costs
+## Negotiating Section 1 Credits & Magnolia Historic District Case Study
 
-Because the purchase agreement was executed as-is and the seller claimed they believed the 2023 spot treatment had provided full remediation, Robert and Linda had to fund structural reconstruction out of pocket:
+Under California's **CAR RPA**, buyers should resist accepting cheap seller-hired localized spot treatments on older Stockton homes with multi-zone drywood activity. Whenever your mortgage lender permits (note that **VA loans** and some **FHA** appraisals require active Section 1 clearance prior to funding), negotiate **SPCB-licensed whole-structure fumigation prior to closing plus a buyer-controlled closing cost credit** for structural carpentry so your own licensed contractor replaces hollowed framing to code.
 
-- **Whole-Structure Sulfuryl Fluoride Gas Fumigation (Tenting):** ,800
-- **Historic Preservation Review & City of Stockton Building Permits:** ,100
-- **Hydraulic Shoring & Temporary Turret Load Jacking:** ,400
-- **Replacement of Historic Rafter Tails, Fascia, & Roof Trusses:** ,200
-- **Rebuilding Second-Floor Wall Top Plates & Structural Framing:** ,600
-- **Restoration of Custom Milled Historic Redwood Siding & Trim:** ,800
-- **Lath-and-Plaster Repair, Insulation Reinstallation, & Painting:** ,400
+### Magnolia Historic District 1912 Victorian Case Study (Verified Math)
 
-**Total Out-of-Pocket Cost: ,300**
+Consider buyers under contract on a **$645,000** 1912 Queen Anne Victorian in Stockton's **Magnolia Historic District**. The seller's TDS and SPQ noted: *"Localized chemical spot treatment completed on rear pergola and south eaves in 2024; Section 1 clearance on file."* Because the WDO report flagged obstructed attic eaves above the second-floor turret, the buyers demanded an accessible follow-up inspection before removing contingencies. Probing behind the painted redwood fascia exposed active **Western Drywood Termite** galleries across the turret rafters, roof trusses, and second-floor wall top plates:
 
-Had Robert and Linda analyzed the disclosure notes and demanded whole-structure fumigation and invasive structural probing prior to removing their contingencies, they could have required the seller to complete repairs or secured a ,000 price credit.
+| Verified Fumigation & Structural Restoration Scope | Itemized Stockton Estimate |
+| :--- | :--- |
+| **Whole-Structure Sulfuryl Fluoride Gas Fumigation (Tenting) & Clearance Cert** | $3,800 |
+| **Structural Engineering Evaluation & City of Stockton Building Permits** | $2,400 |
+| **Hydraulic Shoring & Temporary Turret Load Jacking** | $5,600 |
+| **Replacement of Drywood-Hollowed Rafter Tails, Fascia & Roof Trusses** | $12,200 |
+| **Rebuilding Second-Floor Wall Top Plates & Structural Framing** | $8,600 |
+| **Restoration of Custom-Milled Historic Redwood Siding, Plaster & Paint** | $6,400 |
+| **Total Verified Fumigation & Structural Restoration Cost** | **$39,000** |
 
-## Frequently Asked Questions about Termites in Stockton
+Armed with itemized contractor quotes during Day 11 of their investigation contingency, the buyers structured a clean **CAR Request for Repair (Form RR)**: seller-funded whole-structure tent fumigation prior to closing (**$3,800**, verified by an updated SPCB Notice of Work Completed and Not Completed) plus a **$35,200** buyer-controlled closing credit / price reduction to fund the **$35,200** permitted structural rebuild after closing. Before submitting your Form RR, [run a 10-second AI contradiction check on your inspection bids](/download) and follow the clause structure in our [repair credit addendum negotiation guide](/blog/how-to-write-repair-credit-addendum-after-inspection/).
 
-**1. Is structural tenting (fumigation) necessary for drywood termites in Stockton?**
-Whole-structure fumigation with sulfuryl fluoride gas remains the gold standard and the only method proven to eliminate 100% of drywood termites in all accessible and inaccessible wood members. Localized spot treatments (heat, orange oil, or chemical foam) only treat the immediate application zone and frequently leave colonies in adjacent framing untouched.
+### Pre-Close AI Review vs. Hiring a Stockton Termite Damage Lawyer
 
-**2. Are sellers in Stockton legally required to pay for Section 1 termite repairs?**
-Under standard California Association of Realtors (CAR) purchase agreements, sales are default "as-is" unless specifically negotiated. While buyers can request repairs or credits during their inspection contingency window, sellers are not legally forced to pay for Section 1 repairs unless required by the buyer's lender (common with VA and FHA financing) or agreed upon in the purchase contract.
+When buyers waive contingencies and uncover concealed termite framing damage *after* closing in San Joaquin County, pursuing a California nondisclosure or fraud claim requires proving the seller had **actual knowledge** of the defect at closing—often triggering **$15,000 to $50,000+** in attorney fees, pest-company subpoenas, and structural depositions. Review the legal proof standard and post-close options in our [undisclosed termite damage after closing and seller liability guide](/blog/undisclosed-termite-damage-after-closing-seller-liability/) and our [seller disclosure fraud remedies guide](/blog/seller-disclosure-fraud-nondisclosure-remedies/).
 
-**3. What is the difference between Section 1 and Section 2 items on an SPCB report?**
-Section 1 items denote active wood-destroying infestations or active fungal decay requiring immediate corrective action. Section 2 items are preventative conditions (such as wood-to-ground contact, plumbing leaks, or faulty gutters) that do not currently have active pests but could foster infestations if left uncorrected.
+---
 
-**4. How often should Stockton homeowners inspect for termites?**
-Because San Joaquin County is in a high-density termite risk zone due to the Delta climate, homeowners should schedule a professional structural pest inspection every 2 to 3 years, and maintain regular perimeter inspections around rooflines, crawl spaces, and foundation sills.
+## Frequently Asked Questions About Termites in Stockton, CA
+
+### Is structural tenting (fumigation) necessary for drywood termites in Stockton?
+Whole-structure fumigation with sulfuryl fluoride gas remains the only method proven to eliminate **100% of Western Drywood Termites** across both accessible and inaccessible rafters, wall cavities, and historic framing. Localized spot treatments (chemical foam, orange oil, or heat) only treat the exact injection zone and frequently leave active colonies spreading behind lath-and-plaster walls or attic decking.
+
+### Who pays for Section 1 termite repairs in Stockton under a California RPA?
+Under the standard **California Association of Realtors (CAR) Residential Purchase Agreement**, properties are sold default "as-is" unless negotiated otherwise. Sellers are not automatically forced by statute to pay for Section 1 termite clearance, but buyers routinely negotiate seller-paid fumigation or **$5,000–$45,000+ closing credits** during their investigation contingency—and VA or FHA lenders often require active Section 1 clearance before funding.
+
+### How much does a termite inspection (WDO report) cost in Stockton, CA?
+A standalone **SPCB Branch 3 WDO inspection** in Stockton typically costs **$95 to $195** (occasionally waived or credited toward treatment by larger pest operators). Always choose an independent inspector who documents both Section 1 active infestations and Section 2 conducive conditions—and verify every "inaccessible area" listed on the diagram.
+
+### When should you hire a Stockton termite damage lawyer?
+While you are still inside your California investigation contingency window, you rarely need an attorney—your strongest leverage is negotiating an itemized closing credit or canceling with your earnest money protected. Consider consulting a licensed California real estate or termite damage lawyer *after* closing if structural repair costs exceed roughly **$15,000–$20,000+** and you have objective proof the seller knowingly concealed the infestation (such as undisclosed prior SPCB WDO reports, subpoenaed fumigation quotes, or freshly painted-over kick-out holes contradicting the TDS/SPQ).
