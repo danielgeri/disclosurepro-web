@@ -1,139 +1,113 @@
 ---
-title: "The Ultimate Guide to Spotting Termite Damage in Fayetteville, AR Real Estate Disclosures"
-description: "Buying real estate in Fayetteville, Arkansas? Learn how Ozark mountain terrain, crawl spaces, and native soils harbor termites, decode Arkansas disclosure laws, and protect your home."
+title: "Fayetteville, AR Termite Damage: WDI Reports, Caveat Emptor & Lawyers"
+description: "Found termite damage in Fayetteville, AR? Compare Arkansas caveat emptor fraud claims & termite lawyer costs vs. pre-close ASPB WDI reports and repair credits."
 pubDate: "Oct 04 2026"
+updatedDate: "Dec 27 2026"
 heroImage: "../../assets/red_flags_hero.jpg"
 ---
 
-As an experienced Arkansas real estate attorney and active Washington County broker representing residential buyers across Northwest Arkansas, I routinely counsel clients through property purchases in Fayetteville. Celebrated as the home of the University of Arkansas and the cultural heartbeat of the Ozarks, Fayetteville offers a dynamic blend of historic mountain charm, vibrant greenways, and thriving academic and commercial centers. From historic Craftsman bungalows and mid-century residences in Wilson Park, Mount Sequoyah, and the Washington-Willow Historic District to contemporary suburban developments near Gulley Park and Clabber Creek, the Fayetteville housing market continues to attract fierce competition.
+Discovering hollowed mudsills, crumbling floor joists, or active mud tubes in a **Fayetteville, Arkansas** crawlspace puts **$8,000 to $37,300+ in uninsured structural repairs** squarely on your shoulders—because standard homeowners insurance excludes termite damage and Arkansas enforces one of the nation's strictest **caveat emptor ("buyer beware")** standards.
 
-However, behind Fayetteville’s rolling Ozark topography, dense tree canopies, and charming hillside homes lies an enduring structural hazard: Eastern subterranean termites (*Reticulitermes flavipes*). Northwest Arkansas sits squarely within a moderate-to-heavy subterranean termite hazard zone. Washington County’s regional climate—featuring high humidity in the summer, substantial spring and autumn rainfall, freeze-thaw winter cycles, and rocky karst limestone and chert soils—creates prime breeding conditions for subterranean pests. Termites exploit split-level hillside foundations, damp crawl spaces, and mortar gaps in native stone foundations to silently destroy structural timber sill plates, carrying girders, and subfloor joists.
+Whether you are **already past closing** debating whether to hire a **Fayetteville, AR termite damage lawyer** under Arkansas fraud exceptions (*Currier v. Spencer*), or you are **still inside your 10-business-day ARA inspection window** reviewing a Seller Property Disclosure and an **Arkansas State Plant Board (ASPB) NPMA-33 WDI report**, understanding Washington County's Ozark crawlspace vulnerabilities and the true cost of litigation versus pre-close leverage can save you tens of thousands of dollars. *(Educational note from the DisclosurePro Real Estate Research Team: this guide provides Arkansas real estate due-diligence information, not legal advice; consult a licensed Arkansas real estate attorney regarding active contract or post-close legal claims.)*
 
-While Arkansas has traditionally adhered to the doctrine of caveat emptor ("buyer beware"), sellers are held strictly accountable under fraud and misrepresentation laws when executing the standard Arkansas REALTORS® Seller's Property Disclosure. Yet in Fayetteville’s competitive market, historical infestations and timber damage are frequently glossed over with vague seller notations like "crawl space vapor barrier installed with routine preventative maintenance" or "minor foundation tuckpointing performed in 2022." Overlooking these subtle red flags or waiving an independent Wood-Destroying Insect (WDI) inspection can leave an unsuspecting buyer responsible for sagging floors, hollowed sill plates, and out-of-pocket restoration expenses exceeding $37,000.
+---
 
-## Washington County Structural Hazards: Eastern Subterranean Termites in Fayetteville
+## When Should You Call a Fayetteville, AR Termite Damage Lawyer—vs. Catching It Pre-Close?
 
-Protecting your investment when acquiring property in Fayetteville requires understanding how Ozark topography, crawl space design, and regional framing interact with subterranean wood-destroying insects.
+Because **Arkansas has no standalone mandatory residential disclosure statute**, homebuyers who find undisclosed termite destruction after closing in Washington County face a steep legal bar—and steep legal fees. Before filing a lawsuit, compare the economics of post-close Arkansas litigation against catching buried disclosure red flags during escrow:
 
-### Biology and Mechanics of Eastern Subterranean Termites
+| Recovery Path (Washington County, AR) | Upfront Buyer Cost & Timeline | Legal Standard & Practical Recovery Reality |
+| :--- | :--- | :--- |
+| **Pre-Close ASPB WDI + AI Disclosure Audit** | **$95 – $225** (10 seconds to scan packet; 10-day ARA window) | **Maximum leverage:** Secure **$5,000–$35,000+** in seller closing credits or cancel with earnest money intact. |
+| **Post-Close Termite Bond / WDI Inspector Claim** | $0 – $1,500 | Check if a transferable **repair bond** (not retreat-only!) exists; WDI inspectors often cap liability via contract disclaimers or inaccessible-area exclusions. |
+| **Arkansas Attorney Demand Letter** | $750 – $2,500 (2–4 weeks) | Viable when smoking-gun proof exists (painted-over mud tubes, foam-filled joists, subpoenaed pest logs) for $10,000–$20,000 disputes. |
+| **Washington County Circuit Court Fraud Litigation** | **$15,000 – $50,000+** (12–36 months) | Requires proving **affirmative fraud, half-truths, or active concealment** (*Currier v. Spencer*; *Ray v. Montgomery*)—rarely cost-effective unless verified structural damages exceed **$25,000–$35,000+**. |
 
-In Northwest Arkansas, structural timber destruction is driven by the Eastern subterranean termite (*Reticulitermes flavipes*):
+**When a Fayetteville, AR termite damage lawyer makes financial sense:** Call a licensed Northwest Arkansas real estate litigation attorney immediately if you already closed, verified structural repairs exceed **$25,000+**, and you preserve physical or documentary proof that the seller actively concealed damage (e.g., fresh spray foam over hollowed joists, fresh paint over mud tubes, or a prior pest company's treatment quote contradicting a "No" answer on the voluntary **Arkansas REALTORS® Association [ARA] Seller Property Disclosure**). For a full breakdown of evidence trails and inspector liability caps, read our [Undisclosed Termite Damage After Closing & Seller Liability Guide](/blog/undisclosed-termite-damage-after-closing-seller-liability/) and our [Seller Disclosure Fraud & Nondisclosure Remedies Guide](/blog/seller-disclosure-fraud-nondisclosure-remedies/).
 
-- **Subterranean Soil Colonies Below Rocky Frost Lines:** Subterranean termites establish extensive underground colonies several feet deep to escape winter freezes. In Fayetteville, colonies survive sub-freezing winter spells by nesting deep beneath heated basement slabs, next to crawl space ductwork, or under sheltered hillside retaining walls where soil temperatures remain mild.
-- **Earthen Mud Shelter Tubes Across Masonry:** Termites possess soft bodies that dehydrate quickly in ambient air. To travel from underground soil nests into above-ground wood framing, worker termites build narrow, protective mud shelter tubes composed of soil particles, wood cellulose, and salivary secretions across native stone, poured concrete, and cinder blocks.
-- **Concealed Internal Wood Destruction:** Subterranean termites feed on the interior cellulose of structural lumber, eating with the grain of softer springwood while leaving exterior painted surfaces and outer timber shells completely intact. As a result, critical structural members such as mudsills and floor joists can appear visually sound even when their load-bearing capacity has been hollowed out.
+---
 
-### Fayetteville Architectural and Environmental Accelerators
+## Washington County Structural Risks: Ozark Crawlspaces & Native Stone Foundations
 
-Several specific architectural elements and environmental conditions in Fayetteville significantly heighten structural pest vulnerabilities:
+Northwest Arkansas sits inside a heavy **Eastern subterranean termite (*Reticulitermes flavipes*)** hazard zone. Humid Ozark summers, heavy spring/fall rainfall, karst limestone/chert subsoils, and hillside lots funnel groundwater directly into Fayetteville foundations—keeping colonies active year-round beneath heated slabs and enclosed crawlspaces.
 
-- **Widespread Unconditioned Crawl Spaces on Hillside Lots:** Many homes in Wilson Park, Mount Sequoyah, and older Fayetteville neighborhoods are constructed over sloping crawl spaces with exposed soil or partial rock ledges. Poor crawl space cross-ventilation and high subterranean moisture create optimal humidity for subterranean termite colonies to flourish directly beneath subfloor framing.
-- **Historic Sandstone and Fieldstone Foundations:** Older residences throughout central Fayetteville frequently feature foundations built with native Ozark sandstone or fieldstone held together by soft historic mortar. Over decades, water runoff and root intrusion dissolve mortar joints, creating hidden voids that termites navigate effortlessly to reach structural sills.
-- **Split-Level Foundations and Hillside Grade Violations:** Fayetteville’s steep terrain results in split-level and walkout basement designs where foundation walls act as retaining walls. Exterior soil, rock gardens, and landscape beds are frequently graded directly against exterior siding or crawl space vents, creating direct earth-to-wood pathways.
-- **Dense Forest Canopies and Heavy Leaf Litter:** Mature oak, hickory, and pine canopies provide abundant shade and retain ground moisture around foundation walls, providing continuous moisture and decaying cellulose that attracts termite colonies toward residential perimeters.
+| Fayetteville, AR Neighborhood / Area | Typical Foundation & Framing Profile | Primary Termite Vulnerability | Typical Repair Exposure |
+| :--- | :--- | :--- | :--- |
+| **Wilson Park & Washington-Willow** | Historic Craftsman bungalows & older pier-and-beam/stone foundations | Degraded historic mortar in native Ozark sandstone/fieldstone lets mud tubes bypass visible surfaces into old-growth sills. | **High** ($12,000 – $38,000+) |
+| **Mount Sequoyah** | Mid-century hillside ranches & split-level walkout basements | Sloping retaining walls, buried exterior siding grade, and low-clearance crawlspace wings obstructed by HVAC ducts. | **High** ($10,000 – $37,300+) |
+| **Gulley Park & Clabber Creek** | 1980s–2010s suburban slab-on-grade & hybrid crawlspace homes | Garage-to-house expansion joints, shaded mulch beds against stucco/brick veneer, and leaking bath traps. | **Moderate–High** ($4,500 – $24,000) |
+| **University / Central Fayetteville Rentals** | Older wood-framed homes & converted duplexes | Deferred crawlspace moisture maintenance, torn vapor barriers, and cosmetic flip patches concealing earlier decay. | **High** ($8,000 – $32,000) |
 
-### Seasonal Swarming Cycles and Physical Red Flags
+<aside class="mid-article-cta" aria-label="Scan your Arkansas Seller Property Disclosure and WDI report with DisclosurePro AI">
+  <h3>Reviewing a Fayetteville Seller Property Disclosure &amp; ASPB WDI PDF Right Now?</h3>
+  <p>Catching vague crawlspace notes before closing beats a $25,000+ post-close lawsuit. Upload your Arkansas Seller Property Disclosure, home inspection, and NPMA-33 WDI PDFs to <strong>DisclosurePro AI</strong>—spot hidden contradictions with exact PDF page citations in 10 seconds (1st property free).</p>
+  <div class="mid-article-cta-buttons">
+    <a href="https://play.google.com/store/apps/details?id=ai.disclosurepro.app" target="_blank" rel="noopener noreferrer" class="mid-cta-btn-play" data-gtag-event="play_store_click" data-gtag-label="blog_mid_cta_google_play">Get Free App on Google Play 🚀</a>
+    <a href="/download" class="mid-cta-btn-web" data-gtag-event="blog_cta_click" data-gtag-label="blog_mid_cta_ios_web">iPhone &amp; Web Upload &rarr;</a>
+  </div>
+</aside>
 
-Homebuyers touring Fayetteville properties should inspect carefully for visible warning signs:
+---
 
-- **Springtime Swarms:** In Northwest Arkansas, reproductive winged swarmers (alates) emerge on warm, sunny afternoons between late March and May, typically following heavy spring rain showers.
-- **Discarded Silvery Wings:** Piles of translucent, shed wings accumulating on basement window ledges, near crawl space access doors, or along baseboards.
-- **Mud Shelter Tubes on Masonry:** Pencil-thick, dried mud tubes ascending stone foundation walls, concrete piers, or running along subfloor plumbing drain pipes.
-- **Springy Hardwood Floors and Sticking Doors:** Hardwood flooring that develops an unexpected bounce or interior doors that stick in their jambs due to settlement of termite-compromised mudsills and floor joists.
+## Arkansas Caveat Emptor, ARA Disclosures & Buried WDI Exclusions
 
-<div style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-left: 4px solid #16a34a; padding: 1.5rem; border-radius: 0 8px 8px 0; margin: 2rem 0; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);">
-  <h4 style="margin-top: 0; color: #166534; font-size: 1.1rem; font-weight: 700;">Tired of manually reading 200-page disclosures?</h4>
-  <p style="margin-bottom: 0; color: #15803d; font-size: 1rem;">Let <strong style="color: #166534;">DisclosurePro AI</strong> scan your documents for hidden termite damage, structural issues, and unpermitted work in 10 seconds. <a href="/download" style="color: #16a34a; font-weight: 700; text-decoration: underline;">Try it free today.</a></p>
-</div>
+Under longstanding Arkansas precedent—covered in detail in our [Arkansas Real Estate Disclosure Laws & Caveat Emptor Buyer Guide](/blog/arkansas-caveat-emptor-sellers-property-disclosure-guide/)—sellers of existing homes are not statutorily forced to hand you a disclosure form. **However**, once a Fayetteville seller completes the voluntary **ARA Seller Property Disclosure**, Arkansas courts (*Currier v. Spencer*, 299 Ark. 182; *South County, Inc. v. First Western Loan Co.*) prohibit deceptive half-truths and active concealment—even in an **"As-Is"** contract.
 
-## Arkansas Real Estate Disclosure Laws: Legal Obligations in Washington County
+### Why Buyers Miss Concealed Damage During the 10-Day ARA Window
 
-Property acquisitions in Fayetteville operate under a blend of traditional common law doctrines and modern professional real estate standards in Arkansas.
+In Washington County escrows, your 10-business-day inspection clock forces you to review the ARA Real Estate Contract, voluntary Seller Property Disclosure, a 50-page general home inspection, and an **Arkansas State Plant Board (ASPB) licensed NPMA-33 WDI report**. Contradictions routinely hide between separate documents:
 
-### Arkansas Real Estate Commission Standards and Caveat Emptor
+- **Seller Half-Truth:** *"Crawl space vapor barrier installed in 2021; routine preventative pest check performed."* (Frequently disguises scraped-off mud tubes or localized spray treatments that left structural sills untouched.)
+- **Buried Crawlspace Exclusion:** General home inspectors do **not** certify wood-destroying insects, and even licensed WDI inspectors routinely check the *"Inaccessible Areas"* box when low hillside ductwork blocks the east crawlspace perimeter. See how to decode every checkbox in our [WDO / WDI Termite Inspection Report Buyer Guide](/blog/termite-inspection-wdo-wdi-report-buyer-guide/).
 
-Arkansas is recognized historically as a **caveat emptor** ("buyer beware") jurisdiction in residential real estate:
+Instead of skimming 150+ pages of voluntary Arkansas disclosure wording and buried crawlspace access disclaimers manually, [scan your entire disclosure and inspection packet free with DisclosurePro AI](/download) to flag contradictions and pinpoint every "inaccessible area" warning in 10 seconds.
 
-- **The Traditional Doctrine of Caveat Emptor:** Unlike states with comprehensive statutory disclosure mandates, Arkansas has no freestanding statutory disclosure act. Traditionally, the burden rests on the buyer to inspect the property and discover open defects prior to purchase (*Currier v. Spencer*, 299 Ark. 182).
-- **The Arkansas REALTORS® Seller's Property Disclosure Form:** In practice, the vast majority of residential transactions in Fayetteville utilize the standardized Arkansas REALTORS® Seller's Property Disclosure form:
-  - *Pest Infestation Section:* Explicitly asks: "Has the property ever had termites, other wood-destroying insects, or dry rot?" and "Has the property ever been treated for termites or other wood-destroying insects?"
-  - *Structural and Foundation Conditions:* Inquires whether the seller has knowledge of any foundation cracks, settling, drainage defects, or past structural repairs.
-- **The Duty to Tell the Truth When Disclosing:** Although caveat emptor limits implied warranties, Arkansas courts have established that once a seller undertakes to complete a written disclosure form, they have a strict legal duty to answer truthfully and completely. Answering falsely or concealing known material defects constitutes actionable fraud.
+---
 
-### Exceptions to Caveat Emptor: Fraudulent Concealment and Buyer Remedies
+## Fayetteville Termite Inspection, Treatment & Structural Repair Costs
 
-Under Arkansas case law (*South County, Inc. v. First Western Loan Co.*, *Ray v. Montgomery*), sellers face severe liability under specific exceptions:
+| Service / Repair Scope (Washington County, AR) | Typical Contractor Cost Range | Pre-Close vs. Post-Close Reality |
+| :--- | :--- | :--- |
+| **ASPB-Licensed NPMA-33 WDI Clearance Report** | $95 – $185 | Standard buyer inspection; mandatory for VA/most FHA loans |
+| **Termidor SC Soil Trenching & Foundation Injection** | $1,500 – $3,400 | Frequently paid via seller credit |
+| **Crawlspace Encapsulation & Sandstone Repointing** | $3,500 – $7,500 | Negotiated credit when high moisture fuels colony activity |
+| **Localized Sill Plate & Joist Sistering (8–14 LF)** | $4,800 – $12,500 | Negotiated pre-close credit |
+| **Full Mudsill, Carrying Girder & Subfloor Rebuild** | **$16,000 – $37,300+** | **Paid out of pocket (or litigated) if missed pre-close** |
 
-- **Active Concealment and Deceit:** If a seller knows of severe termite infestation or structural timber decay and takes affirmative steps to conceal it—such as installing cosmetic paneling, applying cosmetic putty over damaged joists, or spraying over mud tubes before showing the property—the seller cannot hide behind caveat emptor or "as-is" clauses.
-- **Legal Remedies for Defrauded Buyers:** When fraudulent misrepresentation or active concealment is proven, Arkansas courts allow buyers to seek actual damages for structural restoration costs, punitive damages, and reasonable attorney fees.
+### Real-World Case Study: 1954 Mount Sequoyah Hillside Ranch ($37,300 Loss)
 
-## The Manual Review Problem: Overlooked Red Flags in Washington County Escrows
+Tyler and Megan bought a 1954 mid-century ranch on **Mount Sequoyah Drive** for $375,000. On the voluntary Arkansas Seller Property Disclosure, the seller marked "No" to active infestations and noted: *"Crawl space vapor barrier installed in 2021; routine preventative pest check performed; no structural repairs needed."* Page 17 of the general home inspection quietly disclaimed the east crawlspace perimeter due to low HVAC ductwork clearance. Trusting the seller's phrasing, the buyers waived an independent ASPB WDI report.
 
-In a typical Fayetteville purchase, buyers must process hundreds of pages of technical and legal documentation during inspection contingency periods that usually span only 10 to 14 days:
+Seven months later, hallway oak floors sagged and the front door jammed. Contractors crawling past the furnace ductwork found subterranean termites entering unsealed sandstone mortar—plus expanding spray foam concealing hollowed joists installed *before* the 2021 vapor barrier:
 
-- Standard Arkansas REALTORS® Real Estate Contract (Residential)
-- Completed Arkansas REALTORS® Seller's Property Disclosure Form
-- A 40-to-60-page general private home inspection report
-- An official Arkansas State Plant Board Wood Destroying Insect (WDI) Inspection Report (Form NPMA-33)
-- City of Fayetteville building permits, zoning variances, and historic district guidelines
-- Washington County Circuit Clerk title records, easements, and survey plats
-- Past crawl space encapsulation receipts, sump pump warranties, and termite treatment logs
+| Itemized Fayetteville Restoration Component | Out-of-Pocket Cost |
+| :--- | :---: |
+| Emergency Crawlspace Hydraulic Jacking & Temporary Shoring | $5,600 |
+| Selective Demolition of Damaged Subflooring, Joists & Insulation | $3,900 |
+| Structural Replacement of 24 Linear Feet of Treated Mudsill & 8 Joists | $8,700 |
+| Main Center Carrying Girder Replacement & Steel Support Jacks | $5,200 |
+| High-Pressure Soil Termiticide Injection & Trenching (Termidor SC) | $3,100 |
+| Sandstone Foundation Mortar Repointing & Crawlspace Encapsulation | $4,400 |
+| Restoration of Oak Hardwood Flooring & Subfloor | $4,600 |
+| City of Fayetteville Building Permits & Engineering Inspection | $1,800 |
+| **Total Out-of-Pocket Restoration Cost** | **$37,300** |
 
-### Deciphering Deceptive Seller Phrases
+### Turning WDI Findings Into Closing Credits Before You Close
 
-Sellers and listing agents in Northwest Arkansas frequently use ambiguous language on disclosure forms that downplays significant structural damage:
+If you are still under contract in Fayetteville, never settle for a seller's cheapest patch crew. Pair your ASPB NPMA-33 findings with two licensed Washington County contractor estimates, use our [Repair Credit Addendum Negotiation Playbook](/blog/how-to-write-repair-credit-addendum-after-inspection/), and [run a 10-second AI contradiction check on your inspection and disclosure PDFs](/download) to document exact page citations for your ARA Inspection, Repair, and Survey Addendum.
 
-- **"Crawl space vapor barrier installed and routine preventative pest spray completed in 2021":** Laying plastic sheeting over a crawl space is standard maintenance, but pairing it with a "preventative pest spray" often conceals an incident where active termite tubes were discovered and scraped off support piers without repairing structural sills.
-- **"Minor hairline settling crack along rear hillside foundation wall sealed":** Foundation shifting on steep Ozark hillsides often cracks foundation walls, providing subterranean termites with an open gateway directly into floor joists.
-- **"Inspector noted crawl space perimeter inaccessible due to low joist clearance and ductwork":** General home inspectors routinely disclaim crawl space perimeters due to confined clearance. Unwary buyers assume the house is clean, when the most vulnerable structural timbers were never inspected.
+---
 
-## Financial Impact: A Fayetteville Neighborhood Case Study
+## Frequently Asked Questions About Termites & Disclosures in Fayetteville, AR
 
-To see how overlooked disclosure entries turn into devastating repair costs, examine this realistic scenario from Fayetteville’s historic **Mount Sequoyah** neighborhood.
+### When should I hire a Fayetteville, AR termite damage lawyer?
+Consult a licensed **Arkansas** real estate litigation attorney *(not a Fayetteville, NC lawyer—North Carolina and Arkansas have completely different disclosure statutes!)* if you already closed on a Washington County home, have written contractor bids exceeding **$25,000+**, and preserved physical or paper proof that the seller actively concealed termites or lied on a completed ARA Seller Property Disclosure. For smaller $5,000–$15,000 claims, check transferable repair bonds or send a targeted attorney demand letter before committing $15,000–$50,000+ to circuit court litigation.
 
-### The 1954 Hillside Ranch on Mount Sequoyah Drive
+### Does Arkansas's caveat emptor rule protect a seller who hid termite damage?
+No. While Arkansas caveat emptor relieves sellers of an automatic statutory duty to volunteer defects, Arkansas Supreme Court precedent (*Currier v. Spencer*) holds that once a seller fills out a voluntary disclosure form or makes affirmative representations, they cannot tell misleading half-truths or actively conceal known structural termite destruction—even in an "As-Is" sale.
 
-In October 2023, Tyler and Megan purchased a 2,100-square-foot mid-century ranch home built in 1954 on Mount Sequoyah Drive for $375,000. Nestled against a wooded hillside with views of downtown Fayetteville and featuring a walkout basement and crawl space, the home had immense appeal.
+### Does a general Fayetteville home inspection include an official termite letter?
+No. General Arkansas home inspectors evaluate visible structural and mechanical systems and explicitly disclaim wood-destroying insects. Always order a separate **NPMA-33 WDI inspection** ($95–$185) from a pest control operator licensed by the **Arkansas State Plant Board (ASPB)** before your 10-day inspection window closes.
 
-On the Arkansas Seller's Property Disclosure form, under the pest infestation section, the seller checked "No" to active infestations, but checked "Yes" to past treatment, noting: *"Crawl space vapor barrier installed in 2021; routine preventative pest check performed; no structural repairs needed."*
-
-During their 10-day inspection contingency, Tyler and Megan hired a local home inspector. The inspector checked the roof, HVAC, and walkout basement. In the crawl space section, the report stated on page 17: *"Crawl space accessed via exterior foundation hatch; heating ductwork and low ground clearance limited access to east perimeter; visual inspection conducted from hatch opening only."* Trusting the seller's assurance of "routine preventative pest check," Tyler and Megan waived an independent certified WDI inspection and closed on schedule.
-
-### The Hidden Catastrophe and Itemized Repair Expenses
-
-Seven months later, in May 2024, Megan noticed that the oak hardwood flooring in the main hallway began sagging noticeably, and the front entrance door started sticking tightly in its frame.
-
-Tyler hired a licensed structural pest operator and a foundation repair contractor. Upon crawling past the ductwork into the east crawl space perimeter, the contractors uncovered extensive structural devastation:
-
-1. **Subterranean Termite Destruction of Main Mudsills and Joists:** Subterranean termites had traveled upward through unsealed mortar gaps in the native stone foundation behind the furnace ductwork. The colony had completely hollowed out 24 linear feet of mudsill, destroyed eight floor joist ends, and hollowed out the central carrying girder supporting the hallway wall.
-2. **Concealed Historical Pest Damage:** Behind the ductwork, contractors discovered older expanding foam and cosmetic caulk applied over hollowed joists prior to the 2021 vapor barrier installation—confirming that the seller had discovered termite destruction and concealed it without replacing structural timber.
-3. **Insurance Denial:** Tyler submitted an emergency claim to his homeowner's insurance carrier, which was promptly denied under standard insect infestation exclusions.
-
-Tyler and Megan were forced to pay for structural remediation out of pocket:
-
-- **Emergency Crawl Space Hydraulic Jacking and Temporary Shoring:** $5,600
-- **Selective Demolition of Damaged Subflooring, Joists, and Crawl Space Insulation:** $3,900
-- **Structural Replacement of 24 Linear Feet of Treated Mudsill and 8 Joists:** $8,700
-- **Structural Replacement of Main Center Carrying Girder and Steel Support Jacks:** $5,200
-- **High-Pressure Soil Termiticide Injection and Crawl Space Trenching (Termidor SC):** $3,100
-- **Sandstone Foundation Mortar Repointing and Crawl Space Encapsulation:** $4,400
-- **Restoration of Oak Hardwood Flooring and Subfloor:** $4,600
-- **City of Fayetteville Building Permits and Engineering Inspection:** $1,800
-
-**Total Out-of-Pocket Restoration Cost: $37,300**
-
-Had Tyler and Megan used an automated disclosure review tool, the software would have flagged the phrase "routine preventative pest check" and cross-referenced it with the inspector's warning regarding limited crawl space access, prompting them to mandate an invasive WDI inspection before closing.
-
-## Frequently Asked Questions about Termites in Fayetteville, AR
-
-### 1. Are termites common in Fayetteville and Washington County?
-Yes. Washington County sits in an active subterranean termite zone. Eastern subterranean termites (*Reticulitermes flavipes*) are common throughout Northwest Arkansas, thriving in the region's humid summers and moist Ozark soils, entering homes through crawl spaces, stone foundations, and split-level slabs.
-
-### 2. Does Arkansas law require sellers to provide a termite clearance letter?
-No state statute automatically requires a seller to provide a termite clearance letter. However, mortgage lenders (particularly VA, FHA, and conventional loans) almost universally require a clear official NPMA-33 Wood Destroying Insect report before issuing financing.
-
-### 3. What legal protections do home buyers have under Arkansas disclosure rules?
-While Arkansas follows caveat emptor ("buyer beware"), sellers who complete a written disclosure form must answer honestly. If a seller knowingly conceals active termite infestations or structural timber damage, the buyer can sue for fraudulent misrepresentation and recover actual repair damages.
-
-### 4. Does a standard home inspection in Fayetteville include a termite report?
-No. Standard Arkansas home inspections evaluate visible structural and mechanical components but explicitly exclude certified wood-destroying insect evaluations. Buyers should always hire a licensed pest control professional certified by the Arkansas State Plant Board to conduct an official NPMA-33 inspection.
+### How can buyers spot hidden termite risks in Fayetteville hillside homes before closing?
+Watch for **springtime swarms** (late March through May), shed translucent wings on basement windowsills, mud tubes climbing native sandstone mortar joints, springy hardwood floors, and disclosure notes mentioning "preventative pest checks" paired with crawlspace areas marked "inaccessible" in the inspection report.

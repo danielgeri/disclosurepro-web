@@ -1,131 +1,119 @@
 ---
-title: "The Ultimate Guide to Spotting Termite Damage in North Peoria IL Real Estate Disclosures"
-description: "Buying a home in North Peoria, IL? Learn how wooded river bluff ravines and basement sill plates conceal subterranean termites, decode Illinois 765 ILCS 77/ reports & NPMA-33 forms, and avoid costly structural damage."
+title: "Termite Damage in Peoria, IL: Who Inspects It, 765 ILCS 77 & Credits"
+description: "Need someone in Peoria, IL to tell if house damage is from termites? Compare IDPH WDI inspectors vs. home inspectors, Illinois 765 ILCS 77 rules & repair credits."
 pubDate: "Sep 12 2026"
+updatedDate: "Dec 27 2026"
 heroImage: "../../assets/red_flags_hero.jpg"
 ---
 
-Local real estate attorneys and buyer's brokers regularly counsel homebuyers purchasing residential property in North Peoria. Celebrated for its scenic Illinois River bluffs, top-tier schools in Dunlap and Peoria District 150, and picturesque wooded ravines, North Peoria represents one of the region's premier residential corridors. Prospective homebuyers encounter an appealing variety of established homes—from classic 1960s and 1970s two-story Colonials and sprawling brick ranches in Keller and Lake of the Woods to custom walkout executive residences in Charter Oak, Weaverridge, and near Detweiller Park.
+Discovering hollow floor joists, blistered drywall, or mud tubes in a Peoria or North Peoria basement—whether you are in the middle of a **Peoria Area Association of Realtors (PAAR)** inspection contingency or inspecting wood damage in a house you already own—immediately triggers **$5,000 to $52,000+ in uninsured structural stakes**. Standard Illinois homeowners insurance pays **$0.00** for insect destruction, and general home inspectors operating under **IDFPR** standards routinely disclaim wood-destroying insects altogether.
 
-Yet behind mature oak canopies, sweeping suburban lawns, and sturdy brick-and-siding exteriors lies an aggressive, unseen subterranean predator: wood-destroying subterranean insects. North Peoria’s geography—characterized by rolling glacial moraines, heavily forested bluff ravines feeding into the Illinois River valley, and moisture-retaining glacial clay loam subsoils—creates an ideal environment for Eastern Subterranean Termites (*Reticulitermes flavipes*). In North Peoria’s homes, concrete masonry unit (CMU) foundations, walkout basement framing built into hillside slopes, and low-clearance utility crawlspaces provide these destructive pests with direct, concealed highways into primary structural timbers.
+Knowing **who in Peoria, IL can legally tell whether damage to your house came from termites**, how to cross-check the seller's statutory **Illinois Residential Real Property Disclosure Report (`765 ILCS 77/`)** against an **NPMA-33 Wood Destroying Insect (WDI)** report, and how to turn hidden framing exclusions into closing credits protects you from inheriting a five-figure rebuild. *(Educational note from the DisclosurePro Real Estate Research Team: this guide provides Illinois real estate due-diligence information, not legal advice; consult an Illinois real estate attorney for active contract or post-close disputes.)*
 
-In North Peoria’s active residential market, where well-priced family homes often attract multiple offers, buyers can feel rushed through their inspection and contingency periods. Glancing past ambiguous seller annotations on the statutory Illinois Residential Real Property Disclosure Report or accepting a cursory NPMA-33 Wood Destroying Insect report can leave an unsuspecting buyer responsible for catastrophic structural repairs exceeding $52,000. This comprehensive guide breaks down localized termite biology, North Peoria’s architectural vulnerabilities, Illinois disclosure statutes under 765 ILCS 77/, and the hidden financial toll of unaddressed termite destruction.
+---
 
-## The Hidden Threat: Subterranean Termite Risks Across North Peoria
+## Who in Peoria, IL Can Tell Whether Damage to Your House Came From Termites?
 
-North Peoria’s bluff topography, forested ravine moisture, and residential construction methods create significant structural vulnerabilities to subterranean pests.
+When you spot crumbling sill plates, soft floorboards, or suspect wood damage in Peoria or North Peoria, **calling the wrong professional wastes time and leaves structural rot undiagnosed**. Three distinct specialists evaluate termite-related damage in Peoria County—and each has strict legal limits:
 
-### Why Forested Bluff Ravines and Basement Construction Accelerate Infestations
+| Peoria, IL Professional | State License / Standard | What They Can Confirm | What They Do NOT Cover | Typical Cost |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. Structural Pest Control Technician (WDI Inspector)** | Licensed by **Illinois Dept. of Public Health (IDPH)** | Confirms **whether damage came from Eastern subterranean termites** (vs. carpenter ants, wood-boring beetles, or moisture rot), spots active colonies/mud tubes, and issues an official **NPMA-33 WDI Report**. | Does **not** calculate structural load capacity or engineer beam/joist repairs. | **$95 – $195** |
+| **2. General Home Inspector** | Licensed by **IDFPR** (225 ILCS 441) | Flags visible moisture stains, sloping floors, and conducive grade/drainage conditions during a purchase walkthrough. | **Expressly disclaims termites and WDO identification**; will not remove finished basement paneling or pegboard. | $375 – $550 |
+| **3. Structural Engineer (SE / PE)** | Licensed by **IDFPR** | Determines whether confirmed termite-damaged mudsills, girders, or joists are structurally compromised and stamps repair plans for **City of Peoria building permits**. | Does **not** perform chemical pest treatments or issue lender NPMA-33 termite clearances. | **$450 – $1,200** |
 
-Several localized environmental and architectural dynamics heighten termite susceptibility across North Peoria properties:
+**Bottom line for Peoria homeowners and buyers:** Start with an **IDPH-licensed structural pest control inspector** to definitively confirm whether the wood damage is from **Eastern subterranean termites (*Reticulitermes flavipes*)** versus dry rot or carpenter ants. If active or historical structural damage is confirmed on load-bearing framing, bring in an **Illinois-licensed structural engineer** or framing contractor for written repair bids before closing. For a full breakdown of how to read an NPMA-33 form, see our [WDO & WDI Termite Inspection Report Buyer Guide](/blog/termite-inspection-wdo-wdi-report-buyer-guide/).
 
-- **Wooded River Bluff Microclimates and Moisture:** North Peoria is defined by rolling bluffs and deep wooded ravines that drain eastward toward the Illinois River. The surrounding soils consist of dense glacial till, silt, and clay loam that retain substantial moisture following winter snowmelts and spring rainstorms. Subterranean termites require continuous ambient humidity to prevent lethal dehydration; the damp forest floors and decomposing tree roots of North Peoria’s ravines sustain dense subterranean colonies that naturally migrate toward residential foundation perimeters.
-- **Hollow Concrete Block (CMU) and Poured Concrete Basements:** Many homes built from the 1960s through the 1980s across Keller and Lake of the Woods feature basement foundations constructed of concrete masonry units (cinder blocks) or poured concrete walls. Eastern Subterranean Termites exploit the hollow vertical cores of cinder blocks, ascending from the sub-slab footing directly into the untreated wood mudsill (sill plate) without constructing visible mud shelter tubes on the interior basement face.
-- **Walkout Basements and Sloping Grade Earth Contacts:** Many residences in Charter Oak, Weaverridge, and near Detweiller Park are built into rolling hillsides featuring walkout basements or finished daylight lower levels. In these structures, wood framing, band joists, and walkout patio framing often sit within inches of external soil. When decorative landscaping mulch, flowerbeds, or exterior deck stair stringers are installed against exterior siding, subterranean pests gain direct, unhindered access to structural floor framing.
-- **Neighborhood Architectural Vulnerabilities in North Peoria:**
-  - *Keller & Lake of the Woods:* 1960s–1970s traditional two-story homes and brick ranches featuring full basements with finished family rooms where wood paneling, drywall, and drop ceilings conceal foundation perimeter framing.
-  - *Charter Oak & Weaverridge:* 1980s–2000s multi-level executive homes built along wooded ravines, featuring expansive multi-tiered cedar decks, walkout sliding glass door assemblies, and low-clearance crawlspace utility additions.
-  - *Detweiller Park & Dunlap Border:* Properties situated adjacent to mature forest preserves where high subterranean termite populations in fallen timber frequently forage into adjacent residential foundation backfill soils.
+---
 
-### Pest Biology: The Eastern Subterranean Termite in Central Illinois
+## Why North Peoria Ravines, Hollow CMU Blocks & Walkouts Conceal Termites
 
-Homeowners in Peoria County contend primarily with one highly destructive insect species:
+North Peoria's glacial moraine bluffs, wooded Illinois River ravines, and clay-loam subsoils retain heavy spring snowmelt and rain moisture—creating prime habitat for **Eastern subterranean termites (*Reticulitermes flavipes*)**. Colonies containing 200,000 to 1,000,000+ workers survive freezing Peoria County winters by burrowing below the 36-to-42-inch frost line and clustering beneath heated basements, feeding along structural wood year-round.
 
-- **Eastern Subterranean Termites (*Reticulitermes flavipes*):** These social insects establish massive underground colonies containing anywhere from 200,000 to over one million workers. Lacking moisture-retaining cuticles, they desiccate rapidly when exposed to open air. To bridge the gap between damp soil and framing timbers, they construct protective earthen mud shelter tubes composed of fine soil, saliva, and fecal matter over foundation walls, copper plumbing lines, and chimney footings. They feed along the softer springwood grain, hollowing out structural floor joists, primary carrying girders, and mudsills while leaving an exterior layer of wood or paint deceptively intact.
-- **Swarming Patterns in North Peoria:** Winged reproductive alates swarm on warm, sunny spring mornings—typically following a gentle rain shower between April and early June. Finding dozens or hundreds of shed translucent wings on basement windowsills, front entryway floors, or porch steps is an unmistakable sign of a mature, thriving colony nesting beneath or adjacent to the foundation.
+| North Peoria Neighborhood / Area | Dominant Housing & Foundation Type | Primary Concealed Termite Pathway | Typical Risk & Repair Exposure |
+| :--- | :--- | :--- | :--- |
+| **Keller & Lake of the Woods** | 1960s–1970s brick ranches & two-story Colonials on CMU basements | Termites ascend inside **hollow cinder-block (CMU) cores** straight into untreated mudsills behind finished paneling/pegboard. | **High** ($12,000 – $52,000+) |
+| **Charter Oak & Weaverridge** | 1980s–2000s walkout executive homes along wooded slopes | Sloping hillside grades, flowerbeds, and multi-tiered cedar deck stringers bridge soil directly into walkout band joists. | **Moderate–High** ($6,500 – $34,000) |
+| **Detweiller Park & Dunlap Border** | Wooded-lot family homes adjacent to mature oak ravines | Fallen ravine timber sustains dense underground colonies migrating into damp foundation backfill and low utility crawlspaces. | **High** ($8,000 – $40,000+) |
+| **Central / Older Peoria Bluff Corridors** | Pre-1950 brick, stone, and poured-concrete full basements | Degraded masonry mortar joints, damp basement window wells, and concealed fruit-cellar rim joists. | **High** ($10,000 – $45,000) |
 
-<div style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-left: 4px solid #16a34a; padding: 1.5rem; border-radius: 0 8px 8px 0; margin: 2rem 0; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);">
-  <h4 style="margin-top: 0; color: #166534; font-size: 1.1rem; font-weight: 700;">Tired of manually reading 200-page disclosures?</h4>
-  <p style="margin-bottom: 0; color: #15803d; font-size: 1rem;">Let <strong style="color: #166534;">DisclosurePro AI</strong> scan your documents for hidden termite damage, structural issues, and unpermitted work in 10 seconds. <a href="/download" style="color: #16a34a; font-weight: 700; text-decoration: underline;">Try it free today.</a></p>
-</div>
+<aside class="mid-article-cta" aria-label="Scan your Illinois 765 ILCS 77 disclosure packet with DisclosurePro AI">
+  <h3>Reviewing an Illinois 765 ILCS 77 Disclosure &amp; NPMA-33 PDF Right Now?</h3>
+  <p>Upload your 100+ page seller disclosure, general home inspection, and NPMA-33 termite packet to <strong>DisclosurePro AI</strong>—flag buried contradictions, jump to exact PDF page citations, and draft your repair credit request in 10 seconds (1st property free).</p>
+  <div class="mid-article-cta-buttons">
+    <a href="https://play.google.com/store/apps/details?id=ai.disclosurepro.app" target="_blank" rel="noopener noreferrer" class="mid-cta-btn-play" data-gtag-event="play_store_click" data-gtag-label="blog_mid_cta_google_play">Get Free App on Google Play 🚀</a>
+    <a href="/download" class="mid-cta-btn-web" data-gtag-event="blog_cta_click" data-gtag-label="blog_mid_cta_ios_web">iPhone &amp; Web Upload &rarr;</a>
+  </div>
+</aside>
 
-## Illinois Real Estate Disclosure Laws: 765 ILCS 77/ & WDI Reports
+---
 
-Residential property transactions in North Peoria are governed by strict statutory disclosure regulations established under Illinois law to protect prospective homebuyers.
+## Illinois Disclosure Law (`765 ILCS 77/`) & Buried Cross-PDF Contradictions
 
-### The Statutory Framework: 765 ILCS 77/ et seq.
+Under the **Illinois Residential Real Property Disclosure Act (`765 ILCS 77/1 et seq.`)**, residential sellers (1–4 units) must deliver a completed statutory disclosure report prior to contract execution—covered in full in our [Illinois Residential Real Property Disclosure Report (765 ILCS 77) Buyer Guide](/blog/illinois-residential-real-property-disclosure-guide/). Pay sharpest attention to four interrelated disclosures:
 
-Under the Illinois Residential Real Property Disclosure Act (765 ILCS 77/1 et seq.), sellers of residential real estate consisting of one to four units must deliver a completed statutory disclosure report to prospective buyers prior to signing a purchase agreement:
+- **Question 18 (Current Infestations):** *"I am aware of current infestations of termites or other wood-boring insects."*
+- **Question 19 (Structural Insect Defects):** *"I am aware of a structural defect by wood-boring insects."*
+- **Questions 1 & 3 (Basement Moisture & Foundation Defects):** Recurring basement/crawlspace seepage or foundation cracks—the exact moisture source attracting Peoria subterranean colonies.
+- **Remedies Under `765 ILCS 77/55`:** While `765 ILCS 77/25` limits liability to **actual knowledge**, a seller who knowingly makes a false disclosure or conceals known termite destruction is liable for **actual damages, court costs, and reasonable attorney fees**.
 
-- **The Illinois Residential Real Property Disclosure Report:** The statutory disclosure form contains explicit questions regarding structural integrity and pest history:
-  - **Question 18:** *"I am aware of current infestations of termites or other wood-boring insects."*
-  - **Question 19:** *"I am aware of a structural defect by wood-boring insects."*
-  - **Question 20:** *"I am aware of boundary or lot line disputes."*
-  - **Question 1:** *"I am aware of flooding or recurring leakage problems in the crawlspace or basement."*
-  - **Question 2:** *"I am aware that the property is located in a flood plain."*
-  - **Question 3:** *"I am aware of material defects in the basement or foundation (including cracks and bulges)."*
-- **The Actual Knowledge Standard:** Under 765 ILCS 77/25, the seller is not liable for any error, inaccuracy, or omission if the seller had no actual knowledge of the defect. However, if a seller is aware of past termite swarms, has paid for chemical barrier treatments, or has observed hollowed floor framing, they are legally prohibited from concealing that information.
-- **Remedies for Fraudulent Concealment:** Under 765 ILCS 77/55, a person who knowingly violates or fails to perform any duty prescribed by any provision of the Act, or who discloses any information on the report that he or she knows to be false, is liable in the amount of actual damages and court costs, and the court may award reasonable attorney fees to the prevailing party.
-- **Form NPMA-33 Wood Destroying Insect Report:** In Illinois, certified structural pest inspections are documented on Form NPMA-33. The report catalogs active infestations, evidence of previous treatments, visible structural timber damage, and explicitly enumerates all inaccessible areas of the basement, crawlspace, or attic.
+### Common Evasive Phrasing & the Manual Review Trap
 
-### Common Disclosure Evasions in North Peoria Real Estate
+During a compressed PAAR inspection contingency, buyers face a stack of PDFs: the statutory `765 ILCS 77` form, a 50-page IDFPR home inspection, an NPMA-33 WDI report, radon results, and past contractor invoices. Red flags routinely hide across *different* PDFs:
 
-Sellers and listing agents in Peoria County frequently employ minimal or ambiguous phrasing on disclosure documents to fulfill technical legal requirements while minimizing the appearance of structural compromise:
+- **Vague Seller Note:** *"Perimeter chemical barrier applied in 2021 as preventative maintenance."* (Often masks active mud tubes found in a basement workshop—see our [Buying a House With a History of Termites Disclosure Guide](/blog/buying-house-with-termite-history-disclosure-guide/)).
+- **Inspector Access Exclusion:** Page 19 of the NPMA-33 quietly notes *"75% of basement rim joists and sill plates obstructed by finished drywall, pegboard, and fiberglass insulation"*—while the summary page reads "No visible active infestation."
 
-- *"Perimeter chemical barrier applied around south foundation wall in 2021 by local pest control company as preventative maintenance."* (Conceals that the treatment was prompted by active mud tubes discovered in the basement workshop).
-- *"Previous minor moisture rot repaired in basement sill plate near egress window."* (Masks the reality that subterranean termites tunneled through damp timber surrounding an old window frame).
-- *"Basement finished with permits in 2020; foundation walls insulated and paneling installed."* (Disguises the fact that hollow cinder blocks served as a concealed highway for termites into main floor joists).
+Instead of manually cross-referencing 150+ pages of Illinois disclosure answers against buried NPMA-33 inaccessible-area disclaimers before your inspection objection deadline expires, [scan your disclosure and inspection PDFs free with DisclosurePro AI](/download) to isolate cross-document contradictions with exact PDF page numbers in 10 seconds.
 
-## The Manual Review Problem: Concealed Red Flags in Central Illinois Dossiers
+---
 
-A standard North Peoria residential purchase involves reviewing dozens of complex technical and legal documents during a rapid contractual inspection window:
+## Peoria Termite Inspection, Treatment & Structural Repair Costs
 
-- The standard Peoria Area Association of Realtors (PAAR) Residential Purchase Agreement.
-- The statutory Illinois Residential Real Property Disclosure Report.
-- A 40-to-60-page general home inspection report.
-- The certified NPMA-33 Wood Destroying Insect report.
-- Radon testing reports, well and septic inspection certifications (in unincorporated areas), and title commitments.
+Contractor restoration expenses escalate dramatically once subterranean termites move from soil into load-bearing mudsills and floor joists:
 
-### The Inherent Limitation of General Home Inspections in Illinois
+| Service / Structural Scope (Peoria County) | Typical Contractor Cost Range | Who Usually Pays |
+| :--- | :--- | :--- |
+| **IDPH Certified NPMA-33 WDI Inspection** | $95 – $195 | Buyer (often lender-required) |
+| **Liquid Termiticide Trench & CMU Block Core Injection** | $1,400 – $3,600 | Negotiated seller credit |
+| **Sentricon / In-Ground Bait Station Installation** | $1,200 – $2,800 (+ annual renewal) | Buyer or seller transfer |
+| **Localized Sill Plate & Rim Joist Sistering (8–12 LF)** | $4,500 – $14,000 | Seller credit (pre-close) |
+| **Major Load-Bearing Shoring, Sill & Floor Joist Rebuild** | **$18,000 – $52,000+** | **Buyer out of pocket if missed pre-close** |
 
-Many buyers assume that hiring a licensed home inspector provides complete protection against wood-destroying organisms. However, Illinois licensed home inspectors operate under standards of practice established by the Illinois Department of Financial and Professional Regulation (IDFPR) that expressly disclaim pest detection:
+### Real-World Case Study: 1974 Keller Colonial ($52,000 Post-Close Rebuild)
 
-> *"The home inspection is a visual examination of the readily accessible systems and components of a home. The home inspector is not required to observe, identify, or report on wood-destroying organisms, termites, carpenter ants, or pests, nor is the inspector required to dismantle finished basement walls, move insulation, or enter crawlspaces with inadequate clearance."*
+David and Sarah bought a 1974 two-story Colonial near North Knoxville Avenue in **Keller** for $315,000. On the `765 ILCS 77` report, the seller checked "No" to Question 18 (current infestation) but noted: *"Basement rim joist near south wall treated with localized termiticide in 2020; no recurrence observed."* The NPMA-33 noted no visible activity—but disclaimed 75% of the basement perimeter covered by workshop pegboard, shelving, and insulation.
 
-In North Peoria homes featuring finished basements with wood paneling, drywall, or suspended ceiling tiles, structural mudsills and floor joists are completely concealed from view. A general home inspector will not cut exploratory inspection holes. If a prospective buyer does not cross-examine the inaccessible areas listed on the NPMA-33 report against the seller’s responses on the disclosure report, extensive termite destruction remains entirely undetected until floorboards begin to sag.
+Ten months after closing, dining room oak floors sagged and the front door jammed. Removing the workshop shelving exposed Eastern subterranean termites that bypassed the 2020 spot treatment via hollow concrete block cores, consuming 24 linear feet of Douglas fir mudsill and eight 2x10 floor joists:
 
-## Financial Impact: A North Peoria Neighborhood Case Study
+| Itemized Peoria Restoration Component | Out-of-Pocket Cost |
+| :--- | :---: |
+| Emergency Sub-Slab & Hollow Block Core Termiticide Injection | $3,200 |
+| Temporary Hydraulic Floor Jacking & Structural Timber Shoring | $6,800 |
+| Demolition of Basement Workshop Shelving, Paneling & Finishes | $3,600 |
+| Replacement of 24 Linear Feet of Structural Sill Plates | $14,800 |
+| Sistering & Structural Reinforcement of 8 Compromised Floor Joists | $9,400 |
+| Dining Room Subfloor Reconstruction & Hardwood Floor Replacement | $7,200 |
+| Concrete Block Core Filling & Structural Mortar Repair | $4,800 |
+| City of Peoria Building Permits, Architectural Review & Inspections | $2,200 |
+| **Total Out-of-Pocket Structural Rebuild** | **$52,000** |
 
-To understand how subtle disclosure omissions produce devastating out-of-pocket restoration costs, consider this realistic scenario from the **Keller neighborhood in North Peoria**.
+### Pre-Close Repair Credits vs. Post-Close Illinois Lawsuits
 
-### The 1974 Colonial on North Knoxville Avenue
+If you discover past treatment notes or inaccessible basement framing *before* closing, use written IDPH treatment quotes and contractor framing estimates to demand a closing-cost credit rather than letting the seller hire the cheapest handyman—follow our step-by-step [Repair Credit Addendum Negotiation Playbook](/blog/how-to-write-repair-credit-addendum-after-inspection/) and [run a 10-second AI contradiction check on your inspection packet](/download) to assemble a page-cited credit request. If you already closed and found painted-over mud tubes or concealed damage, review our guide on [Undisclosed Termite Damage After Closing & Seller Liability](/blog/undisclosed-termite-damage-after-closing-seller-liability/) before calling a Peoria real estate litigation attorney.
 
-David and Sarah purchased a handsome 1974 two-story Colonial home on North Knoxville Avenue in Keller for $315,000. On the statutory Illinois Residential Real Property Disclosure Report, the seller answered "No" to current infestations (Question 18), but wrote an explanatory note: *"Basement rim joist near south wall treated with localized termiticide in 2020; no recurrence observed."* The accompanying NPMA-33 report noted "no visible active infestation on accessible surfaces," but noted that 75% of the basement perimeter framing was covered by workshop pegboard, built-in shelving, and fiberglass insulation.
+---
 
-Satisfied with the clean inspection summary and assuming the 2020 treatment had permanently resolved the issue, David and Sarah concluded their due diligence without requesting pegboard removal.
+## Frequently Asked Questions About Termite Damage in Peoria, IL
 
-Ten months after closing, Sarah noticed that the solid oak floorboards in the first-floor dining room were sagging, and the exterior front door was sticking in its frame. When an independent structural carpenter removed the basement workshop shelving and pegboard, an alarming disaster was uncovered. Eastern Subterranean Termites had bypassed the shallow 2020 spot treatment by traveling upward through the hollow interior cores of the concrete block foundation wall. Over several years, they had completely consumed 24 linear feet of Douglas fir sill plate, hollowed out eight 2x10 floor joists, and eaten through the subflooring directly supporting the exterior load-bearing wall.
+### Who in Peoria, IL can tell whether damage to my house came from termites?
+An **Illinois Department of Public Health (IDPH)-licensed structural pest control technician** is the right professional to inspect suspect wood and confirm whether damage came from Eastern subterranean termites versus moisture rot, carpenter ants, or wood-boring beetles, documenting findings on Form **NPMA-33**. General Illinois home inspectors (IDFPR-licensed) explicitly exclude pest identification, while an **Illinois-licensed structural engineer** should be hired next if confirmed termite damage affects load-bearing sill plates, girders, or joists.
 
-### Itemized Out-of-Pocket Repair Costs
+### Can subterranean termites survive freezing Peoria and Central Illinois winters?
+Yes. Eastern subterranean termites survive Central Illinois freezes by retreating below the **36-to-42-inch Peoria County frost line**—and residential basements warmed by furnaces, boilers, and hot water pipes keep surrounding foundation backfill warm enough for colonies to feed inside wall framing year-round.
 
-Because the purchase had finalized and the contractual inspection period had elapsed, David and Sarah had to finance all repairs out of pocket:
+### What does Illinois law (`765 ILCS 77/`) require sellers to disclose about termites?
+Under the Illinois Residential Real Property Disclosure Act (`765 ILCS 77/`), sellers must truthfully disclose known current infestations of wood-boring insects (**Question 18**), known structural defects caused by wood-boring insects (**Question 19**), and basement moisture or foundation defects (**Questions 1 & 3**). Under `765 ILCS 77/55`, sellers who knowingly falsify disclosures can be held liable for actual damages, court costs, and reasonable attorney fees.
 
-- **Emergency Sub-Slab and Block Core Termiticide Pressure Injection:** $3,200
-- **Temporary Hydraulic Floor Jacking and Structural Timber Shoring:** $6,800
-- **Demolition of Basement Workshop Shelving, Paneling, and Contaminated Finishes:** $3,600
-- **Replacement of 24 Linear Feet of Structural Sill Plates:** $14,800
-- **Sistering and Structural Reinforcement of 8 Compromised Floor Joists:** $9,400
-- **Dining Room Subfloor Reconstruction and Hardwood Floor Replacement:** $7,200
-- **Concrete Block Foundation Core Filling and Structural Mortar Repair:** $4,800
-- **City of Peoria Building Permits, Architectural Review, and Inspections:** $2,200
-- **Total Financial Impact:** **$52,000**
-
-What appeared to be a minor, resolved disclosure note resulted in a devastating $52,000 structural rebuilding project.
-
-## Frequently Asked Questions about Termites in North Peoria, IL
-
-### 1. Are termite inspections required by Illinois law when buying a home in North Peoria?
-Illinois state law does not legally mandate a pest inspection for cash sales. However, institutional mortgage lenders—including conventional, FHA, and VA loan programs—routinely require a clean NPMA-33 Wood Destroying Insect report before approving loan documents. In North Peoria’s older neighborhoods and wooded ravine settings, where subterranean termites regularly invade hollow concrete block foundations, an independent WDI inspection is essential for every buyer.
-
-### 2. Can subterranean termites survive freezing Central Illinois winters?
-Yes. Subterranean termites survive cold Illinois winters by retreating deep into the soil below the frost line (which typically extends 36 to 42 inches in Peoria County). Additionally, residential basements equipped with central heating boilers, furnaces, or warm water pipes keep adjacent foundation soil warm enough for termites to remain active year-round inside structural wall cavities.
-
-### 3. What legal remedy exists if a North Peoria seller failed to disclose known termite damage?
-Under the Illinois Residential Real Property Disclosure Act (765 ILCS 77/55) and Illinois common law fraud doctrines (fraudulent misrepresentation and concealment), a buyer who proves that a seller knowingly concealed known termite activity or related structural damage can recover actual damages, court costs, and reasonable attorney fees. To prevail in the Peoria County Circuit Court, the buyer must demonstrate that the seller possessed actual knowledge of the defect prior to closing and failed to disclose it in good faith.
-
-### 4. What visible red flags indicate potential termite damage during a North Peoria home tour?
-Homebuyers should watch closely for:
-- Earthen mud shelter tubes crawling up basement concrete block walls, chimney bases, or support posts.
-- Piles of shed translucent wings along basement window wells, cellar steps, or baseboards in the spring.
-- Spongy, springy, or noticeably sloping floorboards, especially near exterior perimeter walls or below bathrooms.
-- Distinct pinholes in drywall or wood baseboards where paper facing appears sunken or blistered.
+### Are NPMA-33 termite inspections mandatory when buying a house in Peoria, IL?
+Illinois law does not mandate a WDI inspection for cash purchases, but **VA loans strictly require** an NPMA-33 inspection and FHA/conventional lenders frequently require clearance whenever a general inspection or appraisal notes conducive wood-to-soil contact or suspected pest damage. Given North Peoria's hollow CMU block foundations and wooded ravines, ordering an independent IDPH NPMA-33 inspection ($95–$195) is essential on every purchase.
