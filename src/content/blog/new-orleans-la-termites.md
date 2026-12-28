@@ -1,119 +1,130 @@
 ---
-title: "The Ultimate Guide to Spotting Termite Damage in New Orleans Real Estate Disclosures"
-description: "Learn how to uncover catastrophic termite damage in New Orleans real estate disclosures. Understand Louisiana Redhibition laws, LREC disclosures, and Formosan termite risks."
+title: "Termite Damage in New Orleans, LA: Who Inspects It, LREC Disclosures & Credits"
+description: "Need someone in New Orleans, LA to tell if house damage is from termites? Compare LDAF WDI inspectors vs. engineers, Formosan carton nests & LREC credits."
 pubDate: "Aug 20 2026"
+updatedDate: "Dec 28 2026"
 heroImage: "../../assets/red_flags_hero.jpg"
 ---
 
-As a real estate attorney and active broker in the New Orleans metropolitan area, I frequently caution buyers: in Orleans Parish, termites are not an abstract risk—they are an unavoidable reality of owning property. New Orleans is globally recognized as the epicenter of **Formosan Subterranean Termite** activity in the continental United States. These voracious insects cause tens of millions of dollars in structural damage across historic and modern homes in the Crescent City every single year.
+Spotting hollow cypress ceiling joists, bubbling plaster, or winged swarmers inside a New Orleans home—whether during a **10-day Louisiana Residential Agreement to Buy or Sell** inspection period or after closing—immediately puts **$8,000 to $64,400+ in uninsured structural timber repairs** on the line. Standard Louisiana homeowners insurance pays **$0.00** for insect damage, and licensed general home inspectors operating under **Louisiana State Board of Home Inspectors (LSBHI)** rules explicitly disclaim wood-destroying insect identification.
 
-Purchasing a home in New Orleans without thoroughly analyzing seller disclosures, Louisiana statutory warranties, and pest inspection histories can lead to financial devastation. In this guide, we explore the biology of Formosan termites in Southeast Louisiana, examine Louisiana's unique real estate disclosure and redhibition statutes, expose misleading disclosures, and provide critical strategies for homebuyer protection.
+Knowing **who in New Orleans, LA can legally tell whether damage to your house came from termites**, how to audit the **LREC Residential Property Disclosure Document (`La. R.S. 9:3196–3200`)** against an official **LDAF Wood Destroying Insect Report (WDIR)**, and why an **As-Is waiver of redhibition** makes pre-close document verification non-negotiable protects you from inheriting an aerial Formosan colony. *(Educational note from the DisclosurePro Real Estate Research Team: this guide provides Louisiana real estate due-diligence information, not legal advice; consult a licensed Louisiana real estate attorney for contract drafting or active redhibition disputes.)*
 
-## The Hidden Threat: Formosan Termites in New Orleans
+---
 
-New Orleans combines extreme humidity, a subtropical climate, an exceptionally high water table, and an architectural heritage constructed predominantly from historic timber. This combination makes Orleans, Jefferson, and St. Bernard Parishes the most aggressive termite zone in North America.
+## Who in New Orleans, LA Can Tell Whether Damage to Your House Came From Termites?
 
-### Why New Orleans's Climate and Historic Architecture Foster Severe Infestations
+When soft floorboards, warped door jambs, or sagging plaster appear in Orleans or Jefferson Parish, **hiring the wrong specialist delays diagnosis and leaves load-bearing rot concealed**. Three distinct licensed professionals evaluate termite-related house damage in New Orleans—and each carries strict statutory boundaries:
 
-Several unique local factors make New Orleans homes highly susceptible to wood-destroying pests:
-- **Subtropical Climate and Torrential Rainfall:** Average annual rainfall exceeding 60 inches, paired with sweltering summers, keeps timber framing at elevated moisture levels ideal for insect colonization.
-- **Historic Architecture:** From French Quarter Creole townhouses and Garden District Greek Revivals to double shotguns in Uptown, the Marigny, and Bywater, historic homes were framed with old-growth cypress and heart pine. While dense cypress resists decay better than modern softwoods, Formosan termites readily consume historic framing when moisture is present.
-- **Pier-and-Beam Foundations:** Historic shotguns rest on brick piers. While elevated crawl spaces provide ventilation, unshielded piers, damp subflooring, and wooden lattice skirting provide direct climbing pathways for subterranean colonies.
-- **The May/June Swarm Season:** Every spring, massive swarms of winged Formosan alates emerge on warm, humid evenings, drawn to streetlights and porch lanterns, entering roof valleys, soffits, and window framing.
+| New Orleans, LA Professional | State License / Authority | What They Can Confirm | What They Do NOT Cover | Typical Fee |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. State-Licensed WDI Pest Inspector** | **Louisiana Dept. of Agriculture & Forestry (LDAF)** — Structural Pest Control Commission | Definitively confirms **whether wood damage came from Formosan subterranean, Eastern subterranean, or drywood termites** (vs. carpenter ants, wood-boring beetles, or moisture rot) and issues the official **LDAF WDIR**. | Does **not** perform structural load calculations or stamp City of New Orleans framing permit drawings. | **$95 – $225** |
+| **2. General Home Inspector** | **Louisiana State Board of Home Inspectors (LSBHI)** | Documents visible roof/flashing leaks, pier settlement, elevated moisture readings, and conducive wood-to-soil clearance issues. | **Expressly disclaims termites and WDO identification**; will not open plaster walls, ceilings, or enclosed soffits. | $400 – $650 |
+| **3. Licensed Structural Engineer (PE)** | **Louisiana Professional Engineering & Land Surveying Board (LAPELS)** | Evaluates structural load capacity of confirmed termite-damaged sills, joists, and roof rafters and stamps repair plans for **City of New Orleans Safety & Permits** and **HDLC** review. | Does **not** apply termiticide treatments or issue lender-accepted LDAF WDIR clearances. | **$500 – $1,400** |
 
-### The Biology and Mechanics of the Formosan Super-Termite
+**Bottom line for New Orleans buyers and homeowners:** Start with an **LDAF-licensed structural pest control inspector** to confirm the exact pest species and whether an active colony is present. If confirmed damage affects load-bearing mudsills, roof rafters, or main beams, bring in a **Louisiana-licensed structural engineer (PE)** before negotiating repair credits or pulling permits. For a deeper breakdown of how these three roles work together nationwide, see our [WDI Inspector vs. Home Inspector vs. Structural Engineer Guide](/blog/who-can-tell-if-house-damage-is-from-termites-inspector-vs-engineer/).
 
-Two main termite species threaten New Orleans real estate:
-1. **Formosan Subterranean Termites (*Coptotermes formosanus*):** Introduced through New Orleans military ports after World War II, Formosans are known as "super-termites." A mature Formosan colony can contain over 5 million individuals and consume a foot of two-by-four framing in a matter of weeks. Crucially, Formosans build aerial **carton nests** inside wall cavities using soil, chewed wood, and saliva, allowing them to survive high above ground without returning to the soil if a roof or plumbing leak provides moisture.
-2. **Native Eastern Subterranean Termites (*Reticulitermes flavipes*):** Slower-moving than Formosans, but capable of extensive damage to mudsills and floor joists over sustained periods.
+---
 
-Because Formosan carton nests can thrive entirely inside second-story walls, attics, or ceiling joists, traditional soil treatments alone are insufficient to protect a home.
+## Why New Orleans Pier-and-Beam Shotguns & Formosan Carton Nests Hide Damage
 
-<div style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-left: 4px solid #16a34a; padding: 1.5rem; border-radius: 0 8px 8px 0; margin: 2rem 0; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);">
-  <h4 style="margin-top: 0; color: #166534; font-size: 1.1rem; font-weight: 700;">Tired of manually reading 200-page disclosures?</h4>
-  <p style="margin-bottom: 0; color: #15803d; font-size: 1rem;">Let <strong style="color: #166534;">DisclosurePro AI</strong> scan your documents for hidden termite damage, structural issues, and unpermitted work in 10 seconds. <a href="/download" style="color: #16a34a; font-weight: 700; text-decoration: underline;">Try it free today.</a></p>
-</div>
+Orleans, Jefferson, and St. Bernard Parishes sit at the continental epicenter of **Formosan Subterranean Termite (*Coptotermes formosanus*)** activity. More than 60 inches of annual rainfall, a shallow Mississippi River water table, and historic timber framing create year-round structural pressure from three destructive species:
 
-## Louisiana Real Estate Disclosure & Redhibition Laws: Critical Protections
+- **Formosan Subterranean Termites (*Coptotermes formosanus*):** Mature colonies exceed 5 million workers and can hollow structural framing in months. Unlike native subterranean termites, Formosans build self-contained **aerial carton nests** from chewed wood, soil, and saliva inside second-story wall cavities, attics, and gallery ceilings—surviving completely detached from the soil whenever a roof flashing drip or condensation line supplies moisture.
+- **Native Eastern Subterranean Termites (*Reticulitermes flavipes*):** Enter through brick pier cracks, unshielded plumbing risers, and damp crawlspace soils, consuming untreated floor joists and perimeter sills from the inside out.
+- **May–June Evening Swarm Season:** On warm, humid spring evenings around Mother's Day, massive Formosan alate swarms gather around porch lanterns and streetlights, slipping directly into roof valleys, louvered vents, and window casings.
 
-Louisiana's legal framework is based on civil law traditions, offering distinct buyer protections and seller requirements governed by **Louisiana Revised Statutes (La. R.S. 9:3196–3200)** and the **Louisiana Civil Code articles on Redhibition (La. C.C. arts. 2520 et seq.)**.
+### New Orleans Neighborhood Termite & Disclosure Risk Matrix
 
-### Mandatory Louisiana Disclosure Documents
+| New Orleans Neighborhood | Dominant Housing & Foundation Type | Primary Concealed Termite Pathway | Typical Repair Exposure |
+| :--- | :--- | :--- | :--- |
+| **Uptown & Garden District** | 1880s–1930s raised double shotguns, camelbacks & Greek Revivals on brick piers | Aerial Formosan carton nests above second-story rear additions, roof valley leaks, and damp cypress sill pockets behind skirting. | **Extreme** ($15,000 – $65,000+) |
+| **French Quarter, Marigny & Bywater** | Historic Creole townhouses, cottages & zero-lot-line brick/timber party walls | Shared parapet/flashing moisture, hidden timber beams embedded in masonry walls, and strict **HDLC/VCC** restoration requirements. | **Extreme** ($20,000 – $75,000+) |
+| **Mid-City, Bayou St. John & Carrollton** | Raised Craftsman bungalows & early-20th-century shotguns on low brick piers | Tight, low-clearance crawlspaces marked "inaccessible" on WDI diagrams, sagging sills, and high seasonal groundwater. | **High** ($10,000 – $48,000) |
+| **Lakeview, Gentilly & Metairie Border** | Post-Katrina elevated pilings & 1950s–1980s slab-on-grade ranch homes | Slab plumbing bath-trap penetrations, hairline clay-subsidence slab cracks, and unsealed brick veneer weep gaps. | **High** ($8,000 – $42,000) |
 
-When buying residential real estate in New Orleans, you must evaluate:
-- **Louisiana Real Estate Commission (LREC) Residential Property Condition Disclosure Document:** A mandatory statutory disclosure form where the seller must declare known structural defects, including specific questions regarding *"wood destroying insects or organisms,"* active or prior infestations, past treatments, structural repairs, and whether a current transferable termite contract is in place.
-- **Louisiana Department of Agriculture and Forestry (LDAF) Wood Destroying Insect (WDI) Report:** An official report completed by a state-licensed pest control operator detailing active infestations, past damage, visual obstructions, and conducive moisture conditions.
-- **The Termite Contract Certificate:** Verification of whether the property has an active "repair and retreat" or "retreat-only" warranty with a licensed pest control firm.
+<aside class="mid-article-cta" aria-label="Scan your Louisiana LREC disclosure packet with DisclosurePro AI">
+  <h3>Reviewing a Louisiana LREC Disclosure &amp; LDAF WDIR PDF Right Now?</h3>
+  <p>Upload your 150+ page seller disclosures, general home inspection, LDAF termite report, and renewal invoices to <strong>DisclosurePro AI</strong>—spot buried red flags, verify exact PDF page numbers, and draft your repair credit request in 10 seconds (1st property free).</p>
+  <div class="mid-article-cta-buttons">
+    <a href="https://play.google.com/store/apps/details?id=ai.disclosurepro.app" target="_blank" rel="noopener noreferrer" class="mid-cta-btn-play" data-gtag-event="play_store_click" data-gtag-label="blog_mid_cta_google_play">Get Free App on Google Play 🚀</a>
+    <a href="/download" class="mid-cta-btn-web" data-gtag-event="blog_cta_click" data-gtag-label="blog_mid_cta_ios_web">iPhone &amp; Web Upload &rarr;</a>
+  </div>
+</aside>
 
-### Louisiana Redhibition Laws: What Every Buyer Must Understand
+---
 
-Under **Louisiana Civil Code article 2520**, a seller warrants the buyer against redhibitory defects. A defect is redhibitory when it renders the property so inconvenient or useless that it must be presumed the buyer would not have purchased it, or would have paid a lower price.
-- If a seller concealed known termite damage, the buyer can sue for rescission of the sale, return of the purchase price, damages, and attorney's fees under La. C.C. art. 2545.
-- However, standard Louisiana purchase agreements often include an **"As-Is with Waiver of Redhibition"** clause. If you sign this waiver, you surrender your right to sue the seller for redhibitory defects unless you can prove actual fraud and intentional concealment.
+## Louisiana Disclosure Laws (`La. R.S. 9:3198`), Redhibition & Cross-PDF Traps
 
-### What New Orleans Sellers Reveal vs. What They Conceal
+Louisiana follows a civil-law framework combining statutory property disclosures (**`La. R.S. 9:3196–3200`**) with the Civil Code warranty against redhibitory defects (**`La. C.C. arts. 2520–2548`**)—covered in full in our [Louisiana Property Disclosure Document & Formosan Termite Guide](/blog/louisiana-residential-property-disclosure-formosan-termite-guide/).
 
-Because sellers fear lost sales or redhibition claims, evasive phrasing is common:
-- *"Active termite contract maintained annually with reputable company"* (omitting that the contract was renewed specifically because recurring Formosan activity was discovered in the attic).
-- *"Minor historic termite damage noted in subfloor; no active insects"* (downplaying that carrying sills have lost 60% of their structural load capacity).
-- *"Repaired plaster and repainted gallery ceiling"* (covering over an active aerial carton nest behind exterior moldings).
+### What Sellers Must Disclose vs. What "As-Is" Waivers Eliminate
 
-## The Manual Review Problem: Red Flags in Massive Packets
+- **LREC Residential Property Disclosure Document:** Sellers must answer direct questions about known past or present wood-destroying insect infestations, resulting structural damage, prior chemical or bait treatments, and whether a current **transferable termite contract** exists.
+- **The "Retreat-Only" vs. "Retreat-and-Repair" Trap:** Seeing *"active termite contract maintained annually"* on the LREC form does **not** mean structural framing is insured. Most New Orleans contracts are **retreat-only**—the pest operator will re-apply chemicals if live termites return, while leaving `$40,000+` in timber replacement 100% on the homeowner.
+- **Louisiana Redhibition (`La. C.C. art. 2520`) & As-Is Waivers (`La. C.C. art. 2548`):** By default, Louisiana law warrants buyers against hidden defects so serious they would not have bought the home (or would have paid less). However, almost every New Orleans sale includes a signed **As-Is Waiver of Redhibition**, cutting off warranty recovery unless the buyer proves **actual seller knowledge and deliberate concealment (fraud)** under `La. C.C. art. 2545` and `art. 2548`.
 
-In New Orleans real estate transactions, disclosure packets frequently exceed 250 pages, combining:
-- The multi-page LREC Property Disclosure
-- Extensive general home inspection reports with elevated crawl space photos
-- Official LDAF WDI reports with architectural diagrams
-- Historic District Landmarks Commission (HDLC) permits and violation notices
-- Elevation certificates and complex flood insurance documentation
+### How Contradictions Hide Across 200+ Page New Orleans Packets
 
-### How Subtle Red Flags Slip Through the Cracks
+During a compressed 10-day inspection period, buyers juggle the LREC Disclosure, an LSBHI home inspection, an LDAF WDIR diagram, HDLC notices, elevation certificates, and past pest renewal invoices. Critical red flags routinely split across separate PDFs:
 
-Crucial warnings about Formosan activity are easily overlooked in dense paperwork:
-- An LDAF inspector might check: *"Inaccessible wall voids in second-story rear addition; moisture meter readings elevated."* If you miss this note, you could purchase a home with an active carton nest inside second-story wall framing.
-- An older termite renewal invoice attached to the disclosures might list *"spot-treated wall void in master bedroom with foam termiticide,"* contradicting the seller's clean disclosure assertion.
+- **LREC Disclosure claims:** *"Minor historic termite marking in subfloor repaired in 2021; active termite contract maintained."*
+- **Page 2 of the LDAF WDIR notes:** *"Inaccessible wall voids in second-story rear camelback; elevated moisture reading near master ceiling flashing; no visible mud tubes on accessible foundation piers."*
+- **Attached 2023 Pest Invoice fine print reveals:** *"Spot-foamed master bedroom wall void for Formosan activity; contract is retreat-only."*
 
-Manually cross-referencing these complex documents within the standard 10-day inspection window creates substantial risk of error.
+Instead of manually cross-referencing 200+ pages of LREC answers, LDAF exclusion diagrams, and pest-bond fine print before your inspection deadline expires, [scan your Louisiana disclosure and inspection PDFs free with DisclosurePro AI](/download) to flag cross-document contradictions and jump to exact PDF page citations in 10 seconds.
 
-## Financial Impact: A New Orleans Neighborhood Case Study
+---
 
-To understand how hidden termite damage impacts New Orleans homeowners, consider this realistic case study from **Uptown New Orleans**.
+## New Orleans Termite Inspection, Treatment & Structural Rebuild Costs
 
-### The Uptown Double Shotgun Disaster
+Once Formosan colonies migrate from soil or roof leaks into load-bearing cypress sills, ridge beams, and ceiling joists, repair costs escalate rapidly:
 
-Jacques and Camille purchased a converted 1912 Victorian double shotgun near Magazine Street in Uptown for ,000. The seller completed the LREC disclosure form, marking that the property had an active termite contract and noting: *"Historic non-active wood beetle and termite marking in subfloor repaired in 2021."* The purchase agreement included an As-Is clause with a standard waiver of redhibition.
+| New Orleans Inspection, Treatment, or Repair Scope | Typical Local Cost Range | Who Usually Pays |
+| :--- | :--- | :--- |
+| **LDAF-Licensed Wood Destroying Insect Report (WDIR)** | $95 – $225 | Buyer (lender-required on VA/FHA) |
+| **In-Ground Bait Station System (Sentricon / Trelona)** | $1,500 – $3,200 (+ annual renewal) | Negotiated or contract transfer |
+| **Perimeter Liquid Trenching & Wall-Void Foam Injection** | $2,400 – $5,500 | Seller credit pre-close |
+| **Whole-Structure Tent Fumigation (Aerial Carton / Drywood)** | $3,500 – $7,800 | Seller credit pre-close |
+| **Pier-and-Beam Mudsill & Subfloor Joist Sistering (10–20 LF)** | $7,500 – $22,000 | Seller credit pre-close |
+| **Aerial Carton Nest Roof Rafter, Ceiling & HDLC Rebuild** | **$25,000 – $65,000+** | **Buyer out of pocket if missed** |
 
-During their inspection contingency, an LDAF WDI inspection found *"no active subterranean termite mud tubes on foundation piers."* Reassured by the active contract and clean pier inspection, the buyers finalized the transaction.
+### Case Study: 1912 Uptown Double Shotgun ($64,400 Out-of-Pocket Rebuild)
 
-Seven months later, following a heavy summer rainstorm, the ceiling of the rear master suite began sagging. When a contractor opened the ceiling drywall, they uncovered a massive, active Formosan aerial carton nest. The termites had entered through a minor roof flashing leak and hollowed out nine ceiling joists, the main roof ridge beam, and the rear exterior wall framing. The "repaired historic damage" mentioned in the disclosure had ignored the active colony living above the ceiling.
+Consider a **$540,000** converted 1912 Victorian double shotgun near Magazine Street in **Uptown New Orleans**. On the LREC disclosure, the seller checked that the home had an active termite contract and noted: *"Historic non-active wood beetle and termite marking in subfloor repaired in 2021."* The contract included a standard As-Is waiver of redhibition.
 
-### Itemized Out-of-Pocket Repair Costs
+During the inspection period, the LDAF WDIR reported *"no active subterranean mud tubes on foundation piers"*—but flagged inaccessible second-story ceiling voids. Reassured by the active pest bond, the buyers closed without pulling the underlying pest contract or ordering thermal/moisture imaging of the rear camelback. Seven months later, summer rain caused the master ceiling to sag, exposing a massive Formosan aerial carton nest that had entered via a flashing leak and hollowed nine ceiling joists, the ridge beam, and rear wall framing. Because the bond was **retreat-only** and redhibition was waived, the buyers absorbed the full rebuild:
 
-Because Jacques and Camille had signed an As-Is waiver of redhibition and the pest company's contract was "re-treatment only" (excluding structural repair coverage), the buyers had to pay for repairs out of pocket:
+| Itemized New Orleans Restoration Component | Out-of-Pocket Cost |
+| :--- | :---: |
+| Specialized Formosan Wall-Void Foaming & Tent Fumigation | $6,200 |
+| Structural Engineering Plans & City of New Orleans Safety & Permits | $3,500 |
+| Historic District Landmarks Commission (HDLC) Architectural Review | $1,800 |
+| Temporary Roof Shoring & Hydraulic Support Jacking | $5,400 |
+| Replacement of Roof Rafters, Ridge Beam & Nine Ceiling Joists | $21,500 |
+| Exterior Cypress Siding Replacement & Historic Millwork Milling | $9,800 |
+| Interior Plaster Restoration, Drywall & Historic Trim Finishing | $10,200 |
+| Two Months Temporary Rental Accommodations During Construction | $6,000 |
+| **Total Out-of-Pocket Structural Rebuild** | **$64,400** |
 
-- **Specialized Formosan Wall Void Foaming & Tent Fumigation:** ,200
-- **Structural Engineering Plans & City of New Orleans Safety Permitting:** ,500
-- **Historic District Landmarks Commission (HDLC) Architectural Review:** ,800
-- **Temporary Roof Shoring & Hydraulic Support Jacking:** ,400
-- **Replacement of Roof Rafters, Ridge Beam, & Ceiling Joists:** ,500
-- **Exterior Cypress Siding Replacement & Historic Millwork Milling:** ,800
-- **Interior Plaster Restoration, Drywall, & Historic Trim Finishing:** ,200
-- **Two Months Temporary Rental Accommodations During Construction:** ,000
+### Pre-Close Credit Negotiation vs. Post-Close Redhibition Lawsuits
 
-**Total Out-of-Pocket Cost: ,400**
+Litigating undisclosed termite fraud in Orleans Parish Civil District Court routinely costs **$15,000 to $50,000+ in legal and expert fees** with no guarantee of proving the seller had actual prior knowledge. Catching an inaccessible-area exclusion or retreat-only bond *before* closing gives you concrete leverage: [run a 10-second AI contradiction check on your inspection reports](/download) to pull exact page citations, pair them with licensed contractor bids, and negotiate a clean closing credit using our [Repair Credit Addendum Negotiation Playbook](/blog/how-to-write-repair-credit-addendum-after-inspection/).
 
-Had Jacques and Camille scrutinized the previous pest contract's "retreat-only" disclaimer and ordered a thermal-imaging inspection of the upper ceilings during their due diligence period, they could have required full structural repairs as a condition of sale.
+If you already closed and uncovered painted-over mud tubes, fresh plaster patches hiding active Formosan galleries, or undisclosed pest invoices, review our guides on [Undisclosed Termite Damage After Closing & Seller Liability](/blog/undisclosed-termite-damage-after-closing-seller-liability/) and [Seller Disclosure Fraud & Nondisclosure Remedies](/blog/seller-disclosure-fraud-nondisclosure-remedies/) to preserve evidence before consulting a Louisiana real estate litigation attorney.
 
-## Frequently Asked Questions about Termites in New Orleans
+---
 
-**1. What is the difference between a "repair and retreat" and "retreat-only" termite contract in New Orleans?**
-A "repair and retreat" contract obligates the pest control company to pay for both chemical eradication and structural repairs if termites cause new damage while the bond is active. A "retreat-only" contract only covers the cost of applying chemicals to kill the insects, leaving all structural repair costs entirely to the homeowner.
+## Frequently Asked Questions About Termite Damage in New Orleans, LA
 
-**2. Can Formosan termites live in a house without touching the soil?**
-Yes. Unlike native subterranean termites, Formosan termites can establish aerial colonies (carton nests) inside wall voids and roof rafters if they have a consistent moisture source, such as a roof leak or plumbing drip.
+### Who in New Orleans, LA can tell whether damage to my house came from termites?
+An **LDAF-licensed structural pest control inspector** is the qualified professional to inspect damaged wood in New Orleans and confirm whether it came from Formosan subterranean termites, Eastern subterranean termites, drywood termites, or moisture rot—documenting findings on an official **LDAF Wood Destroying Insect Report (WDIR)**. General LSBHI home inspectors expressly exclude pest identification, while a **Louisiana-licensed structural engineer (PE)** should be retained next if confirmed termite damage compromises load-bearing sills, joists, or rafters.
 
-**3. Does the Louisiana As-Is clause protect a seller who hid termite damage?**
-No. Under Louisiana Civil Code article 2548, an As-Is exclusion of warranty is ineffective if the seller knew of the defect and deliberately concealed it. However, the buyer bears the legal burden of proving the seller had actual knowledge prior to closing.
+### What is the difference between a retreat-only and a repair-and-retreat termite contract in New Orleans?
+A **repair-and-retreat contract** obligates the pest control company to pay for both chemical eradication and structural timber repairs (subject to policy caps and exclusions) if termites cause new damage while the bond stays active. A **retreat-only contract** covers only chemical re-application—leaving `$15,000–$65,000+` in framing, plaster, and HDLC restoration costs entirely to the homeowner.
 
-**4. How can I verify if an active termite contract in New Orleans is transferable?**
-Request a copy of the original contract from the seller and contact the pest control provider directly before closing. Confirm the annual renewal fee, transfer fee, inspection schedule, and whether the policy provides structural repair coverage.
+### Does a Louisiana As-Is waiver of redhibition protect a seller who concealed Formosan termite damage?
+No. Under **Louisiana Civil Code article 2548**, an As-Is exclusion of warranty is ineffective when the seller knew of the redhibitory defect and deliberately failed to disclose or concealed it. However, proving actual knowledge after closing requires hard evidence—such as subpoenaed pest treatment invoices or contractor estimates—which is why verifying WDIR exclusions and prior pest records before closing is far safer and cheaper.
+
+### When should I hire a New Orleans termite damage lawyer versus negotiating a pre-close credit?
+If you are still inside your Louisiana inspection period, you rarely need a litigator—use an LDAF WDIR, thermal moisture check, and written framing bids to negotiate a seller credit or terminate cleanly. Consider consulting a **New Orleans real estate litigation attorney** if you already closed and discovered substantial concealed Formosan structural damage backed by proof of seller knowledge, pest-inspector negligence on an LDAF WDIR, or a denied repair-bond claim.

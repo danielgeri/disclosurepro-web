@@ -1,139 +1,122 @@
 ---
-title: "The Ultimate Guide to Spotting Termite Damage in Palm Coast Real Estate Disclosures"
-description: "Buying real estate in Palm Coast, Florida? Learn how Flagler County canal networks, high water tables, and Formosan termites threaten homes, decode Florida disclosure laws, and protect your investment."
+title: "Termites in Palm Coast, FL: FDACS-13645 WDO, Johnson v. Davis & Credits"
+description: "Buying in Palm Coast, FL? Spot Formosan & drywood termites in canal CBS homes, decode FDACS-13645 WDO & Johnson v. Davis disclosures, and win $5k–$37k credits."
 pubDate: "Oct 04 2026"
+updatedDate: "Dec 28 2026"
 heroImage: "../../assets/red_flags_hero.jpg"
 ---
 
-As an experienced Florida real estate attorney and active Flagler County broker representing residential buyers across Northeast Florida, I routinely guide purchasers through home acquisitions in Palm Coast. Known for its extensive master-planned canal communities, pristine coastal hammocks, and laid-back coastal lifestyle, Palm Coast is one of Florida's fastest-growing residential markets. From waterfront saltwater canal homes in the Palm Harbor "C" and "F" sections to golf course properties in Pine Lakes, Grand Haven, and Matanzas Woods, buyers from across the country flock here for coastal suburban living.
+Waiving an independent **Florida Wood-Destroying Organism (WDO)** inspection—or trusting a seller's claim of an *"active annual termite bond"*—can saddle a **Palm Coast, FL** homebuyer with **$5,000 to $37,300+ in uninsured roof truss, furring strip, and wall-cavity rebuilds**. Standard Florida homeowners insurance pays **$0.00** for insect destruction, and general home inspectors routinely exclude wood-destroying organisms from their scope.
 
-However, behind Palm Coast’s picturesque waterways, mature live oaks, and stucco-finished facades lies an aggressive structural threat: destructive subterranean and drywood termites. Flagler County sits squarely within an extreme termite activity zone. Northeast Florida’s subtropical climate—characterized by intense summer heat, prolonged rainy seasons, saturated coastal soils, and a municipal network of more than 125 miles of saltwater and freshwater canals—creates an ideal habitat for wood-destroying pests. Homeowners in Palm Coast must contend not only with native Eastern subterranean termites (*Reticulitermes flavipes*) and Florida drywood termites (*Cryptotermes cavifrons*), but also with voracious, invasive Formosan subterranean termites (*Coptotermes formosanus*).
+Across Flagler County's 125+ miles of saltwater and freshwater canals, saturated sandy soils and subtropical humidity fuel native **Eastern subterranean**, **Florida drywood**, and invasive **Formosan subterranean** termite colonies—even inside Concrete Block Structure (CBS) homes. Knowing how to enforce ***Johnson v. Davis*** disclosure duties during your **10-to-15-day FAR/BAR "AS IS" inspection period**, decode an official **FDACS Form 13645 WDO Report**, and turn buried attic exclusions into repair credits protects your equity before closing. *(Educational note from the DisclosurePro Real Estate Research Team: this guide provides Florida real estate due-diligence information, not legal advice; consult a Florida real estate attorney for contract interpretation or active post-close disputes.)*
 
-Under Florida’s landmark legal precedent established in *Johnson v. Davis*, residential sellers have an affirmative duty to disclose known latent defects that materially affect property value. Yet in Palm Coast’s active real estate environment, historical structural pest damage is frequently minimized behind ambiguous seller remarks such as "property maintained under annual preventative pest service contract" or "minor fascia board repaired prior to recent exterior paint." Waiving an independent Florida Wood-Destroying Organism (WDO) inspection or overlooking these subtle disclosure notes can leave a buyer facing hollowed roof trusses, destroyed furring strips, and out-of-pocket restoration expenses exceeding $37,000.
+---
 
-## Flagler County Structural Hazards: Subterranean and Formosan Termites in Palm Coast
+## Why Palm Coast Canals, CBS Furring Strips & Attic Trusses Hide Termites
 
-Protecting your investment when buying in Palm Coast requires an understanding of how Flagler County coastal hydrology, canal proximity, and Concrete Block Structure (CBS) homes interact with destructive wood-destroying organisms.
+Many out-of-state buyers assume Palm Coast's Concrete Block Structure (CBS) exterior walls make homes termite-proof. In Flagler County, masonry block only hides the early feeding path—it never stops colonies from reaching the interior structural wood that holds the home together:
 
-### Biology and Mechanics of Northeast Florida Termite Species
+- **Formosan Subterranean Termites (*Coptotermes formosanus*):** Colonies exceeding several million insects forage through microscopic slab plumbing penetrations and build above-ground **carton nests** inside wall cavities and roof truss pockets, surviving without continuous soil contact wherever condensation or roof leaks occur.
+- **Eastern Subterranean Termites (*Reticulitermes flavipes*):** Nest deep in damp canal-bordering sandy soils and climb concrete stem walls, bath traps, and utility cold joints via earthen mud tubes to consume interior **1x2 wooden furring strips**, baseboards, door frames, and wood partition walls behind painted drywall.
+- **Florida Drywood Termites (*Cryptotermes cavifrons*):** Need zero ground contact. Swarmers enter directly through attic soffit vents and fascia joints, hollowing prefabricated roof trusses and dropping six-sided sand-like fecal pellets (frass) onto window sills or attic hatches.
 
-Residential properties in Flagler County face significant threats from three distinct termite varieties:
+### Palm Coast Neighborhood Termite & Structural Risk Matrix
 
-- **Formosan Subterranean Termites (*Coptotermes formosanus*):** Known colloquially as "super termites," Formosan colonies can contain several million insects. They forage over vast underground territories and consume structural lumber at multiple times the rate of native subterranean species. Unlike native species, Formosan termites frequently build above-ground "carton nests" inside wall cavities and attic spaces using chewed wood, soil, and saliva, allowing them to survive and reproduce without daily contact with soil.
-- **Eastern Subterranean Termites (*Reticulitermes flavipes*):** The most common native species in Florida, these pests nest deep in sandy coastal soils. To access building framing while protecting themselves from open air and sunlight, worker termites build earthen mud tubes across concrete foundation stem walls, slab edges, and interior plumbing pipes.
-- **Florida Drywood Termites (*Cryptotermes cavifrons*):** Drywood termites require no ground contact or soil moisture. Swarming reproductives enter homes through attic soffit vents, gable vents, and roof eave trim, tunneling directly into structural roof trusses, ceiling joists, and door jambs.
-- **CBS Construction and the Furring Strip Vulnerability:** Most single-family homes in Palm Coast are constructed with Concrete Block Structure (CBS) exterior walls. However, drywall is fastened to vertical 1x2 wooden furring strips anchored to the masonry block. Subterranean termites penetrate slab hairline cracks and feed quietly on these furring strips, wooden baseboards, and interior wood-framed partition walls behind finished drywall without early exterior detection.
+| Palm Coast Neighborhood / Section | Dominant Housing & Foundation Stock | Primary Concealed Termite Pathway | Typical Repair Exposure |
+| :--- | :--- | :--- | :--- |
+| **Palm Harbor ("C" & "F" Saltwater Canals)** | 1980s–2000s CBS slab-on-grade waterfront homes with seawalls | High coastal water tables keep perimeter soils saturated; termites enter slab bath traps and hollow drywall furring strips & rear lanai headers. | **Extreme** ($10,000 – $38,000+) |
+| **Pine Lakes & Cypress Knoll** | 1980s–1990s golf-course CBS ranches & frame additions | Aging monolithic slab hairline cracks, mature oak mulch against stem walls, and low-clearance attics limiting truss-end visual inspection. | **High** ($6,500 – $32,000) |
+| **Grand Haven & Hammock Dunes Corridor** | Coastal custom stucco/CBS homes & multi-story frame upper levels | Moisture-trapping exterior stucco weep screeds, wood-framed second stories, and coastal salt-air fascia decay inviting drywood swarmers. | **High** ($8,000 – $40,000+) |
+| **Matanzas Woods & Lehigh Woods** | 1990s–2020s CBS single-family subdivisions near wooded swales | Freshwater drainage swales, sprinkler overspray saturating perimeter stem walls, and unsealed garage expansion joints. | **Moderate–High** ($5,000 – $26,000) |
 
-### Palm Coast Architectural and Environmental Accelerators
+### Who in Palm Coast, FL Can Confirm Whether House Damage Came From Termites?
 
-Specific environmental features and architectural characteristics in Palm Coast amplify structural pest risks:
+| Flagler County Professional | Florida License / Standard | What They Can Confirm | What They Do NOT Cover | Typical Fee |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. Florida-Licensed WDO Pest Inspector** | **FDACS Chapter 482** certified operator | Confirms **active/past subterranean, Formosan, or drywood termites**, wood-decaying fungi, and issues official **FDACS Form 13645**. | Does **not** engineer truss repairs or sign off on City of Palm Coast structural permits. | **$95 – $200** |
+| **2. General Home Inspector** | **Florida DBPR** licensed home inspector | Evaluates roof, 4-Point, Wind Mitigation, plumbing leaks, and visible moisture/fascia stains. | **Expressly disclaims WDO / termite identification**; does not probe covered furring strips or buried truss ends. | $375 – $575 |
+| **3. Licensed Structural Engineer (PE)** | **Florida Board of Professional Engineers (FBPE)** | Calculates remaining load capacity on compromised roof trusses, tie-beams, and headers; stamps engineered repair drawings. | Does **not** perform chemical treatments or issue FDACS-13645 lender clearances. | **$450 – $1,250** |
 
-- **Extensive Saltwater and Freshwater Canal Networks:** Palm Coast is famous for its extensive canal system, especially throughout the "C" and "F" sections of Palm Harbor. Properties bordering these canals have high subterranean water tables and persistently damp perimeter soils, which provide subterranean termite colonies with an endless water supply directly adjacent to foundation slabs.
-- **Slab-on-Grade Cold Joints and Utility Penetrations:** Mid-1980s through 2000s homes in Palm Coast feature monolithic concrete slab foundations. Over decades, thermal expansion and soil settling create microscopic fissures around sanitary sewer pipes, bath traps, and irrigation manifolds, giving termites direct pathways through the slab.
-- **Attic Microclimates and Wood Truss Aging:** Extreme heat and humidity in Palm Coast attics during summer months accelerate wood drying and micro-cracking in prefabricated roof trusses. This creates ideal nesting timber for drywood swarmers entering through unshielded soffits.
-- **Landscape Mulch and Wood Decks Bordering Foundations:** Lush coastal landscaping featuring wood bark mulch, pine straw, and untreated wooden pool decks built against exterior stem walls creates continuous moisture corridors and wood food sources directly against the home.
+<aside class="mid-article-cta" aria-label="Scan your Florida SPDR disclosure packet with DisclosurePro AI">
+  <h3>Reviewing a Florida SPDR Disclosure &amp; FDACS-13645 WDO PDF Right Now?</h3>
+  <p>Upload your 120+ page FAR/BAR contract, Florida Seller's Property Disclosure, home inspection, and FDACS-13645 WDO packet to <strong>DisclosurePro AI</strong>—spot buried attic exclusions, verify exact PDF page numbers, and build your repair credit request in 10 seconds (1st property free).</p>
+  <div class="mid-article-cta-buttons">
+    <a href="https://play.google.com/store/apps/details?id=ai.disclosurepro.app" target="_blank" rel="noopener noreferrer" class="mid-cta-btn-play" data-gtag-event="play_store_click" data-gtag-label="blog_mid_cta_google_play">Get Free App on Google Play 🚀</a>
+    <a href="/download" class="mid-cta-btn-web" data-gtag-event="blog_cta_click" data-gtag-label="blog_mid_cta_ios_web">iPhone &amp; Web Upload &rarr;</a>
+  </div>
+</aside>
 
-### Seasonal Swarming Cycles and Physical Red Flags
+---
 
-Homebuyers touring Palm Coast properties should look out for visible signs of termite infestation:
+## Florida Disclosure Law (`Johnson v. Davis`), FAR/BAR As-Is & Cross-PDF Traps
 
-- **Spring and Summer Swarming Windows:** Subterranean termites swarm on warm, humid afternoons between February and May, while Formosan termites produce massive swarms around exterior lights on humid evenings between May and July. Drywood termites typically swarm during warm evenings throughout the summer.
-- **Drywood Termite Frass (Droppings):** Small, uniform, six-sided fecal pellets resembling fine sand, coarse salt, or ground pepper collecting along baseboards, window sills, or underneath attic access openings.
-- **Earthen Mud Tubes on Concrete:** Red-brown mud tubes climbing exterior stucco stem walls, around water heater slab knockouts, or inside garage walls.
-- **Spongy or Blistered Baseboards:** Baseboards that dent easily when pressed or wall paint that appears bubbled, wavy, or peeled without obvious plumbing leaks.
+Florida abolished strict residential "buyer beware" rules in ***Johnson v. Davis*, 480 So. 2d 625 (Fla. 1985)**—explained in depth in our [Florida Seller Property Disclosure & Johnson v. Davis Guide](/blog/florida-johnson-v-davis-sellers-disclosure-guide/).
 
-<div style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-left: 4px solid #16a34a; padding: 1.5rem; border-radius: 0 8px 8px 0; margin: 2rem 0; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);">
-  <h4 style="margin-top: 0; color: #166534; font-size: 1.1rem; font-weight: 700;">Tired of manually reading 200-page disclosures?</h4>
-  <p style="margin-bottom: 0; color: #15803d; font-size: 1rem;">Let <strong style="color: #166534;">DisclosurePro AI</strong> scan your documents for hidden termite damage, structural issues, and unpermitted work in 10 seconds. <a href="/download" style="color: #16a34a; font-weight: 700; text-decoration: underline;">Try it free today.</a></p>
-</div>
+- **Affirmative Duty to Disclose Known Latent Defects:** When a residential seller knows of facts materially affecting property value that are not readily observable to the buyer—including prior termite infestations, concealed truss damage, or localized treatments—the seller **must disclose them**.
+- **FAR/BAR "AS IS" Contracts Do NOT Excuse Concealment:** Even when a Palm Coast deal uses the standard Florida Realtors / Florida Bar **"AS IS" Residential Contract**, *Johnson v. Davis* still binds the seller. "As-Is" only removes the seller's obligation to perform repairs—never the duty to tell the truth on **Section 11 (Wood-Destroying Organisms)** of the Florida Seller's Property Disclosure (SPDR).
+- **Actual Knowledge Hurdle & Inaccessible-Area Fine Print:** Under Florida law, sellers are only liable for defects within their *actual knowledge*. Meanwhile, an official **FDACS Form 13645 WDO Report** only covers visible, unobstructed areas—learn how to decode obstructed-area boxes in our [WDO & WDI Termite Inspection Report Buyer Guide](/blog/termite-inspection-wdo-wdi-report-buyer-guide/).
 
-## Florida Real Estate Disclosure Laws: Legal Obligations in Flagler County
+### Common Evasive Phrasing Hidden Across Separate PDFs
 
-Residential property transactions in Palm Coast are governed by established Florida common law and statutory standards governing seller disclosures.
+During a tight 10-to-15-day Flagler County inspection window, contradictions split across the SPDR, a 50-page general inspection, an FDACS-13645 WDO report, and termite-bond renewal certificates:
 
-### The Landmark Johnson v. Davis Disclosure Rule
+- **SPDR Section 11 notes:** *"Annual termite bond maintained; localized preventative treatment in 2021; no structural repairs required."* (Many Florida bonds are **retreat-only**, covering zero dollars of damaged wood.)
+- **General Home Inspection (Page 19) notes:** *"Attic viewed from hallway scuttle only; deep truss tails obscured by low pitch and blown fiberglass insulation."*
+- **Seller Repair Receipts note:** *"Soffit and fascia boards replaced prior to 2023 exterior repaint."* (Frequently masks termite travel directly from fascia into interior roof truss ends.)
 
-Florida real estate disclosure law is anchored by the Florida Supreme Court’s definitive decision in ***Johnson v. Davis*, 480 So. 2d 625 (Fla. 1985)**:
-- **Affirmative Legal Duty to Disclose:** When a seller of residential property knows of facts materially affecting the value or desirability of the property, which are not readily observable and are not known to the buyer, the seller is under an affirmative legal obligation to disclose them.
-- **Elimination of Strict Caveat Emptor:** The doctrine of *Johnson v. Davis* abolished traditional "buyer beware" rules for residential sales in Florida. Sellers cannot remain silent regarding known latent defects such as past uncorrected structural termite damage, concealed roof truss deterioration, or active subterranean infestations.
-- **The Florida Realtors SPDR Disclosure Form:** Sellers typically complete the Florida Association of Realtors Seller's Property Disclosure - Residential (SPDR):
-  - *Section 11 (Wood-Destroying Organisms):* Specifically asks whether the seller is aware of any past or present wood-destroying insect or organism infestation, whether any damage has occurred, and whether any treatments have been performed.
-  - *FAR/BAR "AS IS" Contracts:* Under standard Florida Bar / Florida Realtors (FAR/BAR) "AS IS" contracts, sellers remain strictly bound by *Johnson v. Davis* disclosures. The "as-is" contract language does not absolve a seller of liability for concealing known latent defects.
+Instead of manually cross-checking 150+ pages of Florida SPDR answers, inspector scope exclusions, and termite-bond fine print before your FAR/BAR cancellation deadline expires, [scan your Florida disclosure and WDO inspection PDFs free with DisclosurePro AI](/download) to catch hidden contradictions with exact PDF page numbers in 10 seconds.
 
-### Legal Complexities and Buyer Remedies in Florida
+---
 
-Despite Florida’s strong disclosure precedents, significant hurdles exist for buyers:
+## Palm Coast Termite Treatment & Structural Repair Cost Benchmarks
 
-- **Actual Knowledge Requirement:** The seller’s disclosure obligation applies strictly to conditions within their *actual knowledge*. If termites have hollowed out structural roof trusses behind heavy attic insulation, an uninformed seller is not legally liable for failure to disclose.
-- **Proving Intentional Fraud and Concealment:** If a buyer discovers major termite damage post-closing, the buyer bears the burden of proving that the seller possessed actual prior knowledge and intentionally concealed the defect. Establishing fraud often requires discovering past pest control invoices, unpermitted repair receipts, or neighbor testimony.
+Use these realistic Flagler County contractor ranges to evaluate whether a seller's proposed credit actually covers the work:
 
-## The Manual Review Problem: Overlooked Red Flags in Flagler County Escrows
+| Palm Coast Inspection, Treatment, or Repair Scope | Typical Local Cost Range | Who Usually Pays |
+| :--- | :--- | :--- |
+| **FDACS-13645 Licensed WDO Inspection** | $95 – $200 | Buyer (often lender-required) |
+| **Perimeter In-Ground Bait System (Sentricon / Trelona)** | $1,400 – $2,800 (+ annual renewal) | Negotiated or bond transfer |
+| **Pressurized Sub-Slab & Perimeter Termidor HE Barrier** | $1,800 – $3,800 | Seller credit pre-close |
+| **Whole-Structure Vikane Tent Fumigation (Drywood)** | $2,800 – $6,500 | Seller credit pre-close |
+| **CBS Furring Strip, Baseboard & Drywall Wall Rebuild** | $4,500 – $12,500 | Seller credit pre-close |
+| **Engineered Roof Truss End Sistering & Tie-Beam Repair** | **$12,000 – $38,000+** | **Buyer out of pocket if missed** |
 
-In a Palm Coast transaction, buyers face an avalanche of paperwork during standard contractual inspection periods that often span only 10 to 15 days:
+### Case Study: 1988 Palm Harbor Canal Home ($37,300 Out-of-Pocket Rebuild)
 
-- The FAR/BAR "AS IS" Residential Contract for Sale and Purchase
-- The completed Florida Realtors Seller's Property Disclosure (SPDR)
-- A 40-to-60-page private general home inspection report
-- An official Florida Department of Agriculture and Consumer Services (FDACS) Form 13645 Wood-Destroying Organism (WDO) Report
-- City of Palm Coast municipal building permit records and code compliance certificates
-- Flagler County property records, title commitments, and HOA covenants
-- Past pest control contracts, termite bond transfer certificates, and subterranean treatment invoices
+Consider a **$385,000** 2,200-square-foot CBS canal home built in 1988 on Clubhouse Drive in **Palm Harbor**. On SPDR Section 11, the seller checked "No" to active infestations and "Yes" to prior treatment, writing: *"Annual termite bond maintained with local pest operator; localized preventative treatment in 2021; no structural repairs required."*
 
-### Deciphering Deceptive Seller Phrases
+Page 19 of the general home inspection disclaimed deep attic access due to low truss clearance and blown fiberglass insulation. Assuming the active termite bond protected the structure, the buyers waived an independent FDACS-13645 WDO inspection and closed. Ten months later, heavy tropical rain caused the guest bedroom ceiling to bow; opening the drywall revealed a Formosan carton nest entering via a rear slab plumbing line that hollowed six load-bearing roof truss ends—alongside plastic wood filler patched over decayed furring strips from 2021. After homeowners insurance denied the claim, the buyers paid:
 
-Sellers and listing agents often employ euphemistic phrasing on disclosure addenda that downplays significant structural hazards:
+| Itemized Palm Coast Restoration Component | Out-of-Pocket Cost |
+| :--- | :---: |
+| Emergency Hydraulic Roof Truss Shoring & Tie-Beam Stabilization | $6,400 |
+| Selective Demolition of Damaged Drywall, Furring Strips & Blown Insulation | $4,200 |
+| Structural Replacement & Engineered Steel Sistering of 6 Roof Truss Ends | $10,800 |
+| High-Pressure Sub-Slab & Perimeter Termiticide Injection (Termidor HE) | $3,600 |
+| Whole-Structure Drywood Termite Foam & Borate Timber Treatment | $2,400 |
+| Drywall Reinstallation, Texture Matching & Interior Painting | $4,900 |
+| Canal-Side Slab Moisture Barrier Sealing & Stem Wall Repointing | $2,800 |
+| City of Palm Coast Building Permits & Structural Engineering Certification | $2,200 |
+| **Total Out-of-Pocket Restoration Cost** | **$37,300** |
 
-- **"Property covered by transferable annual termite bond and routine preventative maintenance":** In Florida, holding a "termite bond" often only covers re-treatment upon discovery of live insects, while explicitly excluding any liability for repairing damaged structural framing.
-- **"Soffit and fascia boards replaced prior to exterior painting in 2022":** Eave repairs frequently mask the fact that termites migrated from exterior fascia directly into the structural roof truss ends inside the attic.
-- **"Inspector noted limited attic access due to low roof truss pitch and insulation coverage":** General home inspectors explicitly disclaim responsibility for concealed attic and wall assemblies. Unwary buyers assume the framing is sound, when the most vulnerable structural framing was never inspected.
+### Pre-Close Closing Credits vs. Post-Close *Johnson v. Davis* Litigation
 
-## Financial Impact: A Palm Coast Neighborhood Case Study
+Proving intentional concealment under *Johnson v. Davis* after closing typically requires **$15,000 to $50,000+ in litigation costs**, subpoenaed pest logs, and months of delay. When you catch a prior spot treatment or obstructed-attic note *inside* your FAR/BAR inspection period, [run a 10-second AI contradiction check on your inspection reports](/download) to organize page-cited evidence and negotiate a price reduction or closing credit using our [Repair Credit Addendum Negotiation Playbook](/blog/how-to-write-repair-credit-addendum-after-inspection/).
 
-To understand how easily overlooked disclosure disclosures become devastating repair bills, examine this realistic scenario from Palm Coast’s popular **Palm Harbor** neighborhood.
+If you already closed on a Flagler County home and uncovered wood filler, fresh drywall over active Formosan damage, or undisclosed pest invoices, review our guides on [Undisclosed Termite Damage After Closing & Seller Liability](/blog/undisclosed-termite-damage-after-closing-seller-liability/) and [Seller Disclosure Fraud & Nondisclosure Remedies](/blog/seller-disclosure-fraud-nondisclosure-remedies/) before contacting a Florida real estate attorney.
 
-### The 1988 Canal Home on Clubhouse Drive
+---
 
-In November 2023, Robert and Linda purchased a 2,200-square-foot CBS canal home built in 1988 on Clubhouse Drive in Palm Harbor for $385,000. Featuring a private boat dock, saltwater canal frontage, and a screened-in lanai, the property appeared to be the ideal Florida retirement retreat.
+## Frequently Asked Questions About Termites in Palm Coast, FL
 
-On the Florida Seller's Property Disclosure form, under Section 11, the seller checked "No" to active infestations but checked "Yes" to past treatment, noting on the addendum: *"Annual termite bond maintained with local pest operator; localized preventative treatment in 2021; no structural repairs required."*
+### Who in Palm Coast, FL can inspect and confirm whether house damage came from termites?
+An **FDACS Chapter 482-licensed pest control inspector** is legally authorized in Florida to diagnose active or historical termite and wood-decay fungus damage and issue an official **FDACS Form 13645 WDO Report** ($95–$200). General Florida home inspectors exclude WDO identification, while a **Florida-licensed structural engineer (PE)** should be brought in if confirmed damage affects structural roof trusses or headers.
 
-During their 10-day inspection period, Robert and Linda engaged a private home inspector. The inspector examined the roof covering, HVAC, and seawall. On page 19 of the inspection report, the inspector noted: *"Attic access inspected from hallway scuttle; deep attic inspection limited by low roof truss clearance and blown fiberglass insulation; visible framing functional."* Believing that the seller’s active termite bond provided adequate protection, Robert and Linda waived an independent specialized WDO inspection and closed on schedule.
+### Are Concrete Block Structure (CBS) homes in Palm Coast safe from termites?
+No. While termites do not eat concrete blocks, CBS homes contain extensive interior wood: **1x2 drywall furring strips, baseboards, window/door bucks, interior partition studs, and prefabricated wood roof trusses**. Subterranean and Formosan termites readily enter through microscopic slab cracks and plumbing bath traps to consume that framing unseen behind painted drywall.
 
-### The Hidden Catastrophe and Itemized Repair Expenses
+### Does a Florida "AS IS" contract let a Palm Coast seller hide past termite damage?
+No. Under ***Johnson v. Davis***, a Florida residential seller must disclose all known facts materially affecting the property's value that are not readily observable—even under a FAR/BAR "AS IS" contract. Knowingly concealing active termite destruction or prior structural damage exposes the seller to rescission or damages claims.
 
-Ten months later, in September 2024, following a period of heavy tropical rain, Linda noticed that the drywall ceiling in the guest bedroom near the canal patio was bowing. When Robert vacuumed along the baseboard, the wooden trim crumbled into papery dust.
-
-Robert immediately contacted a licensed structural pest control operator and a residential framing contractor. Upon cutting into the drywall and inspecting the perimeter truss framing, contractors discovered severe structural damage:
-
-1. **Formosan Termite Destruction of Structural Roof Truss Ends:** Formosan termites had entered through a plumbing line in the concrete slab near the rear patio and constructed a massive carton nest inside the wall cavity. They had hollowed out six structural roof truss ends resting on the concrete tie-beam, compromising the roof load-bearing structure.
-2. **Hidden Prior Patching:** Behind the drywall, contractors found that previous owners had used plastic wood filler and silicone caulking to fill hollowed furring strips before hanging fresh drywall—proving that the seller had uncovered active termites during the 2021 treatment and concealed the decay without replacing structural timber.
-3. **Insurance Denial:** Robert submitted a claim to his homeowner's insurance carrier, which was denied immediately under the standard policy exclusion for insect and vermin damage.
-
-Robert and Linda were forced to finance the emergency structural restoration out of pocket:
-
-- **Emergency Hydraulic Roof Truss Shoring and Tie-Beam Stabilization:** $6,400
-- **Selective Demolition of Damaged Drywall, Furring Strips, and Blown Insulation:** $4,200
-- **Structural Replacement and Engineered Steel Sistering of 6 Roof Truss Ends:** $10,800
-- **High-Pressure Sub-Slab and Perimeter Termiticide Injection (Termidor HE):** $3,600
-- **Whole-Structure Drywood Termite Foam and Borate Timber Treatment:** $2,400
-- **Drywall Reinstallation, Texture Matching, and Interior Painting:** $4,900
-- **Canal-Side Slab Moisture Barrier Sealing and Stem Wall Repointing:** $2,800
-- **City of Palm Coast Building Permits and Structural Engineering Certification:** $2,200
-
-**Total Out-of-Pocket Restoration Cost: $37,300**
-
-Had Robert and Linda utilized an automated disclosure review tool, the software would have flagged the phrase "localized preventative treatment" and cross-referenced it with the inspector's warning regarding limited attic access, alerting them to demand an invasive WDO inspection prior to closing.
-
-## Frequently Asked Questions about Termites in Palm Coast, FL
-
-### 1. Are termites common in Palm Coast and Flagler County?
-Yes. Flagler County sits in an extreme termite activity zone. The warm subtropical climate, sandy soils, and high water table along Palm Coast's 125+ miles of canals create ideal conditions for native subterranean termites, aggressive Formosan termites, and drywood termites.
-
-### 2. Does a termite bond in Florida cover structural wood repair?
-Not necessarily. Most basic Florida termite bonds cover only the cost of re-treating the property if live termites are found. Many standard contracts specifically exclude the cost of repairing or replacing termite-damaged structural timber. Homebuyers should carefully inspect the exact terms of any transferable termite bond.
-
-### 3. What legal obligations do Florida sellers have under Johnson v. Davis?
-Under *Johnson v. Davis*, a Florida seller must disclose any known facts materially affecting property value that are not readily observable to the buyer. Knowingly concealing past termite damage or structural decay violates Florida law and exposes the seller to legal liability for damages and attorney fees.
-
-### 4. What is a Florida WDO inspection, and is it required in Palm Coast?
-A Wood-Destroying Organism (WDO) inspection is a specialized evaluation conducted under Florida Chapter 482 guidelines and reported on FDACS Form 13645. While not legally mandatory under state statute, mortgage lenders almost universally require a clear WDO report before approving financing. Homebuyers should always make transactions contingent on a satisfactory WDO inspection.
+### Does a transferable Florida termite bond cover structural roof truss and furring strip repairs?
+Not automatically. Many Florida termite bonds are **retreat-only contracts** that cover chemical re-treatment if live termites return while explicitly excluding structural wood replacement—and even repair bonds often exclude Formosan termites, pre-existing damage, or areas with elevated moisture. Always request and read the full underlying termite contract before removing contingencies.
