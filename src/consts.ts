@@ -1,2 +1,3 @@
-export const SITE_TITLE = 'DisclosurePro AI — Real Estate Document Intelligence';
-export const SITE_DESCRIPTION = 'AI-powered property disclosure analysis, risk scoring, repair credit calculations, and automated addendums in seconds.';
+export const SITE_TITLE = 'DisclosurePro — Real Estate Disclosure & Inspection Review';
+export const SITE_DESCRIPTION =
+	'Uncover buried home defects, verify every finding against its exact PDF page, and build itemized repair credit worksheets before you make an offer.';

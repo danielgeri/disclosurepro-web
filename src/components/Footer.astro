@@ -8,7 +8,7 @@ const today = new Date();
 			<div class="brand-logo">
 				<img
 					src="/logo.webp"
-					alt="DisclosurePro AI logo"
+					alt="DisclosurePro logo"
 					width="32"
 					height="32"
 					loading="lazy"
@@ -16,15 +16,17 @@ const today = new Date();
 				/>
 				<span class="brand-name">DisclosurePro</span>
 			</div>
-			<p class="tagline">AI-powered property disclosure analysis, home inspection review, risk scoring, repair credit estimation, and automated addendums in seconds.</p>
+			<p class="tagline">
+				Structured review of seller disclosures, home inspections, pest reports, and HOA packets—with direct PDF page citations and repair credit worksheets.
+			</p>
 		</div>
 
 		<div class="footer-links-col">
 			<h4>Product</h4>
-			<a href="/#features">Features</a>
-			<a href="/#pricing">Pricing Tiers</a>
-			<a href="/#demo">Live Demo</a>
-			<a href="/download">Download App</a>
+			<a href="/#features">Capabilities</a>
+			<a href="/#pricing">Pricing</a>
+			<a href="/#demo">Sample Dossier</a>
+			<a href="/download">Get the App</a>
 			<a href="/about">About DisclosurePro</a>
 		</div>
 
@@ -47,7 +49,7 @@ const today = new Date();
 	</div>
 
 	<div class="container footer-bottom">
-		<p>&copy; {today.getFullYear()} DisclosurePro AI. All rights reserved.</p>
+		<p>&copy; {today.getFullYear()} DisclosurePro. All rights reserved. Informational software only — not legal or brokerage advice.</p>
 		<p>Contact: <a href="mailto:contact@disclosurepro.ai">contact@disclosurepro.ai</a></p>
 	</div>
 </footer>
@@ -56,61 +58,76 @@ const today = new Date();
 	.footer {
 		background: var(--footer-bg);
 		border-top: 1px solid var(--footer-border);
-		padding: 60px 0 30px 0;
-		margin-top: 80px;
+		padding: 3.75rem 0 2rem 0;
+		margin-top: 5rem;
 	}
 	.footer-grid {
 		display: grid;
 		grid-template-columns: 1.8fr 1fr 1.3fr 1fr;
-		gap: 36px;
-		margin-bottom: 40px;
+		gap: 2.25rem;
+		margin-bottom: 2.5rem;
 	}
 	.brand-logo {
 		display: flex;
 		align-items: center;
-		gap: 10px;
-		margin-bottom: 12px;
+		gap: 0.6rem;
+		margin-bottom: 0.75rem;
 	}
 	.logo-icon-svg {
-		height: 32px;
-		width: 32px;
+		height: 30px;
+		width: 30px;
 		border-radius: 7px;
 		object-fit: cover;
+		border: 1px solid var(--border-strong);
 	}
 	.brand-name {
-		color: var(--text-primary);
-		font-size: 18px;
-		font-weight: 800;
+		font-family: var(--font-serif);
+		color: var(--ink-navy);
+		font-size: 1.2rem;
+		font-weight: 600;
 	}
 	.tagline {
 		color: var(--text-secondary);
-		font-size: 13px;
-		max-width: 340px;
-		line-height: 1.55;
+		font-size: 0.85rem;
+		max-width: 34ch;
+		line-height: 1.6;
+		margin: 0;
 	}
 	.footer-links-col h4 {
-		color: var(--text-primary);
-		font-size: 14px;
-		font-weight: 700;
-		margin-bottom: 16px;
+		font-family: var(--font-sans);
+		color: var(--text-muted);
+		font-size: 0.7rem;
+		font-weight: 600;
+		text-transform: uppercase;
+		letter-spacing: 0.09em;
+		margin: 0 0 0.95rem 0;
 	}
 	.footer-links-col a {
 		display: block;
 		color: var(--text-secondary);
-		font-size: 13px;
-		margin-bottom: 10px;
+		font-size: 0.86rem;
+		margin-bottom: 0.6rem;
 		text-decoration: none;
 	}
 	.footer-links-col a:hover {
-		color: var(--accent-cyan);
+		color: var(--primary);
 	}
 	.footer-bottom {
-		border-top: 1px solid var(--border-color);
-		padding-top: 24px;
+		border-top: 1px solid var(--border-strong);
+		padding-top: 1.4rem;
 		display: flex;
 		justify-content: space-between;
-		color: var(--text-secondary);
-		font-size: 12px;
+		align-items: center;
+		gap: 1rem;
+		color: var(--text-muted);
+		font-size: 0.78rem;
+	}
+	.footer-bottom p {
+		margin: 0;
+	}
+	.footer-bottom a {
+		color: var(--primary);
+		font-weight: 500;
 	}
 	@media (max-width: 900px) {
 		.footer-grid {
@@ -123,7 +140,7 @@ const today = new Date();
 		}
 		.footer-bottom {
 			flex-direction: column;
-			gap: 8px;
+			align-items: flex-start;
 		}
 	}
 </style>

@@ -65,7 +65,7 @@ const articleSchemas = [
 		},
 		publisher: {
 			'@type': 'Organization',
-			name: 'DisclosurePro AI',
+			name: 'DisclosurePro',
 			logo: {
 				'@type': 'ImageObject',
 				url: 'https://www.disclosurepro.ai/logo.jpeg',
@@ -85,7 +85,7 @@ const articleSchemas = [
 			{
 				'@type': 'ListItem',
 				position: 2,
-				name: 'Guides & Blog',
+				name: 'Buyer Guides',
 				item: 'https://www.disclosurepro.ai/blog/',
 			},
 			{
@@ -120,16 +120,16 @@ const articleSchemas = [
 			.breadcrumbs {
 				width: 720px;
 				max-width: calc(100% - 2em);
-				margin: 1.5rem auto 1rem auto;
-				font-size: 14px;
-				color: var(--text-secondary);
+				margin: 1.5rem auto 0.75rem auto;
+				font-size: 0.85rem;
+				color: var(--text-muted);
 				display: flex;
 				flex-wrap: wrap;
 				gap: 8px;
 				align-items: center;
 			}
 			.breadcrumbs a {
-				color: var(--accent-blue);
+				color: var(--primary);
 				text-decoration: none;
 				font-weight: 600;
 			}
@@ -138,7 +138,7 @@ const articleSchemas = [
 			}
 			.hero-image {
 				width: 100%;
-				max-width: 1020px;
+				max-width: 960px;
 				margin: 0 auto;
 			}
 			.hero-image img {
@@ -147,7 +147,7 @@ const articleSchemas = [
 				height: auto;
 				margin: 0 auto;
 				border-radius: 12px;
-				box-shadow: var(--box-shadow);
+				border: 1px solid var(--border-color);
 			}
 			.prose {
 				width: 720px;
@@ -156,71 +156,72 @@ const articleSchemas = [
 				padding: 1em;
 				color: var(--text-primary);
 				text-wrap: pretty;
-				font-size: 19px;
-				line-height: 1.68;
+				font-size: 1.08rem;
+				line-height: 1.72;
 			}
 			.prose p {
-				margin-bottom: 1.4em;
-				color: #292929;
+				margin-bottom: 1.35em;
+				color: #252b36;
 			}
 			.prose h2,
 			.prose h3,
 			.prose h4 {
-				color: #1e293b;
-				font-weight: 800;
-				line-height: 1.3;
+				font-family: var(--font-serif);
+				color: var(--ink-navy);
+				font-weight: 600;
+				line-height: 1.25;
 				text-wrap: balance;
 			}
 			.prose h2 {
-				font-size: 30px;
+				font-size: 1.75rem;
 				margin-top: 2em;
 				margin-bottom: 0.55em;
 			}
 			.prose h3 {
-				font-size: 23px;
+				font-size: 1.35rem;
 				margin-top: 1.5em;
-				margin-bottom: 0.5em;
+				margin-bottom: 0.45em;
 			}
 			.prose ul,
 			.prose ol {
 				margin-bottom: 1.5em;
 				padding-left: 1.5em;
-				color: #292929;
+				color: #252b36;
 			}
 			.prose li {
 				margin-bottom: 0.5em;
 			}
 			.prose blockquote {
-				border-left: 3px solid var(--accent-blue);
-				padding-left: 1.5em;
-				margin-left: 0;
-				margin-right: 0;
+				border-left: 3px solid var(--brass);
+				padding: 0.25rem 0 0.25rem 1.25rem;
+				margin: 1.5em 0;
+				font-family: var(--font-serif);
 				font-style: italic;
-				color: var(--text-secondary);
-				margin-bottom: 1.5em;
+				font-size: 1.12rem;
+				color: var(--ink-navy);
 			}
 			.prose table {
 				width: 100%;
 				border-collapse: collapse;
 				margin: 1.5rem 0 2rem 0;
-				font-size: 0.92em;
-				background: #ffffff;
-				border: 1px solid #e2e8f0;
+				font-size: 0.9rem;
+				background: var(--bg-surface);
+				border: 1px solid var(--border-color);
 				border-radius: 10px;
 				overflow: hidden;
 			}
 			.prose th {
-				background: #f1f5f9;
-				color: #0f172a;
-				font-weight: 800;
+				background: var(--bg-stone);
+				color: var(--ink-navy);
+				font-weight: 700;
 				text-align: left;
 				padding: 0.75rem 1rem;
-				border-bottom: 2px solid #cbd5e1;
+				border-bottom: 1px solid var(--border-strong);
 			}
 			.prose td {
 				padding: 0.7rem 1rem;
-				border-bottom: 1px solid #e2e8f0;
-				color: #1e293b;
+				border-bottom: 1px solid var(--border-color);
+				color: var(--text-primary);
 			}
 			.prose tr:last-child td {
 				border-bottom: none;
@@ -228,13 +229,8 @@ const articleSchemas = [
 			.prose hr {
 				margin: 1.5em auto;
 				border: 0;
-				text-align: center;
-			}
-			.prose hr::before {
-				content: '...';
-				font-size: 28px;
-				letter-spacing: 0.6em;
-				color: var(--text-secondary);
+				border-top: 1px solid var(--border-strong);
+				width: 96px;
 			}
 			.title {
 				margin-bottom: 1.25em;
@@ -243,21 +239,27 @@ const articleSchemas = [
 				line-height: 1.2;
 			}
 			.title h1 {
-				margin: 0.35em 0 0.5em 0;
-				color: var(--text-primary);
+				font-family: var(--font-serif);
+				margin: 0.4em 0 0.6em 0;
+				color: var(--ink-navy);
 				text-wrap: balance;
-				font-size: 38px;
-				font-weight: 900;
+				font-size: clamp(1.85rem, 1.4rem + 1.8vw, 2.55rem);
+				font-weight: 600;
 				letter-spacing: -0.02em;
 			}
 			.meta-row {
-				font-size: 15px;
-				color: var(--text-secondary);
+				font-size: 0.86rem;
+				color: var(--text-muted);
 				display: flex;
 				justify-content: center;
-				gap: 10px;
+				gap: 8px;
 				flex-wrap: wrap;
 				align-items: center;
+			}
+			.meta-row a {
+				color: var(--primary);
+				font-weight: 600;
+				text-decoration: none;
 			}
 			.last-updated-on {
 				font-style: italic;
@@ -269,12 +271,12 @@ const articleSchemas = [
 				align-items: center;
 				justify-content: space-between;
 				gap: 1rem;
-				background: linear-gradient(135deg, #071933 0%, #0d3870 100%);
-				border: 1px solid rgba(28, 227, 237, 0.32);
-				border-radius: 14px;
-				padding: 1rem 1.25rem;
+				background: var(--bg-surface);
+				border: 1px solid var(--border-strong);
+				border-left: 3.5px solid var(--primary);
+				border-radius: 12px;
+				padding: 1rem 1.2rem;
 				margin: 0 0 1.85rem 0;
-				box-shadow: 0 10px 24px -8px rgba(5, 19, 38, 0.25);
 			}
 			.article-quick-cta-copy {
 				flex: 1;
@@ -282,82 +284,81 @@ const articleSchemas = [
 			}
 			.article-quick-cta-title {
 				display: block;
-				color: #f8fafc;
-				font-size: 0.96rem;
-				font-weight: 800;
+				font-family: var(--font-serif);
+				color: var(--ink-navy);
+				font-size: 1.06rem;
+				font-weight: 600;
 				line-height: 1.3;
 				margin-bottom: 0.2rem;
 			}
 			.article-quick-cta-sub {
 				display: block;
-				color: #cbd5e1;
+				color: var(--text-secondary);
 				font-size: 0.84rem;
-				line-height: 1.4;
+				line-height: 1.42;
 			}
 			.article-quick-cta-actions {
 				display: flex;
 				align-items: center;
-				gap: 0.6rem;
+				gap: 0.55rem;
 				flex-shrink: 0;
 			}
 			.article-quick-btn-primary {
 				display: inline-flex;
 				align-items: center;
 				justify-content: center;
-				background: linear-gradient(135deg, #1ce3ed 0%, #00a8cc 100%);
-				color: #070b19 !important;
-				font-size: 0.86rem;
-				font-weight: 800;
-				padding: 0.58rem 1rem;
-				border-radius: 9px;
+				background: var(--primary);
+				color: #ffffff !important;
+				font-size: 0.84rem;
+				font-weight: 600;
+				padding: 0.56rem 0.95rem;
+				border-radius: 8px;
 				text-decoration: none !important;
 				white-space: nowrap;
-				box-shadow: 0 4px 12px rgba(28, 227, 237, 0.3);
-				transition: transform 0.15s ease, box-shadow 0.15s ease;
+				transition: background-color 0.15s ease;
 			}
 			.article-quick-btn-primary:hover {
-				transform: translateY(-1px);
-				box-shadow: 0 6px 16px rgba(28, 227, 237, 0.45);
+				background: var(--primary-hover);
 			}
 			.article-quick-btn-secondary {
 				display: inline-flex;
 				align-items: center;
 				justify-content: center;
-				background: rgba(255, 255, 255, 0.1);
-				border: 1px solid rgba(255, 255, 255, 0.28);
-				color: #f8fafc !important;
-				font-size: 0.84rem;
-				font-weight: 700;
-				padding: 0.55rem 0.85rem;
-				border-radius: 9px;
+				background: var(--bg-vellum);
+				border: 1px solid var(--border-strong);
+				color: var(--ink-navy) !important;
+				font-size: 0.83rem;
+				font-weight: 600;
+				padding: 0.54rem 0.85rem;
+				border-radius: 8px;
 				text-decoration: none !important;
 				white-space: nowrap;
-				transition: background 0.15s ease;
+				transition: border-color 0.15s ease, color 0.15s ease;
 			}
 			.article-quick-btn-secondary:hover {
-				background: rgba(255, 255, 255, 0.18);
+				border-color: var(--primary);
+				color: var(--primary) !important;
 			}
 
-			/* Standardized High-CTR Mid-Article Callout Card */
+			/* Standardized Mid-Article Callout Card */
 			.prose .mid-article-cta {
-				background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
-				border: 1px solid #86efac;
-				border-left: 5px solid #16a34a;
-				padding: 1.5rem 1.6rem;
+				background: var(--bg-surface);
+				border: 1px solid var(--border-strong);
+				border-left: 4px solid var(--brass);
+				padding: 1.45rem 1.55rem;
 				border-radius: 12px;
 				margin: 2.25rem 0;
-				box-shadow: 0 8px 20px -6px rgba(22, 101, 52, 0.12);
 			}
 			.prose .mid-article-cta h3 {
 				margin: 0 0 0.45rem 0 !important;
-				color: #14532d !important;
-				font-size: 1.18rem !important;
-				font-weight: 800 !important;
+				color: var(--ink-navy) !important;
+				font-size: 1.25rem !important;
+				font-weight: 600 !important;
 			}
 			.prose .mid-article-cta p {
 				margin: 0 0 1rem 0 !important;
-				color: #166534 !important;
-				font-size: 0.98rem !important;
+				color: var(--text-secondary) !important;
+				font-size: 0.94rem !important;
 				line-height: 1.55 !important;
 			}
 			.prose .mid-article-cta-buttons {
@@ -370,59 +371,54 @@ const articleSchemas = [
 				display: inline-flex;
 				align-items: center;
 				justify-content: center;
-				background: #15803d;
+				background: var(--primary);
 				color: #ffffff !important;
-				font-weight: 800;
-				font-size: 0.92rem;
-				padding: 0.62rem 1.15rem;
-				border-radius: 9px;
+				font-weight: 600;
+				font-size: 0.9rem;
+				padding: 0.6rem 1.15rem;
+				border-radius: 8px;
 				text-decoration: none !important;
-				transition: background 0.15s ease, transform 0.15s ease;
 			}
 			.prose .mid-cta-btn-play:hover {
-				background: #166534;
-				transform: translateY(-1px);
+				background: var(--primary-hover);
 			}
 			.prose .mid-cta-btn-web {
 				display: inline-flex;
 				align-items: center;
 				justify-content: center;
-				background: #ffffff;
-				border: 1px solid #16a34a;
-				color: #15803d !important;
-				font-weight: 700;
-				font-size: 0.9rem;
+				background: var(--bg-vellum);
+				border: 1px solid var(--border-strong);
+				color: var(--ink-navy) !important;
+				font-weight: 600;
+				font-size: 0.88rem;
 				padding: 0.58rem 1rem;
-				border-radius: 9px;
+				border-radius: 8px;
 				text-decoration: none !important;
-				transition: background 0.15s ease;
 			}
 			.prose .mid-cta-btn-web:hover {
-				background: #f0fdf4;
+				border-color: var(--primary);
+				color: var(--primary) !important;
 			}
 
-			/* Automatically upgrade inline /download text links inside legacy mid-article callout boxes into tactile buttons */
+			/* Upgrade inline /download links inside legacy mid-article callout boxes */
 			.prose div[style*="border-left"] a[href^="/download"] {
 				display: inline-flex;
 				align-items: center;
 				margin-top: 0.65rem;
-				padding: 0.52rem 1.05rem;
-				background: #15803d;
+				padding: 0.54rem 1.05rem;
+				background: var(--primary);
 				color: #ffffff !important;
 				border-radius: 8px;
-				font-size: 0.92rem;
-				font-weight: 700 !important;
+				font-size: 0.9rem;
+				font-weight: 600 !important;
 				text-decoration: none !important;
-				box-shadow: 0 2px 8px rgba(21, 128, 61, 0.25);
-				transition: background 0.15s ease, transform 0.15s ease;
 			}
 			.prose div[style*="border-left"] a[href^="/download"]::after {
 				content: ' \2192';
 				margin-left: 0.3rem;
 			}
 			.prose div[style*="border-left"] a[href^="/download"]:hover {
-				background: #166534;
-				transform: translateY(-1px);
+				background: var(--primary-hover);
 			}
 
 			.related-section {
@@ -430,51 +426,51 @@ const articleSchemas = [
 				max-width: calc(100% - 2em);
 				margin: 2.5rem auto 1rem auto;
 				padding-top: 2rem;
-				border-top: 1px solid var(--border-color);
+				border-top: 1px solid var(--border-strong);
 			}
 			.related-section h2 {
-				font-size: 24px;
-				font-weight: 800;
+				font-size: 1.5rem;
+				font-weight: 600;
 				margin-bottom: 1.2rem;
-				color: var(--text-primary);
 			}
 			.related-grid {
 				display: grid;
 				grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-				gap: 18px;
+				gap: 1rem;
 			}
 			.related-card {
-				background: #ffffff;
-				border: 1px solid rgba(0, 0, 0, 0.1);
-				border-radius: 14px;
-				padding: 20px;
+				background: var(--bg-surface);
+				border: 1px solid var(--border-color);
+				border-radius: 12px;
+				padding: 1.25rem;
 				text-decoration: none !important;
 				display: flex;
 				flex-direction: column;
 				justify-content: space-between;
-				transition: transform 0.2s ease, box-shadow 0.2s ease;
+				transition: border-color 0.2s ease, transform 0.2s ease;
 			}
 			.related-card:hover {
+				border-color: var(--border-strong);
 				transform: translateY(-2px);
-				box-shadow: 0 8px 24px rgba(13, 56, 112, 0.12);
 			}
 			.related-card h3 {
-				font-size: 16px;
-				font-weight: 700;
-				color: #1e293b;
-				line-height: 1.35;
-				margin-bottom: 8px;
+				font-family: var(--font-serif);
+				font-size: 1.08rem;
+				font-weight: 600;
+				color: var(--ink-navy);
+				line-height: 1.32;
+				margin: 0 0 0.5rem 0;
 			}
 			.related-card p {
-				font-size: 13.5px;
-				color: #475569;
+				font-size: 0.85rem;
+				color: var(--text-secondary);
 				line-height: 1.5;
-				margin-bottom: 12px;
+				margin: 0 0 0.85rem 0;
 			}
 			.related-card span {
-				font-size: 13px;
-				font-weight: 700;
-				color: var(--accent-blue);
+				font-size: 0.82rem;
+				font-weight: 600;
+				color: var(--primary);
 			}
 
 			/* Scroll-Aware Compact Sticky Bottom App Bar */
@@ -484,10 +480,9 @@ const articleSchemas = [
 				right: 0;
 				bottom: 0;
 				z-index: 95;
-				background: rgba(5, 19, 38, 0.96);
+				background: rgba(19, 28, 46, 0.96);
 				backdrop-filter: blur(12px);
-				border-top: 1px solid rgba(28, 227, 237, 0.35);
-				box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.22);
+				border-top: 2px solid var(--brass);
 				padding: 0.65rem 1rem;
 				transform: translateY(110%);
 				opacity: 0;
@@ -508,15 +503,15 @@ const articleSchemas = [
 				gap: 0.85rem;
 			}
 			.sticky-app-bar-text {
-				color: #f8fafc;
-				font-size: 0.9rem;
-				font-weight: 700;
+				color: #f7f4ee;
+				font-size: 0.88rem;
+				font-weight: 500;
 				line-height: 1.3;
 				min-width: 0;
 			}
 			.sticky-app-bar-text span {
-				color: #67e8f9;
-				font-weight: 800;
+				color: #e6cb94;
+				font-weight: 600;
 			}
 			.sticky-app-bar-actions {
 				display: flex;
@@ -528,12 +523,12 @@ const articleSchemas = [
 				display: inline-flex;
 				align-items: center;
 				justify-content: center;
-				background: linear-gradient(135deg, #1ce3ed 0%, #00a8cc 100%);
-				color: #070b19 !important;
-				font-size: 0.84rem;
-				font-weight: 800;
-				padding: 0.5rem 0.95rem;
-				border-radius: 8px;
+				background: #f7f4ee;
+				color: var(--ink-navy) !important;
+				font-size: 0.82rem;
+				font-weight: 600;
+				padding: 0.48rem 0.9rem;
+				border-radius: 7px;
 				text-decoration: none !important;
 				white-space: nowrap;
 			}
@@ -541,13 +536,13 @@ const articleSchemas = [
 				display: inline-flex;
 				align-items: center;
 				justify-content: center;
-				background: rgba(255, 255, 255, 0.1);
-				border: 1px solid rgba(255, 255, 255, 0.28);
-				color: #f8fafc !important;
+				background: rgba(247, 244, 238, 0.08);
+				border: 1px solid rgba(247, 244, 238, 0.28);
+				color: #f7f4ee !important;
 				font-size: 0.82rem;
-				font-weight: 700;
-				padding: 0.48rem 0.8rem;
-				border-radius: 8px;
+				font-weight: 600;
+				padding: 0.46rem 0.8rem;
+				border-radius: 7px;
 				text-decoration: none !important;
 				white-space: nowrap;
 			}
@@ -562,22 +557,13 @@ const articleSchemas = [
 				border-radius: 6px;
 			}
 			.sticky-dismiss-btn:hover {
-				color: #f8fafc;
+				color: #f7f4ee;
 				background: rgba(255, 255, 255, 0.08);
 			}
 
-			@media (prefers-reduced-motion: reduce) {
-				.sticky-app-bar {
-					transition: none;
-				}
-			}
-
 			@media (max-width: 680px) {
-				.title h1 {
-					font-size: 28px;
-				}
 				.prose {
-					font-size: 17px;
+					font-size: 1rem;
 				}
 				.article-quick-cta {
 					flex-direction: column;
@@ -611,7 +597,7 @@ const articleSchemas = [
 			<nav class="breadcrumbs" aria-label="Breadcrumb">
 				<a href="/">Home</a>
 				<span aria-hidden="true">/</span>
-				<a href="/blog">Guides &amp; Blog</a>
+				<a href="/blog">Buyer Guides</a>
 			</nav>
 
 			<article>
@@ -631,7 +617,7 @@ const articleSchemas = [
 					<div id="article-title-block" class="title">
 						<div class="meta-row">
 							<span><FormattedDate date={pubDate} /></span>
-							<span aria-hidden="true">•</span>
+							<span aria-hidden="true">·</span>
 							<span>By <a href="/about">DisclosurePro Research Team</a></span>
 							{updatedDate && (
 								<div class="last-updated-on">
@@ -643,11 +629,11 @@ const articleSchemas = [
 						<hr />
 					</div>
 
-					<aside class="article-quick-cta" aria-label="Scan your disclosure packet free">
+					<aside class="article-quick-cta" aria-label="Review your disclosure packet free">
 						<div class="article-quick-cta-copy">
-							<span class="article-quick-cta-title">📄 Have a disclosure or inspection PDF?</span>
+							<span class="article-quick-cta-title">Have a disclosure or inspection PDF to review?</span>
 							<span class="article-quick-cta-sub">
-								Scan 100+ pages in 10s for buried defects &amp; repair credits — <strong>1st property free</strong>.
+								Surface buried defects, exact PDF page citations &amp; repair ranges — <strong>1st property dossier free</strong>.
 							</span>
 						</div>
 						<div class="article-quick-cta-actions">
@@ -659,7 +645,7 @@ const articleSchemas = [
 								data-gtag-event="play_store_click"
 								data-gtag-label="blog_top_strip_google_play"
 							>
-								Google Play 🚀
+								Google Play
 							</a>
 							<a
 								href="/download"
@@ -699,11 +685,11 @@ const articleSchemas = [
 			id="sticky-app-bar"
 			class="sticky-app-bar"
 			data-visible="false"
-			aria-label="Download DisclosurePro AI app"
+			aria-label="Download DisclosurePro app"
 		>
 			<div class="sticky-app-bar-inner">
 				<div class="sticky-app-bar-text">
-					<span>1st Scan Free:</span> Check your PDF in 10s<span class="desktop-only-copy"> — spot hidden defects &amp; repair credits</span>
+					<span>1st Dossier Free:</span> Review your disclosure PDF<span class="desktop-only-copy"> — cited red flags &amp; repair credit worksheet</span>
 				</div>
 				<div class="sticky-app-bar-actions">
 					<a
@@ -714,7 +700,7 @@ const articleSchemas = [
 						data-gtag-event="play_store_click"
 						data-gtag-label="blog_sticky_bar_google_play"
 					>
-						Google Play 🚀
+						Google Play
 					</a>
 					<a
 						href="/download"

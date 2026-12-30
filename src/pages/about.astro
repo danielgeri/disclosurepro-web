@@ -2,11 +2,10 @@
 import BaseHead from '../components/BaseHead.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import { SITE_TITLE } from '../consts';
 
-const pageTitle = `About DisclosurePro AI — Real Estate Document Intelligence`;
+const pageTitle = `About DisclosurePro — Real Estate Document Intelligence`;
 const pageDescription =
-	'Learn how DisclosurePro AI helps homebuyers, real estate agents, and investors uncover hidden property defects, HOA assessments, and repair credits inside 100+ page disclosure packets.';
+	'Learn how DisclosurePro helps homebuyers, real estate agents, and investors uncover buried property defects, HOA assessments, and repair credits inside 100+ page disclosure packets.';
 
 const aboutSchema = {
 	'@context': 'https://schema.org',
@@ -16,7 +15,7 @@ const aboutSchema = {
 	url: 'https://www.disclosurepro.ai/about',
 	mainEntity: {
 		'@type': 'Organization',
-		name: 'DisclosurePro AI',
+		name: 'DisclosurePro',
 		url: 'https://www.disclosurepro.ai',
 		logo: 'https://www.disclosurepro.ai/logo.jpeg',
 		contactPoint: {
@@ -37,46 +36,46 @@ const aboutSchema = {
 		<Header />
 		<main class="container about-page">
 			<section class="about-hero text-center">
-				<span class="badge-tech">About DisclosurePro AI</span>
+				<span class="kicker-badge">About DisclosurePro</span>
 				<h1>Bringing Clarity to Every Real Estate Transaction</h1>
 				<p class="lead">
-					Homebuyers are routinely handed 100 to 500 pages of dense seller disclosures, home inspection reports, pest clearances, and HOA financial packets—with just days to make the largest financial decision of their lives. We built DisclosurePro AI so critical red flags never get buried in fine print.
+					Homebuyers are routinely handed 100 to 500 pages of dense seller disclosures, home inspection reports, pest clearances, and HOA financial packets—with just days to make the largest financial decision of their lives. We built DisclosurePro so material red flags never stay buried in fine print.
 				</p>
 			</section>
 
 			<section class="about-grid">
-				<div class="glass-card about-card">
+				<div class="dossier-card about-card">
 					<h2>Why We Built DisclosurePro</h2>
 					<p>
 						Most post-closing buyer regrets—$25,000 roof replacements, recalled electrical panels, foundation movement, or surprise HOA special assessments—were actually mentioned somewhere inside the disclosure packet. They were simply buried on page 84 in passive, technical, or handwritten language.
 					</p>
 					<p>
-						DisclosurePro AI combines multi-document reasoning with direct PDF page citations so homebuyers, agents, and investors can verify every finding directly against the source document in seconds.
+						DisclosurePro combines multi-document analysis with direct PDF page citations so homebuyers, agents, and investors can verify every finding directly against the source document before signing.
 					</p>
 				</div>
 
-				<div class="glass-card about-card">
-					<h2>How Our Document Analysis Works</h2>
+				<div class="dossier-card about-card">
+					<h2>How Our Document Review Works</h2>
 					<ul>
-						<li><strong>Multi-Document Cross-Checking:</strong> Simultaneously scans Seller Disclosures (TDS, SPQ, TREC OP-H, PCDS), Home Inspections, WDO/Termite Reports, NHD Reports, and HOA Reserve Studies.</li>
-						<li><strong>Verifiable Page Citations:</strong> Every flagged risk links directly to the exact PDF page number—eliminating guesswork and hallucinations.</li>
-						<li><strong>Actionable Repair Estimates:</strong> Translates technical findings into realistic repair cost ranges and ready-to-export Purchase Agreement Credit Addendums.</li>
+						<li><strong>Multi-Document Cross-Checking:</strong> Simultaneously reviews Seller Disclosures (TDS, SPQ, TREC OP-H, PCDS), Home Inspections, WDO/Termite Reports, NHD Reports, and HOA Reserve Studies.</li>
+						<li><strong>Verifiable Page Citations:</strong> Every flagged issue quotes the verbatim text and links directly to the exact PDF page number.</li>
+						<li><strong>Actionable Credit Worksheets:</strong> Translates technical findings into realistic repair cost ranges and customizable repair credit worksheets.</li>
 					</ul>
 				</div>
 			</section>
 
-			<section class="glass-card editorial-box">
+			<section class="dossier-card editorial-box">
 				<h2>Editorial Standards &amp; Legal Disclaimer</h2>
 				<p>
 					Our educational guides are researched and maintained by the <strong>DisclosurePro Real Estate Research Team</strong> using publicly available state statutes, standardized real estate commission forms, and building inspection standards.
 				</p>
 				<p>
-					<strong>Important Notice:</strong> DisclosurePro AI is an informational document-analysis software platform—not a law firm, licensed real estate brokerage, or structural engineering firm. Nothing on this website or inside the application constitutes legal advice or a physical property inspection. Always consult a qualified real estate attorney, licensed agent, and certified inspector in your jurisdiction before waiving contingencies.
+					<strong>Important Notice:</strong> DisclosurePro is an informational AI-assisted document-analysis software platform—not a law firm, licensed real estate brokerage, or structural engineering firm. Nothing on this website or inside the application constitutes legal advice or a physical property inspection. Always consult a qualified real estate attorney, licensed agent, and certified inspector in your jurisdiction before waiving contingencies.
 				</p>
 			</section>
 
-			<section class="glass-card cta-box text-center">
-				<h2>Have Questions or Partnership Inquiries?</h2>
+			<section class="dossier-card cta-box text-center">
+				<h2>Questions or Partnership Inquiries?</h2>
 				<p>
 					Whether you are a first-time homebuyer, an active buyer's agent, or a brokerage transaction coordinator, we would love to hear from you.
 				</p>
@@ -87,7 +86,7 @@ const aboutSchema = {
 						data-gtag-event="cta_download_click"
 						data-gtag-label="about_page_try_free"
 					>
-						Try DisclosurePro AI Free 🚀
+						Try DisclosurePro Free
 					</a>
 					<a href="mailto:contact@disclosurepro.ai" class="btn-secondary">
 						Email contact@disclosurepro.ai
@@ -101,79 +100,79 @@ const aboutSchema = {
 
 <style>
 	.about-page {
-		padding-top: 64px;
-		padding-bottom: 40px;
+		padding-top: 3.75rem;
+		padding-bottom: 2.5rem;
 	}
 	.text-center {
 		text-align: center;
 	}
 	.about-hero {
-		max-width: 820px;
-		margin: 0 auto 48px auto;
+		max-width: 68ch;
+		margin: 0 auto 3rem auto;
 	}
 	h1 {
-		font-size: 42px;
-		font-weight: 900;
+		font-size: clamp(2rem, 1.5rem + 2vw, 2.75rem);
+		font-weight: 600;
 		line-height: 1.15;
-		margin: 18px 0 16px 0;
-		letter-spacing: -0.8px;
-		text-wrap: balance;
+		margin: 1rem 0 0.9rem 0;
 	}
 	.lead {
 		color: var(--text-secondary);
-		font-size: 18px;
+		font-size: 1.08rem;
 		line-height: 1.65;
-		text-wrap: pretty;
+		margin: 0;
 	}
 	.about-grid {
 		display: grid;
 		grid-template-columns: 1fr 1fr;
-		gap: 24px;
-		margin-bottom: 24px;
+		gap: 1.5rem;
+		margin-bottom: 1.5rem;
 	}
 	.about-card,
 	.editorial-box,
 	.cta-box {
-		padding: 36px;
-		margin-bottom: 24px;
+		padding: 2rem;
+		margin-bottom: 1.5rem;
+	}
+	.about-card:hover,
+	.editorial-box:hover,
+	.cta-box:hover {
+		transform: none;
 	}
 	h2 {
-		font-size: 22px;
-		font-weight: 800;
-		color: var(--text-primary);
-		margin-bottom: 14px;
+		font-size: 1.4rem;
+		font-weight: 600;
+		margin: 0 0 0.85rem 0;
 	}
 	p,
 	li {
 		color: var(--text-secondary);
-		font-size: 15px;
+		font-size: 0.95rem;
 		line-height: 1.65;
-		margin-bottom: 12px;
+		margin: 0 0 0.8rem 0;
 	}
 	ul {
-		padding-left: 20px;
+		padding-left: 1.25rem;
+		margin: 0;
 	}
 	li strong {
-		color: var(--text-primary);
+		color: var(--ink-navy);
 	}
 	.cta-actions {
 		display: flex;
 		justify-content: center;
-		gap: 16px;
-		margin-top: 20px;
+		gap: 0.9rem;
+		margin-top: 1.25rem;
 		flex-wrap: wrap;
 	}
 	@media (max-width: 768px) {
-		h1 {
-			font-size: 30px;
-		}
 		.about-grid {
 			grid-template-columns: 1fr;
 		}
 		.about-card,
 		.editorial-box,
 		.cta-box {
-			padding: 24px;
+			padding: 1.5rem;
 		}
 	}
 </style>

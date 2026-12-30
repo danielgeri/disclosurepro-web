@@ -7,21 +7,22 @@ import HeaderLink from './HeaderLink.astro';
 		<a href="/" class="brand-logo">
 			<img
 				src="/logo.webp"
-				alt="DisclosurePro AI logo"
-				width="48"
-				height="48"
+				alt="DisclosurePro logo"
+				width="38"
+				height="38"
 				class="logo-icon-svg"
 			/>
 			<div class="brand-text">
 				<span class="brand-name">DisclosurePro</span>
+				<span class="brand-sub">Property Due Diligence</span>
 			</div>
 		</a>
 
 		<nav class="nav-links" aria-label="Primary navigation">
 			<HeaderLink href="/">Home</HeaderLink>
-			<HeaderLink href="/#features">Features</HeaderLink>
+			<HeaderLink href="/#features">Capabilities</HeaderLink>
 			<HeaderLink href="/#pricing">Pricing</HeaderLink>
-			<HeaderLink href="/blog">Guides & Blog</HeaderLink>
+			<HeaderLink href="/blog">Buyer Guides</HeaderLink>
 			<HeaderLink href="/about">About</HeaderLink>
 		</nav>
 
@@ -32,7 +33,7 @@ import HeaderLink from './HeaderLink.astro';
 				data-gtag-event="cta_download_click"
 				data-gtag-label="header_get_app"
 			>
-				Get App 🚀
+				Get the App
 			</a>
 
 			<button
@@ -45,7 +46,7 @@ import HeaderLink from './HeaderLink.astro';
 				aria-controls="mobile-nav-menu"
 				aria-expanded="false"
 			>
-				<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+				<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
 					<line x1="3" y1="6" x2="21" y2="6" />
 					<line x1="3" y1="12" x2="21" y2="12" />
 					<line x1="3" y1="18" x2="21" y2="18" />
@@ -57,9 +58,9 @@ import HeaderLink from './HeaderLink.astro';
 	<div id="mobile-nav-menu" popover="auto" class="mobile-nav-popover">
 		<nav class="mobile-nav-links" aria-label="Mobile navigation">
 			<a href="/">Home</a>
-			<a href="/#features">Features</a>
+			<a href="/#features">Capabilities</a>
 			<a href="/#pricing">Pricing</a>
-			<a href="/blog">Guides & Blog</a>
+			<a href="/blog">Buyer Guides</a>
 			<a href="/about">About</a>
 			<a href="/privacy">Privacy Policy</a>
 			<a
@@ -68,14 +69,13 @@ import HeaderLink from './HeaderLink.astro';
 				data-gtag-event="cta_download_click"
 				data-gtag-label="mobile_menu_get_app"
 			>
-				Download App 🚀
+				Get the App
 			</a>
 		</nav>
 	</div>
 </header>
 
 <script>
-	// Feature-detect Popover & Invoker Commands APIs for older browsers
 	if (!('popover' in HTMLElement.prototype)) {
 		import('https://unpkg.com/@oddbird/popover-polyfill@latest/dist/popover.min.js').catch(() => {});
 	}
@@ -111,100 +111,119 @@ import HeaderLink from './HeaderLink.astro';
 		top: 0;
 		z-index: 100;
 		background: var(--header-bg);
-		backdrop-filter: blur(16px);
+		backdrop-filter: blur(12px);
+		-webkit-backdrop-filter: blur(12px);
 		border-bottom: 1px solid var(--header-border);
-		padding: 16px 0;
+		padding-block: 0.9rem;
 	}
 	.nav-container {
 		display: flex;
 		align-items: center;
 		justify-content: space-between;
+		gap: 1.25rem;
 	}
 	.brand-logo {
 		display: flex;
 		align-items: center;
-		gap: 12px;
+		gap: 0.7rem;
 		text-decoration: none;
 	}
 	.logo-icon-svg {
-		height: 48px;
-		width: 48px;
-		border-radius: 10px;
+		height: 38px;
+		width: 38px;
+		border-radius: 9px;
 		object-fit: cover;
+		border: 1px solid var(--border-strong);
+	}
+	.brand-text {
+		display: flex;
+		flex-direction: column;
 	}
 	.brand-name {
-		color: var(--text-primary);
-		font-size: 22px;
-		font-weight: 800;
-		letter-spacing: -0.5px;
+		font-family: var(--font-serif);
+		color: var(--ink-navy);
+		font-size: 1.35rem;
+		font-weight: 600;
+		line-height: 1.05;
+		letter-spacing: -0.02em;
+	}
+	.brand-sub {
+		font-size: 0.62rem;
+		font-weight: 600;
+		letter-spacing: 0.1em;
+		text-transform: uppercase;
+		color: var(--text-muted);
+		margin-top: 2px;
 	}
 	.nav-links {
 		display: flex;
-		gap: 24px;
+		align-items: center;
+		gap: 1.65rem;
+		font-size: 0.9rem;
 	}
 	.nav-actions {
 		display: flex;
 		align-items: center;
-		gap: 12px;
+		gap: 0.75rem;
 	}
 	.btn-primary-sm {
-		background: var(--gradient-primary);
-		color: #070b19;
-		font-weight: 700;
-		font-size: 14px;
-		padding: 8px 18px;
-		border-radius: 10px;
+		background: var(--primary);
+		color: #ffffff;
+		font-weight: 600;
+		font-size: 0.875rem;
+		padding: 0.58rem 1.15rem;
+		border-radius: 8px;
 		text-decoration: none;
-		transition: all 0.2s ease;
+		transition: background-color 0.18s ease, transform 0.15s ease;
 	}
 	.btn-primary-sm:hover {
+		background: var(--primary-hover);
+		color: #ffffff;
 		transform: translateY(-1px);
-		box-shadow: 0 4px 16px rgba(0, 242, 254, 0.4);
-		color: #070b19;
 	}
 	.mobile-menu-btn {
 		display: none;
 		align-items: center;
 		justify-content: center;
-		width: 42px;
-		height: 42px;
-		border-radius: 10px;
-		border: 1px solid var(--border-color);
-		background: rgba(255, 255, 255, 0.06);
-		color: var(--text-primary);
+		width: 40px;
+		height: 40px;
+		border-radius: 8px;
+		border: 1px solid var(--border-strong);
+		background: var(--bg-surface);
+		color: var(--ink-navy);
 		cursor: pointer;
 	}
 	.mobile-nav-popover {
 		margin: 0;
-		inset: 76px 16px auto 16px;
+		inset: 72px 16px auto 16px;
 		width: auto;
-		background: var(--bg-card);
-		border: 1px solid var(--border-color);
-		border-radius: 16px;
-		padding: 20px;
-		box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+		background: var(--bg-surface);
+		border: 1px solid var(--border-strong);
+		border-radius: 14px;
+		padding: 1.25rem;
+		box-shadow: 0 18px 40px rgba(19, 28, 46, 0.14);
 		color: var(--text-primary);
 	}
-	[popover]:is(:popover-open, .\:popover-open) {
+	[popover]:where(:popover-open, .\:popover-open) {
 		display: block;
 	}
 	.mobile-nav-links {
 		display: flex;
 		flex-direction: column;
-		gap: 14px;
+		gap: 0.8rem;
 	}
 	.mobile-nav-links a {
-		color: var(--text-primary);
-		font-size: 16px;
-		font-weight: 600;
+		color: var(--ink-navy);
+		font-size: 0.98rem;
+		font-weight: 500;
 		text-decoration: none;
-		padding: 6px 4px;
+		padding: 0.35rem 0.25rem;
 	}
 	.mobile-nav-links a.mobile-cta-btn {
-		color: #070b19;
+		color: #ffffff;
 		justify-content: center;
-		margin-top: 6px;
-		padding: 12px 20px;
+		margin-top: 0.4rem;
+		padding: 0.78rem 1.25rem;
 	}
 	@media (max-width: 768px) {
 		.nav-links {
@@ -214,7 +233,7 @@ import HeaderLink from './HeaderLink.astro';
 			display: inline-flex;
 		}
 		.brand-name {
-			font-size: 19px;
+			font-size: 1.2rem;
 		}
 	}
 </style>

@@ -21,7 +21,7 @@ const homeSchemas = [
 	{
 		'@context': 'https://schema.org',
 		'@type': 'SoftwareApplication',
-		name: 'DisclosurePro AI',
+		name: 'DisclosurePro',
 		url: 'https://www.disclosurepro.ai',
 		applicationCategory: 'BusinessApplication',
 		operatingSystem: 'Android, iOS, Web',
@@ -51,7 +51,7 @@ const homeSchemas = [
 	{
 		'@context': 'https://schema.org',
 		'@type': 'Organization',
-		name: 'DisclosurePro AI',
+		name: 'DisclosurePro',
 		url: 'https://www.disclosurepro.ai',
 		logo: 'https://www.disclosurepro.ai/logo.jpeg',
 		contactPoint: {
@@ -71,17 +71,15 @@ const homeSchemas = [
 	<body>
 		<Header />
 		<main>
-			<!-- Hero Section -->
+			<!-- Editorial Hero Section -->
 			<section class="hero-section">
 				<div class="container hero-container">
-					<div class="badge-tech">
-						<span>✨ AI Seller Disclosure, Inspection &amp; HOA Analyzer</span>
-					</div>
+					<span class="kicker-badge">Seller Disclosure · Home Inspection · HOA Review</span>
 					<h1 class="hero-title">
-						Uncover Costly Home Defects <span class="gradient-text">Before You Buy</span>
+						Read every page <span class="gradient-text">before you sign.</span>
 					</h1>
 					<p class="hero-subtitle">
-						AI-powered real estate disclosure analysis, home inspection review, HOA reserve scoring, repair credit calculations, and automated addendums in seconds.
+						Upload 100+ page disclosure packets, inspection reports, termite clearances, and HOA reserve studies. Get a calm, page-cited dossier and itemized repair credit worksheet in minutes.
 					</p>
 
 					<div class="hero-actions">
@@ -91,8 +89,7 @@ const homeSchemas = [
 							data-gtag-event="cta_download_click"
 							data-gtag-label="hero_analyze_free"
 						>
-							<span>Analyze Your 1st Property Free</span>
-							<span aria-hidden="true">📱</span>
+							Review Your 1st Property Free
 						</a>
 						<a
 							href="#demo"
@@ -100,96 +97,114 @@ const homeSchemas = [
 							data-gtag-event="demo_explore_click"
 							data-gtag-label="hero_explore_demo"
 						>
-							<span>See Sample AI Report</span>
-							<span aria-hidden="true">🔍</span>
+							Inspect Sample Dossier
 						</a>
 					</div>
 
-					<!-- Live Demo Preview Card -->
-					<div id="demo" class="glass-card demo-card">
+					<!-- Authentic Architectural Property Dossier Preview -->
+					<div id="demo" class="dossier-card demo-card">
 						<div class="demo-header">
 							<div class="demo-property">
-								<span class="property-icon" aria-hidden="true">🏠</span>
-								<div>
-									<h2 class="property-title">Sample Analysis: 772 Vincente Avenue, Berkeley, CA</h2>
-									<span class="property-sub">124-Page Disclosure &amp; Inspection Packet • Analyzed in 8.2s</span>
-								</div>
+								<span class="demo-kicker">Sample Property Dossier · 124-Page Packet</span>
+								<h2 class="property-title">772 Vincente Avenue, Berkeley, CA</h2>
+								<p class="property-sub">Transfer Disclosure Statement, Home Inspection, Pest/WDO &amp; Roof Report</p>
 							</div>
 							<div class="risk-badge risk-high">
-								<span>78 / 100</span>
-								<span class="risk-lbl">HIGH RISK</span>
+								<span class="risk-score tabular-nums">78 / 100</span>
+								<span class="risk-lbl">High Risk</span>
 							</div>
+						</div>
+
+						<div class="risk-ruler" aria-hidden="true">
+							<span class="seg seg-low"></span>
+							<span class="seg seg-mod"></span>
+							<span class="seg seg-high"></span>
+							<span class="seg seg-crit"></span>
+							<span class="ruler-marker" style="left: 78%;"></span>
 						</div>
 
 						<div class="demo-metrics">
 							<div class="metric-box">
-								<span class="metric-label">Estimated Repair Credit</span>
-								<span class="metric-val gradient-gold">$14,500 – $22,000</span>
+								<span class="metric-label">Estimated Repair Exposure</span>
+								<span class="metric-val tabular-nums">$14,500 – $22,000</span>
 							</div>
 							<div class="metric-box">
-								<span class="metric-label">Flagged Issues</span>
-								<span class="metric-val">6 Critical Findings</span>
+								<span class="metric-label">Flagged Findings</span>
+								<span class="metric-val tabular-nums">2 Critical · 4 High</span>
 							</div>
 							<div class="metric-box">
-								<span class="metric-label">Source Verification</span>
-								<span class="metric-val">Exact PDF Page Links</span>
+								<span class="metric-label">Verification Standard</span>
+								<span class="metric-val">Verbatim Quotes &amp; PDF Pages</span>
 							</div>
 						</div>
 
 						<div class="demo-findings">
-							<div class="finding-item critical">
-								<span class="f-rank">CRITICAL</span>
-								<div class="f-info">
-									<h3>Roofing System Active Water Leaks (p. 42)</h3>
-									<p>"Water staining observed in attic rafters above primary bedroom. Roof shingles past useful lifespan (22+ years)."</p>
+							<article class="finding-item critical">
+								<div class="finding-top">
+									<div class="finding-meta">
+										<span class="f-rank rank-critical">Critical</span>
+										<span class="f-cat">Roofing System</span>
+									</div>
+									<span class="f-cost tabular-nums">$8,500 – $12,000</span>
 								</div>
-								<span class="f-cost">$8,500 – $12,000</span>
-							</div>
-							<div class="finding-item high">
-								<span class="f-rank">HIGH</span>
-								<div class="f-info">
-									<h3>Zinsco Main Electrical Service Panel (p. 67)</h3>
-									<p>"Outdated Zinsco 125A panel present. Known circuit breaker failure hazard requiring full service replacement for insurance."</p>
+								<h3>Active Roof Leaks &amp; Past-Life Shingles</h3>
+								<blockquote>
+									“Water staining observed in attic rafters above primary bedroom. Roof shingles past useful lifespan (22+ years).”
+								</blockquote>
+								<span class="f-cite tabular-nums">Home_Inspection.pdf · Page 42</span>
+							</article>
+
+							<article class="finding-item high">
+								<div class="finding-top">
+									<div class="finding-meta">
+										<span class="f-rank rank-high">High</span>
+										<span class="f-cat">Electrical</span>
+									</div>
+									<span class="f-cost tabular-nums">$3,500 – $5,500</span>
 								</div>
-								<span class="f-cost">$3,500 – $5,500</span>
-							</div>
+								<h3>Zinsco Main Electrical Service Panel</h3>
+								<blockquote>
+									“Outdated Zinsco 125A panel present. Known circuit breaker failure hazard requiring full service replacement for insurance.”
+								</blockquote>
+								<span class="f-cite tabular-nums">Home_Inspection.pdf · Page 67</span>
+							</article>
 						</div>
 					</div>
 				</div>
 			</section>
 
-			<!-- Features Section -->
+			<!-- Capabilities Section -->
 			<section id="features" class="features-section">
 				<div class="container">
 					<div class="section-head text-center">
-						<span class="badge-tech">Enterprise AI Architecture</span>
-						<h2>Everything You Need for Bulletproof Real Estate Due Diligence</h2>
-						<p>Built for homebuyers, buyer's agents, real estate investors, and transaction coordinators.</p>
+						<span class="kicker-badge">Built for Offer Deadlines</span>
+						<h2>Calm, Verifiable Due Diligence for Every Packet</h2>
+						<p>Designed for homebuyers making a six- or seven-figure decision—and the agents advising them.</p>
 					</div>
 
 					<div class="features-grid">
-						<div class="glass-card feature-box">
-							<div class="f-icon" aria-hidden="true">⚡</div>
-							<h3>Instant Risk Scoring</h3>
-							<p>Scans 100+ page seller disclosures, home inspections, WDO reports, and HOA packets in under 10 seconds, scoring risk from Low to Critical.</p>
+						<div class="dossier-card feature-box">
+							<span class="feature-num tabular-nums">01</span>
+							<h3>Calibrated Risk Briefing</h3>
+							<p>Reads 100+ page seller disclosures, home inspections, termite clearances, and HOA packets, organizing defects from Critical to Informational.</p>
 						</div>
 
-						<div class="glass-card feature-box">
-							<div class="f-icon" aria-hidden="true">🔍</div>
-							<h3>PDF Citation Page Linker</h3>
-							<p>Every extracted finding is mapped to its exact page number in the original PDF with 1-tap verification inside the app.</p>
+						<div class="dossier-card feature-box">
+							<span class="feature-num tabular-nums">02</span>
+							<h3>Verbatim PDF Citations</h3>
+							<p>Every finding quotes the exact source text and jumps directly to the physical page inside the original PDF so nothing is taken on faith.</p>
 						</div>
 
-						<div class="glass-card feature-box">
-							<div class="f-icon" aria-hidden="true">💰</div>
-							<h3>Repair Credit Calculations</h3>
-							<p>Itemized dollar estimates for roofing, electrical, plumbing, termite, and foundation defects to strengthen offer negotiations.</p>
+						<div class="dossier-card feature-box">
+							<span class="feature-num tabular-nums">03</span>
+							<h3>Realistic Repair Ranges</h3>
+							<p>Translates technical inspection notes into itemized contractor cost ranges across roofing, electrical, plumbing, foundation, and HOA assessments.</p>
 						</div>
 
-						<div class="glass-card feature-box">
-							<div class="f-icon" aria-hidden="true">📑</div>
-							<h3>Automated Addendum Exporter</h3>
-							<p>Generate formal, ready-to-sign Purchase Agreement Credit Addendums formatted directly for sellers and listing agents.</p>
+						<div class="dossier-card feature-box">
+							<span class="feature-num tabular-nums">04</span>
+							<h3>Interactive Credit Worksheets</h3>
+							<p>Select the specific defects you want to negotiate, watch your target closing credit recalculate live, and export clean addendum language for your agent.</p>
 						</div>
 					</div>
 				</div>
@@ -199,23 +214,23 @@ const homeSchemas = [
 			<section id="pricing" class="pricing-section">
 				<div class="container">
 					<div class="section-head text-center">
-						<span class="badge-tech">Transparent Membership Tiers</span>
-						<h2>Choose the Plan That Fits Your Workflow</h2>
-						<p>Start free with 1 full property report every month—upgrade anytime as you tour and bid on more homes.</p>
+						<span class="kicker-badge">Simple Membership Tiers</span>
+						<h2>Start Free on Your First Property</h2>
+						<p>Every account includes 1 complete property dossier each month. Upgrade only while you are actively touring and bidding.</p>
 					</div>
 
 					<div class="pricing-grid">
 						<!-- Free -->
-						<div class="glass-card plan-card">
+						<div class="dossier-card plan-card">
 							<div class="plan-head">
 								<h3>Free Plan</h3>
-								<div class="plan-price">$0 <span>/ month</span></div>
-								<p>1 report / month</p>
+								<div class="plan-price tabular-nums">$0 <span>/ month</span></div>
+								<p>1 property dossier / month</p>
 							</div>
 							<ul class="plan-features">
-								<li>✓ 1 Property Analysis per month</li>
-								<li>✓ Risk Score &amp; Finding Breakdown</li>
-								<li>✓ PDF Page Citation Viewer</li>
+								<li>1 complete property dossier per month</li>
+								<li>Risk index, severity breakdown &amp; repair range</li>
+								<li>Verbatim quotes &amp; direct PDF page viewer</li>
 							</ul>
 							<a
 								href="/download"
@@ -227,19 +242,19 @@ const homeSchemas = [
 							</a>
 						</div>
 
-						<!-- Pro - Popular -->
-						<div class="glass-card plan-card popular">
-							<div class="popular-tag">MOST POPULAR</div>
+						<!-- Pro -->
+						<div class="dossier-card plan-card popular">
+							<div class="popular-tag">Recommended</div>
 							<div class="plan-head">
 								<h3>Pro Plan</h3>
-								<div class="plan-price">$29 <span>/ month</span></div>
-								<p>10 reports / month</p>
+								<div class="plan-price tabular-nums">$29 <span>/ month</span></div>
+								<p>10 property dossiers / month</p>
 							</div>
 							<ul class="plan-features">
-								<li>✓ 10 Property Analyses per month</li>
-								<li>✓ Priority Advanced AI Deep Thinking</li>
-								<li>✓ Instant AI Document Q&amp;A Assistant</li>
-								<li>✓ Repair Cost Calculations</li>
+								<li>10 property dossiers per month</li>
+								<li>Multi-document packet analysis (TDS, Inspection, Pest, HOA)</li>
+								<li>Itemized repair cost ranges &amp; credit worksheets</li>
+								<li>Email &amp; clipboard purchase addendum exports</li>
 							</ul>
 							<a
 								href="/download"
@@ -247,22 +262,22 @@ const homeSchemas = [
 								data-gtag-event="cta_download_click"
 								data-gtag-label="pricing_pro"
 							>
-								Get Pro Plan
+								Choose Pro Plan
 							</a>
 						</div>
 
 						<!-- Unlimited -->
-						<div class="glass-card plan-card">
+						<div class="dossier-card plan-card">
 							<div class="plan-head">
 								<h3>Unlimited Plan</h3>
-								<div class="plan-price">$79 <span>/ month</span></div>
-								<p>Unlimited reports</p>
+								<div class="plan-price tabular-nums">$79 <span>/ month</span></div>
+								<p>Unlimited property dossiers</p>
 							</div>
 							<ul class="plan-features">
-								<li>✓ Unlimited Property Analyses</li>
-								<li>✓ Everything in Pro Plan</li>
-								<li>✓ Purchase Addendum Exporting</li>
-								<li>✓ Multi-Doc Upload Packages</li>
+								<li>Unlimited property dossiers every month</li>
+								<li>Everything included in Pro Plan</li>
+								<li>Built for active buyers, agents &amp; investors</li>
+								<li>Priority packet processing queue</li>
 							</ul>
 							<a
 								href="/download"
@@ -270,64 +285,65 @@ const homeSchemas = [
 								data-gtag-event="cta_download_click"
 								data-gtag-label="pricing_unlimited"
 							>
-								Get Unlimited
+								Choose Unlimited
 							</a>
 						</div>
 					</div>
 				</div>
 			</section>
 
-			<!-- Featured Guides Section (Internal SEO Hub) -->
+			<!-- Featured Guides Section -->
 			{featuredGuides.length > 0 && (
 				<section class="guides-section">
 					<div class="container">
 						<div class="section-head text-center">
-							<span class="badge-tech">Homebuyer Due Diligence Library</span>
-							<h2>Learn How to Spot Hidden Disclosure Traps</h2>
-							<p>Practical state-by-state guides on seller disclosures, inspection reports, and HOA reserve studies.</p>
+							<span class="kicker-badge">Homebuyer Reference Library</span>
+							<h2>Learn How to Spot Buried Disclosure Traps</h2>
+							<p>State-by-state reference guides on seller disclosures, inspection reports, and HOA reserve studies.</p>
 						</div>
 
 						<div class="guides-grid">
 							{featuredGuides.map((guide) => (
-								<a href={`/blog/${guide.id}/`} class="glass-card guide-card">
+								<a href={`/blog/${guide.id}/`} class="dossier-card guide-card">
 									<h3>{guide.data.title}</h3>
 									<p>{guide.data.description}</p>
-									<span class="guide-read-more">Read Full Guide &rarr;</span>
+									<span class="guide-read-more">Read Guide &rarr;</span>
 								</a>
 							))}
 						</div>
 
-						<div class="text-center" style="margin-top: 28px;">
-							<a href="/blog" class="btn-secondary">Browse All Real Estate Guides &rarr;</a>
+						<div class="text-center" style="margin-top: 2rem;">
+							<a href="/blog" class="btn-secondary">Browse All Buyer Guides &rarr;</a>
 						</div>
 					</div>
 				</section>
 			)}
 
-			<!-- App Download Section -->
+			<!-- App Download Band -->
 			<section id="download" class="download-section">
 				<div class="container">
-					<div class="glass-card download-card text-center">
-						<h2>Ready to Analyze Disclosures with AI?</h2>
-						<p>Get DisclosurePro AI on Google Play today, or request instant iPhone &amp; Desktop Web access.</p>
+					<div class="download-folio text-center">
+						<span class="download-kicker">1st Property Dossier Free</span>
+						<h2>Review Your Next Disclosure Packet with Confidence</h2>
+						<p>Get DisclosurePro on Google Play today, or request instant iPhone &amp; Desktop Web access.</p>
 						<div class="download-buttons">
 							<a
 								href="https://play.google.com/store/apps/details?id=ai.disclosurepro.app"
 								target="_blank"
 								rel="noopener noreferrer"
-								class="btn-primary"
+								class="btn-folio-light"
 								data-gtag-event="play_store_click"
 								data-gtag-label="home_bottom_google_play"
 							>
-								Download on Google Play 🤖
+								Download on Google Play
 							</a>
 							<a
 								href="mailto:contact@disclosurepro.ai?subject=iOS%20%26%20Web%20Early%20Access%20Invite"
-								class="btn-secondary"
+								class="btn-folio-outline"
 								data-gtag-event="early_access_click"
 								data-gtag-label="home_bottom_ios_web_invite"
 							>
-								Request iOS &amp; Web Access 🌐
+								Request iOS &amp; Web Access
 							</a>
 						</div>
 					</div>
@@ -339,9 +355,8 @@ const homeSchemas = [
 </html>
 
 <style>
-	/* Hero */
 	.hero-section {
-		padding: 80px 0 60px 0;
+		padding: 4.5rem 0 3.5rem 0;
 		text-align: center;
 	}
 	.hero-container {
@@ -350,229 +365,477 @@ const homeSchemas = [
 		align-items: center;
 	}
 	.hero-title {
-		font-size: 48px;
-		font-weight: 900;
-		line-height: 1.15;
-		margin: 20px 0 16px 0;
-		max-width: 800px;
-		letter-spacing: -1px;
-		text-wrap: balance;
+		font-size: clamp(2.25rem, 1.5rem + 3vw, 3.65rem);
+		font-weight: 600;
+		line-height: 1.08;
+		margin: 1.25rem 0 1.1rem 0;
+		max-width: 18ch;
+		letter-spacing: -0.025em;
 	}
 	.hero-subtitle {
-		color: #94a3b8;
-		font-size: 18px;
-		max-width: 640px;
-		margin-bottom: 32px;
-		text-wrap: pretty;
+		color: var(--text-secondary);
+		font-size: clamp(1rem, 0.94rem + 0.3vw, 1.125rem);
+		max-width: 58ch;
+		margin: 0 0 2rem 0;
+		line-height: 1.6;
 	}
 	.hero-actions {
 		display: flex;
-		gap: 16px;
-		margin-bottom: 60px;
+		gap: 0.9rem;
+		margin-bottom: 3.5rem;
+		flex-wrap: wrap;
+		justify-content: center;
 	}
 
-	/* Demo Card */
+	/* Sample Dossier Card */
 	.demo-card {
 		width: 100%;
-		max-width: 900px;
-		padding: 28px;
+		max-width: 880px;
+		padding: 2rem;
 		text-align: left;
+		border-color: var(--border-strong);
+	}
+	.demo-card:hover {
+		transform: none;
 	}
 	.demo-header {
 		display: flex;
 		justify-content: space-between;
-		align-items: center;
-		border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-		padding-bottom: 20px;
-		margin-bottom: 20px;
-		gap: 16px;
+		align-items: flex-start;
+		gap: 1.25rem;
+		margin-bottom: 1.25rem;
 	}
-	.demo-property {
-		display: flex;
-		gap: 14px;
-		align-items: center;
-	}
-	.property-icon {
-		font-size: 28px;
+	.demo-kicker {
+		display: block;
+		font-size: 0.7rem;
+		font-weight: 600;
+		letter-spacing: 0.09em;
+		text-transform: uppercase;
+		color: var(--text-muted);
+		margin-bottom: 0.35rem;
 	}
 	.property-title {
-		font-size: 18px;
-		color: #f8fafc;
-		font-weight: 700;
+		font-size: clamp(1.35rem, 1.15rem + 0.8vw, 1.7rem);
+		font-weight: 600;
+		margin: 0 0 0.25rem 0;
 	}
 	.property-sub {
-		font-size: 13px;
-		color: #94a3b8;
+		font-size: 0.86rem;
+		color: var(--text-secondary);
+		margin: 0;
 	}
 	.risk-badge {
-		padding: 8px 16px;
-		border-radius: 12px;
-		text-align: center;
-		font-weight: 900;
+		padding: 0.5rem 0.9rem;
+		border-radius: 8px;
+		text-align: right;
 		flex-shrink: 0;
 	}
 	.risk-high {
-		background: rgba(239, 68, 68, 0.15);
-		border: 1px solid rgba(239, 68, 68, 0.4);
-		color: #f87171;
+		background: var(--severity-high-bg);
+		border: 1px solid var(--severity-high-border);
+		color: var(--severity-high);
+	}
+	.risk-score {
+		display: block;
+		font-size: 1.05rem;
+		font-weight: 700;
+		line-height: 1.15;
 	}
 	.risk-lbl {
 		display: block;
-		font-size: 10px;
+		font-size: 0.68rem;
 		font-weight: 700;
+		letter-spacing: 0.07em;
+		text-transform: uppercase;
+		margin-top: 2px;
 	}
+
+	.risk-ruler {
+		position: relative;
+		display: grid;
+		grid-template-columns: 30fr 25fr 25fr 20fr;
+		gap: 3px;
+		height: 6px;
+		margin-bottom: 1.5rem;
+	}
+	.risk-ruler .seg {
+		border-radius: 2px;
+	}
+	.seg-low { background: var(--severity-low-border); }
+	.seg-mod { background: #e8d8a6; }
+	.seg-high { background: var(--severity-high-border); }
+	.seg-crit { background: var(--severity-critical-border); }
+	.ruler-marker {
+		position: absolute;
+		top: 50%;
+		width: 13px;
+		height: 13px;
+		border-radius: 50%;
+		background: var(--severity-high);
+		border: 2.5px solid var(--bg-surface);
+		transform: translate(-50%, -50%);
+		box-shadow: 0 1px 3px rgba(19, 28, 46, 0.25);
+	}
+
 	.demo-metrics {
 		display: grid;
-		grid-template-columns: 1fr 1fr 1fr;
-		gap: 16px;
-		margin-bottom: 24px;
-	}
-	.metric-box {
-		background: rgba(255, 255, 255, 0.03);
-		padding: 14px;
-		border-radius: 12px;
-		border: 1px solid rgba(255, 255, 255, 0.05);
+		grid-template-columns: repeat(3, 1fr);
+		gap: 1rem;
+		padding: 1.1rem 0;
+		border-top: 1px solid var(--border-color);
+		border-bottom: 1px solid var(--border-color);
+		margin-bottom: 1.5rem;
 	}
 	.metric-label {
 		display: block;
-		font-size: 12px;
-		color: #94a3b8;
-		margin-bottom: 4px;
+		font-size: 0.7rem;
+		font-weight: 600;
+		text-transform: uppercase;
+		letter-spacing: 0.08em;
+		color: var(--text-muted);
+		margin-bottom: 0.3rem;
 	}
 	.metric-val {
-		font-size: 18px;
-		font-weight: 800;
-		color: #f8fafc;
+		font-size: 1.05rem;
+		font-weight: 700;
+		color: var(--ink-navy);
 	}
 
+	.demo-findings {
+		display: grid;
+		gap: 0.9rem;
+	}
 	.finding-item {
+		padding: 1.1rem 1.25rem;
+		border-radius: 10px;
+		background: var(--bg-vellum);
+		border: 1px solid var(--border-color);
+		border-left-width: 3.5px;
+	}
+	.finding-item.critical { border-left-color: var(--severity-critical); }
+	.finding-item.high { border-left-color: var(--severity-high); }
+	.finding-top {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		gap: 0.75rem;
+		margin-bottom: 0.45rem;
+	}
+	.finding-meta {
 		display: flex;
 		align-items: center;
-		justify-content: space-between;
-		padding: 14px;
-		border-radius: 12px;
-		background: rgba(255, 255, 255, 0.02);
-		border: 1px solid rgba(255, 255, 255, 0.05);
-		margin-bottom: 10px;
+		gap: 0.55rem;
 	}
-	.finding-item.critical { border-left: 4px solid #ef4444; }
-	.finding-item.high { border-left: 4px solid #f59e0b; }
 	.f-rank {
-		font-size: 11px;
-		font-weight: 900;
-		padding: 4px 8px;
-		border-radius: 6px;
-		background: rgba(255, 255, 255, 0.08);
+		font-size: 0.68rem;
+		font-weight: 700;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		padding: 0.2rem 0.5rem;
+		border-radius: 4px;
 	}
-	.f-info { flex: 1; margin: 0 16px; }
-	.f-info h3 { font-size: 14px; color: #f8fafc; margin-bottom: 2px; font-weight: 700; }
-	.f-info p { font-size: 12px; color: #94a3b8; }
-	.f-cost { font-size: 14px; font-weight: 800; color: #f59e0b; }
+	.rank-critical {
+		background: var(--severity-critical-bg);
+		color: var(--severity-critical);
+		border: 1px solid var(--severity-critical-border);
+	}
+	.rank-high {
+		background: var(--severity-high-bg);
+		color: var(--severity-high);
+		border: 1px solid var(--severity-high-border);
+	}
+	.f-cat {
+		font-size: 0.78rem;
+		color: var(--text-muted);
+		font-weight: 500;
+	}
+	.f-cost {
+		font-size: 0.92rem;
+		font-weight: 700;
+		color: var(--ink-navy);
+	}
+	.finding-item h3 {
+		font-size: 1.1rem;
+		font-weight: 600;
+		margin: 0 0 0.45rem 0;
+	}
+	.finding-item blockquote {
+		margin: 0 0 0.55rem 0;
+		padding-left: 0.85rem;
+		border-left: 2px solid var(--brass);
+		font-family: var(--font-serif);
+		font-style: italic;
+		font-size: 0.96rem;
+		color: var(--text-primary);
+		line-height: 1.5;
+	}
+	.f-cite {
+		display: inline-block;
+		font-size: 0.78rem;
+		font-weight: 600;
+		color: var(--primary);
+	}
 
-	/* Features */
-	.features-section { padding: 80px 0; }
-	.text-center { text-align: center; }
-	.section-head h2 { font-size: 32px; font-weight: 800; margin: 16px 0 10px 0; text-wrap: balance; }
-	.section-head p { color: #94a3b8; margin-bottom: 40px; }
+	/* Sections */
+	.features-section,
+	.pricing-section,
+	.guides-section {
+		padding: 4.5rem 0;
+	}
+	.text-center {
+		text-align: center;
+	}
+	.section-head {
+		max-width: 60ch;
+		margin: 0 auto 2.75rem auto;
+	}
+	.section-head h2 {
+		font-size: clamp(1.75rem, 1.35rem + 1.5vw, 2.35rem);
+		font-weight: 600;
+		margin: 0.9rem 0 0.6rem 0;
+		line-height: 1.18;
+	}
+	.section-head p {
+		color: var(--text-secondary);
+		font-size: 1rem;
+		margin: 0;
+	}
 
 	.features-grid {
 		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-		gap: 24px;
+		grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+		gap: 1.25rem;
 	}
 	.feature-box {
-		padding: 28px;
+		padding: 1.65rem;
 	}
-	.f-icon { font-size: 32px; margin-bottom: 16px; }
-	.feature-box h3 { font-size: 18px; color: #f8fafc; margin-bottom: 8px; }
-	.feature-box p { color: #94a3b8; font-size: 14px; line-height: 1.5; }
+	.feature-num {
+		display: inline-block;
+		font-size: 0.75rem;
+		font-weight: 700;
+		color: var(--brass);
+		letter-spacing: 0.08em;
+		margin-bottom: 0.75rem;
+	}
+	.feature-box h3 {
+		font-size: 1.22rem;
+		font-weight: 600;
+		margin: 0 0 0.5rem 0;
+	}
+	.feature-box p {
+		color: var(--text-secondary);
+		font-size: 0.9rem;
+		line-height: 1.58;
+		margin: 0;
+	}
 
 	/* Pricing */
-	.pricing-section { padding: 60px 0; }
 	.pricing-grid {
 		display: grid;
 		grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-		gap: 28px;
-		margin-top: 40px;
+		gap: 1.5rem;
 	}
 	.plan-card {
-		padding: 32px;
+		padding: 2rem;
 		position: relative;
 		display: flex;
 		flex-direction: column;
 	}
 	.plan-card.popular {
-		border-color: #00f2fe;
-		box-shadow: 0 10px 40px rgba(0, 242, 254, 0.2);
+		border-color: var(--primary);
+		border-width: 1.5px;
+		box-shadow: 0 12px 30px rgba(27, 54, 93, 0.08);
 	}
 	.popular-tag {
 		position: absolute;
-		top: -12px;
-		right: 24px;
-		background: var(--gradient-primary);
-		color: #070b19;
-		font-size: 11px;
-		font-weight: 900;
-		padding: 4px 12px;
-		border-radius: 20px;
+		top: -11px;
+		right: 20px;
+		background: var(--primary);
+		color: #ffffff;
+		font-size: 0.68rem;
+		font-weight: 600;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		padding: 0.28rem 0.7rem;
+		border-radius: 6px;
 	}
-	.plan-head h3 { font-size: 20px; color: #f8fafc; }
-	.plan-price { font-size: 36px; font-weight: 900; color: #f8fafc; margin: 10px 0 4px 0; }
-	.plan-price span { font-size: 14px; color: #94a3b8; font-weight: 400; }
-	.plan-features { list-style: none; margin: 24px 0; flex: 1; }
-	.plan-features li { color: #cbd5e1; font-size: 14px; margin-bottom: 10px; }
-	.w-full { width: 100%; justify-content: center; }
+	.plan-head h3 {
+		font-size: 1.35rem;
+		font-weight: 600;
+		margin: 0;
+	}
+	.plan-price {
+		font-size: 2.1rem;
+		font-weight: 700;
+		color: var(--ink-navy);
+		margin: 0.6rem 0 0.2rem 0;
+		line-height: 1.1;
+	}
+	.plan-price span {
+		font-size: 0.9rem;
+		color: var(--text-muted);
+		font-weight: 400;
+	}
+	.plan-head p {
+		font-size: 0.85rem;
+		color: var(--text-muted);
+		margin: 0;
+	}
+	.plan-features {
+		list-style: none;
+		padding: 1.25rem 0 0 0;
+		margin: 1.25rem 0 1.75rem 0;
+		border-top: 1px solid var(--border-color);
+		flex: 1;
+	}
+	.plan-features li {
+		position: relative;
+		padding-left: 1.25rem;
+		color: var(--text-secondary);
+		font-size: 0.88rem;
+		line-height: 1.5;
+		margin-bottom: 0.65rem;
+	}
+	.plan-features li::before {
+		content: '✓';
+		position: absolute;
+		left: 0;
+		color: var(--severity-low);
+		font-weight: 700;
+	}
+	.w-full {
+		width: 100%;
+	}
 
-	/* Featured Guides */
-	.guides-section {
-		padding: 60px 0 20px 0;
-	}
+	/* Guides */
 	.guides-grid {
 		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-		gap: 24px;
+		grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+		gap: 1.25rem;
 	}
 	.guide-card {
-		padding: 28px;
+		padding: 1.65rem;
 		text-decoration: none;
 		display: flex;
 		flex-direction: column;
 		justify-content: space-between;
 	}
 	.guide-card h3 {
-		font-size: 18px;
-		font-weight: 700;
-		color: #f8fafc;
-		line-height: 1.35;
-		margin-bottom: 10px;
+		font-size: 1.18rem;
+		font-weight: 600;
+		line-height: 1.3;
+		margin: 0 0 0.6rem 0;
 	}
 	.guide-card p {
-		font-size: 14px;
-		color: #94a3b8;
+		font-size: 0.88rem;
+		color: var(--text-secondary);
 		line-height: 1.55;
-		margin-bottom: 16px;
+		margin: 0 0 1rem 0;
 		flex: 1;
 	}
 	.guide-read-more {
-		font-size: 14px;
-		font-weight: 700;
-		color: var(--accent-cyan);
+		font-size: 0.85rem;
+		font-weight: 600;
+		color: var(--primary);
 	}
 
-	.download-section { padding: 60px 0 80px 0; }
-	.download-card { padding: 48px; }
-	.download-card p { color: #94a3b8; margin-top: 8px; }
-	.download-buttons { display: flex; justify-content: center; gap: 16px; margin-top: 24px; flex-wrap: wrap; }
+	/* Bottom Folio Band */
+	.download-section {
+		padding: 2.5rem 0 4.5rem 0;
+	}
+	.download-folio {
+		background: var(--ink-navy);
+		color: #f7f4ee;
+		border-radius: 16px;
+		padding: 3.25rem 2rem;
+		border-top: 3px solid var(--brass);
+	}
+	.download-kicker {
+		display: inline-block;
+		font-size: 0.72rem;
+		font-weight: 600;
+		letter-spacing: 0.09em;
+		text-transform: uppercase;
+		color: #e6cb94;
+		margin-bottom: 0.75rem;
+	}
+	.download-folio h2 {
+		color: #faf8f4;
+		font-size: clamp(1.65rem, 1.3rem + 1.3vw, 2.2rem);
+		font-weight: 600;
+		margin: 0 0 0.7rem 0;
+	}
+	.download-folio p {
+		color: #cbd5e1;
+		max-width: 52ch;
+		margin: 0 auto 1.75rem auto;
+		font-size: 0.98rem;
+	}
+	.download-buttons {
+		display: flex;
+		justify-content: center;
+		gap: 0.9rem;
+		flex-wrap: wrap;
+	}
+	.btn-folio-light {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		background: #f7f4ee;
+		color: var(--ink-navy);
+		font-weight: 600;
+		font-size: 0.94rem;
+		padding: 0.85rem 1.6rem;
+		border-radius: 10px;
+		text-decoration: none;
+	}
+	.btn-folio-light:hover {
+		background: #ffffff;
+		color: var(--ink-navy);
+	}
+	.btn-folio-outline {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		background: rgba(247, 244, 238, 0.07);
+		color: #f7f4ee;
+		border: 1px solid rgba(247, 244, 238, 0.3);
+		font-weight: 600;
+		font-size: 0.94rem;
+		padding: 0.85rem 1.5rem;
+		border-radius: 10px;
+		text-decoration: none;
+	}
+	.btn-folio-outline:hover {
+		background: rgba(247, 244, 238, 0.14);
+		color: #ffffff;
+	}
 
 	@media (max-width: 768px) {
-		.hero-title { font-size: 32px; }
-		.demo-header { flex-direction: column; align-items: flex-start; }
-		.demo-metrics { grid-template-columns: 1fr; }
-		.finding-item { flex-direction: column; align-items: flex-start; gap: 8px; }
-		.f-info { margin: 0; }
-		.hero-actions { flex-direction: column; width: 100%; }
-		.hero-actions a { justify-content: center; }
-		.download-buttons { flex-direction: column; }
-		.download-buttons a { justify-content: center; }
+		.hero-section {
+			padding-top: 3rem;
+		}
+		.demo-card {
+			padding: 1.35rem;
+		}
+		.demo-header {
+			flex-direction: column;
+		}
+		.risk-badge {
+			text-align: left;
+		}
+		.demo-metrics {
+			grid-template-columns: 1fr;
+			gap: 0.85rem;
+		}
+		.hero-actions,
+		.download-buttons {
+			width: 100%;
+			flex-direction: column;
+		}
+		.hero-actions a,
+		.download-buttons a {
+			width: 100%;
+		}
 	}
 </style>
